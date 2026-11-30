@@ -177,7 +177,8 @@ About **$0.08 a day**, so roughly $2.50 a month: seven web searches at about hal
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
 | `digest` fails: `OPENROUTER_API_KEY is not set` | The secret is missing or misspelt. | Settings → Secrets and variables → Actions. |
-| `digest` fails, columns `FAIL HTTP 401` / `402` | Key revoked, or OpenRouter credit ran out. | Top up or replace the key. |
+| `digest` fails: `OpenRouter key limit exceeded` or `HTTP 401` / `402` / `403` | Key revoked, credit ran out, or monthly spend limit on the key was reached. | Raise/remove the key limit at OpenRouter (or use a dedicated key for BlastRadius CI), or top up/replace `OPENROUTER_API_KEY`. |
+| Warning **OpenRouter budget low** | Remaining spend on the OpenRouter key is below \$0.50. | Raise the key limit or rotate `OPENROUTER_API_KEY` before runs start failing. |
 | `digest` fails at "Commit the archive": push rejected | Deploy key secret missing or not in ruleset bypass list. | Ensure `ARCHIVE_DEPLOY_KEY` secret is set and DeployKey is on the Ruleset bypass list. |
 | `pages` fails: "Pages site not found" or "not enabled" | Pages source is not GitHub Actions. | Settings → Pages → Source: GitHub Actions. |
 | Warning **Partial board** | One column's answer was unusable three times. | Usually transient. If it repeats, try another model, or dry-run that column. |

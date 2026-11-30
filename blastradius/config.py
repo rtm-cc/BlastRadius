@@ -38,6 +38,8 @@ class ConfigError(Exception):
 class ModelSettings:
     curate: str = "deepseek/deepseek-v4-flash"
     search: str = "deepseek/deepseek-v4-flash"
+    curate_fallback: str = ""
+    search_fallback: str = ""
 
 
 @dataclass(frozen=True)
