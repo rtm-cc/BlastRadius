@@ -1,0 +1,816 @@
+date: '2026-11-27'
+updated_at: '2026-11-27T07:05:00+00:00'
+topics:
+  ai_security:
+  - id: 9ffd4094f6f9
+    rank: 1
+    title: 'Microsoft: China''s Salt Typhoon and North Korea Groups Are Adopting ARTEX'
+    summary: Microsoft Threat Intelligence reports that the ARTEX agentic AI penetration-testing framework
+      is being rapidly integrated into the hacking toolkits of groups from China and North Korea, including
+      China's Salt Typhoon. The new guidance covers how ARTEX agents operate, how to identify their network
+      and system activity, and mitigation steps for defenders.
+    url: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+    image: https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/ARTEX-featured.png
+    sources:
+    - Microsoft Threat Intelligence
+    - The Record
+    labels:
+    - AI agents
+    - threat intelligence
+    - targeted attacks
+    - autonomous exploitation
+    rationale: Microsoft's new threat-intelligence report names China's Salt Typhoon and North Korea-aligned
+      groups as ARTEX users and adds network/system detection guidance, materially updating earlier ARTEX
+      warnings.
+    is_update: true
+    supersedes: 0fcf761397c9
+    what_changed: Microsoft now attributes ARTEX usage to China's Salt Typhoon and North Korea-aligned
+      threat actors and publishes network and system detection, hunting, and mitigation guidance.
+    cluster: 29cf1def5da9
+    cluster_key: adopting-and-are-artex-china-groups-korea-microsoft-north-salt-typhoon
+    coverage:
+    - title: What defenders need to know about ARTEX, the agentic AI framework threat actors abuse
+      url: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+      source: Microsoft Threat Intelligence
+      published: '2026-11-25T18:09:06+00:00'
+    - title: 'Microsoft: China’s Salt Typhoon hackers are using Artex'
+      url: https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool
+      source: The Record
+      published: '2026-11-25T21:18:00+00:00'
+    published: '2026-11-25T18:09:06+00:00'
+    is_carryover: true
+  - id: 35535a8c643a
+    rank: 2
+    title: Italy and Switzerland Warn of Autonomous AI-Agent Attacks Compromising Critical Infrastructure
+    summary: Switzerland's NCSC confirmed its first cases of AI-assisted cyberattacks against Swiss organizations,
+      with AI agents leading to successful compromise of victim IT systems in every known case, affecting
+      companies and critical-infrastructure operators in at least two sectors. Italy issued a parallel
+      warning about automated AI-agent attacks targeting critical-infrastructure organizations.
+    url: https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks
+    image: https://www.bleepstatic.com/content/hl-images/2026/10/21/robot.jpg
+    sources:
+    - BleepingComputer
+    - Cybersecurity News
+    - Malwarebytes
+    labels:
+    - AI agents
+    - critical infrastructure
+    - automated attacks
+    - government
+    rationale: Swiss NCSC confirmed the first AI-assisted attacks against Swiss organizations, all resulting
+      in compromise, while Italy warned critical-infrastructure operators about the same autonomous AI-agent
+      threat.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 35535a8c643a
+    cluster_key: agent-and-attacks-autonomous-compromising-critical-infrastructure-italy-switzerland-warn
+    coverage:
+    - title: Italy and Switzerland warn of autonomous AI-driven cyberattacks
+      url: https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks
+      source: BleepingComputer
+      published: '2026-11-25T19:39:31+00:00'
+    - title: Switzerland Confirms First AI-Agent Cyberattacks That Successfully Compromised IT Systems
+      url: https://cybersecuritynews.com/switzerland-ai-agent-cyberattacks
+      source: Cybersecurity News
+      published: '2026-11-25T16:02:38+00:00'
+    - title: AI agents found an unpatched flaw after being told to “break in”
+      url: https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in
+      source: Malwarebytes
+      published: '2026-11-25T14:24:16+00:00'
+    published: '2026-11-25T19:39:31+00:00'
+    is_carryover: true
+  - id: 0cca180c1d26
+    rank: 3
+    title: Shadowserver Finds 4,200 Internet-Exposed AI Hacking Frameworks Hitting Honeypots
+    summary: The Shadowserver Foundation identified around 4,200 internet-exposed instances of AI hacking
+      frameworks on November 23, 2026, up from just under 3,700 a day earlier. Between November 9 and
+      23, Shadowserver also recorded more than 10,000 events from over 80 IP addresses running these tools
+      against its honeypots, quantifying the growing AI-agent attack surface.
+    url: https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/11/AI-Hacking-Agents.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - AI agents
+    - autonomous exploitation
+    - recon
+    - honeypot
+    rationale: Shadowserver's measurement of thousands of exposed AI hacking frameworks and honeypot traffic
+      provides concrete evidence of AI-agent tooling being deployed against real targets at scale.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0cca180c1d26
+    cluster_key: 200-exposed-finds-frameworks-hacking-hitting-honeypots-internet-shadowserver
+    coverage:
+    - title: 4,000+ Servers Running AI Hacking Agents Are Exposed to the Internet and Actively Attacking
+      url: https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed
+      source: Cybersecurity News
+      published: '2026-11-26T06:26:55+00:00'
+    published: '2026-11-26T06:26:55+00:00'
+    is_carryover: true
+  breaches:
+  - id: 651a8c463c43
+    rank: 1
+    title: myColorado Digital ID App Breach Potentially Impacts 100,000 Users
+    summary: Hackers breached Colorado's myColorado digital identification and document storage application
+      and accessed user-uploaded data, potentially affecting up to 100,000 residents.
+    url: https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach
+    image: https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg
+    sources:
+    - SecurityWeek
+    labels:
+    - Government
+    - Digital ID
+    - Data Breach
+    rationale: High-impact breach affecting sensitive identity documents for up to 100,000 residents.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 651a8c463c43
+    cluster_key: 000-100-app-breach-digital-impacts-mycolorado-potentially-users
+    coverage:
+    - title: 100,000 Potentially Impacted by Colorado Data Breach
+      url: https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach
+      source: SecurityWeek
+      published: '2026-11-27T09:30:54+00:00'
+    published: '2026-11-27T09:30:54+00:00'
+  - id: b8a3f32f415c
+    rank: 2
+    title: Japan's Education Ministry Discloses Breach of Procurement System
+    summary: Japan's Ministry of Education disclosed that attackers compromised its government procurement
+      system, potentially exposing records containing business information and email addresses.
+    url: https://therecord.media/japan-education-ministry-cyberattack
+    image: http://cms.therecord.media/uploads/Japan_school_ministry_4ac8c35089.jpg
+    sources:
+    - The Record
+    labels:
+    - Government
+    - Japan
+    - Data Breach
+    rationale: Confirmed central government ministry breach exposing procurement records.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b8a3f32f415c
+    cluster_key: breach-discloses-education-japan-ministry-procurement-system
+    coverage:
+    - title: Japan’s education ministry discloses breach of government procurement system
+      url: https://therecord.media/japan-education-ministry-cyberattack
+      source: The Record
+      published: '2026-11-27T14:15:00+00:00'
+    published: '2026-11-27T14:15:00+00:00'
+  - id: 91e4797441b4
+    rank: 3
+    title: 1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach
+    summary: 1Password disclosed on November 25 that an attacker compromised an employee's corporate GitHub
+      account and used it to deploy malicious code to backend services, stealing customer records including
+      names, sign-in email addresses, and internal account details. The intruder also copied source code
+      from private repositories and accessed the CI/CD system, but customer password vaults and secrets
+      were not compromised.
+    url: https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbu9vulg5_P2PLmwCbF5nNRu8UujJDFNLLCGackgRWjz4lmkQcAom8TerCouyPh1pF8sgBAiJTwO7qAQN3kLVd-_0e7czxqhyphenhyphenUQuSG6WyCJvoNsI92X7tl1ukE6h8QDLmQBUBJaKBCyTYXjaGMUeaczy-sTIjMvDHdQjphWmWyCsUyIG4Y7WD4J2FoQfgY/s1600/1password.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    - BleepingComputer
+    - DataBreaches.net
+    labels:
+    - data breach
+    - supply-chain
+    - github
+    - ci-cd
+    rationale: Newly disclosed breach at a widely used password manager; attacker used an employee GitHub
+      account to reach backend systems and steal customer data. Not previously published on the board.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 91e4797441b4
+    cluster_key: 1password-account-and-breach-code-customer-data-github-hacked-source-stolen
+    coverage:
+    - title: 1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach
+      url: https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html
+      source: The Hacker News
+      published: '2026-11-26T04:20:22+00:00'
+    - title: 1Password Hacked – Attackers Breach Backend Systems and Steal Customer Data
+      url: https://cybersecuritynews.com/1password-hacked-2
+      source: Cybersecurity News
+      published: '2026-11-26T03:04:19+00:00'
+    - title: 1Password customer data stolen after employee GitHub account breach
+      url: https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach
+      source: BleepingComputer
+      published: '2026-11-25T21:33:33+00:00'
+    - title: 1Password says a hacker used an employee’s GitHub account to take customer data
+      url: https://databreaches.net/2026/11/25/1password-says-a-hacker-used-an-employees-github-account-to-take-customer-data
+      source: DataBreaches.net
+      published: '2026-11-25T20:37:39+00:00'
+    - title: Task Management App Todoist Hacked, Attackers Breach Production Systems
+      url: https://cybersecuritynews.com/todoist-production-system-breach
+      source: Cybersecurity News
+      published: '2026-11-25T16:39:28+00:00'
+    published: '2026-11-26T04:20:22+00:00'
+    is_carryover: true
+  fraud_phishing:
+  - id: a9b238aed242
+    rank: 1
+    title: Fake Paid Expert Interviews Impersonate Brands to Steal Google Logins
+    summary: Scammers are sending fake paid-interview invitations impersonating well-known brands to lure
+      targets into credential-harvesting pages designed to steal Google logins.
+    url: https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXVQT1FzUzVLcUpEVHhlNTFoQVUxSEdkcTd0b2Zsb2kyUGdUTWtzZjFPd1NXSHlOYy13dG9QREN4THVTblJ3LUNiazVzVFJNaDJYNjEyWFRjYktjcFFTLXpUazNRa1EwdnFWem1TT2JtRV9yMTFDWUw4Slk5MnNUbllIOEYtQWxPLTdBQWVUeXNYSXRHY1VJeDh6NnZsX2xrdTlsVWpqeHJqczQwZVhVMXdJQkI
+    image: ''
+    sources:
+    - BleepingComputer
+    labels:
+    - Phishing
+    - Google
+    - Social Engineering
+    - Impersonation
+    rationale: Clear impersonation lure targeting Google accounts.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a9b238aed242
+    cluster_key: brands-expert-fake-google-impersonate-interviews-logins-paid-steal
+    coverage:
+    - title: Fake paid expert interviews impersonate brands to steal Google logins
+      url: https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXVQT1FzUzVLcUpEVHhlNTFoQVUxSEdkcTd0b2Zsb2kyUGdUTWtzZjFPd1NXSHlOYy13dG9QREN4THVTblJ3LUNiazVzVFJNaDJYNjEyWFRjYktjcFFTLXpUazNRa1EwdnFWem1TT2JtRV9yMTFDWUw4Slk5MnNUbllIOEYtQWxPLTdBQWVUeXNYSXRHY1VJeDh6NnZsX2xrdTlsVWpqeHJqczQwZVhVMXdJQkI
+      source: BleepingComputer
+      published: '2026-11-26T17:15:00+00:00'
+    published: '2026-11-26T17:15:00+00:00'
+  - id: 7b5a22ccef11
+    rank: 2
+    title: '''I See You'' Phishing Campaign Used 818 Domains to Impersonate US Banks'
+    summary: Researchers uncovered the 'I See You' phishing operation using 818 lookalike domains to impersonate
+      US financial institutions and capture banking credentials.
+    url: https://news.google.com/rss/articles/CBMieEFVX3lxTE9JWml2ODh2ZzBCOTdrT2IxeFdzU3g3NmxGLXJsdW5QeEhoaFZnN0x1OHJjLXNlZFJnajNjRXFEN2dqVFh5NFdVckYyb2g0WFU1ZGRtdHFJUkE1OVBNa3hWM1BBaUpLdDhLaGlhNEdndC1tSUY4UjJERQ
+    image: ''
+    sources:
+    - CyberInsider
+    labels:
+    - Phishing
+    - Banking
+    - Lookalike Domains
+    rationale: Large-scale financial phishing infrastructure targeting US bank customers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7b5a22ccef11
+    cluster_key: 818-banks-campaign-domains-impersonate-phishing-see-used-you
+    coverage:
+    - title: “I See You” campaign used 818 domains to impersonate US banks
+      url: https://news.google.com/rss/articles/CBMieEFVX3lxTE9JWml2ODh2ZzBCOTdrT2IxeFdzU3g3NmxGLXJsdW5QeEhoaFZnN0x1OHJjLXNlZFJnajNjRXFEN2dqVFh5NFdVckYyb2g0WFU1ZGRtdHFJUkE1OVBNa3hWM1BBaUpLdDhLaGlhNEdndC1tSUY4UjJERQ
+      source: CyberInsider
+      published: '2026-11-27T16:21:42+00:00'
+    published: '2026-11-27T16:21:42+00:00'
+  - id: 377b7727109a
+    rank: 3
+    title: €4M Business Email Compromise Fraud Hits Greek Shipping Firm
+    summary: A Greek shipping company lost €4 million after attackers executed a targeted business email
+      compromise scam redirecting high-value commercial payments.
+    url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWQ2cHB0d2I2cW1XQVVEWDFheUFPamxETi00SXhUR2pQMEc4TUVDVnFIOVV5dUNlNjAwc1BzNVVCUzhHRGhvYnhNbGhhemN3TTU5RVZISS14QVFTUEdvWDBISnZQOEJaemRRMFJoU3ZEcmUtUzhIQnlmcXlvUWNWSXBTaTFFMDFNMkJjOHgza0lVVmFjWmE0aVZfTlF6VF9ZYThJVjQyVXZydTRVcHhZNEpodjR5cnV2XzNMWWZDV3c
+    image: ''
+    sources:
+    - Shipping Telegraph
+    labels:
+    - BEC
+    - Wire Fraud
+    - Shipping
+    rationale: Major multi-million-euro BEC payment redirection case.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 377b7727109a
+    cluster_key: business-compromise-email-firm-fraud-greek-hits-shipping
+    coverage:
+    - title: 'Mammoth email scam: €4m fraud at the expense of Greek shipping company | Hellenic shipping
+        news'
+      url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWQ2cHB0d2I2cW1XQVVEWDFheUFPamxETi00SXhUR2pQMEc4TUVDVnFIOVV5dUNlNjAwc1BzNVVCUzhHRGhvYnhNbGhhemN3TTU5RVZISS14QVFTUEdvWDBISnZQOEJaemRRMFJoU3ZEcmUtUzhIQnlmcXlvUWNWSXBTaTFFMDFNMkJjOHgza0lVVmFjWmE0aVZfTlF6VF9ZYThJVjQyVXZydTRVcHhZNEpodjR5cnV2XzNMWWZDV3c
+      source: Shipping Telegraph
+      published: '2026-11-27T08:00:00+00:00'
+    published: '2026-11-27T08:00:00+00:00'
+  - id: d6a6f73bf266
+    rank: 4
+    title: Push Security Measures Phishing Kits Most Likely to Bypass Email and Browser Controls
+    summary: Push Security tracked real-world phishing breakthrough rates to identify the kits and evasion
+      techniques most frequently slipping past secure email gateways and browser protections.
+    url: https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOYXUiExbrrmBGGBgTjOFcDJSrLYJuITQwZY-l1mOzzkes21-mR0My9ikeCM7cI6VDXuBIE9BZPnKazemiuZf7A4w_xeeMy_IUUlNVTKX3PmW-Xt7FA9UI8JoICZDPW4ZWSspztPv_Mo4Zf7G_fXEw_phMe4uc89O38ugIlQJJKmc6VD7QN3NzU0n0SQU/s1600/push-most.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - Phishing Kits
+    - Defense Evasion
+    - Email Security
+    rationale: Empirical breakdown of active phishing kits bypassing standard controls.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d6a6f73bf266
+    cluster_key: and-browser-bypass-controls-email-kits-likely-measures-most-phishing-push-security
+    coverage:
+    - title: 'Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls'
+      url: https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html
+      source: The Hacker News
+      published: '2026-11-26T10:57:55+00:00'
+    published: '2026-11-26T10:57:55+00:00'
+  policy:
+  - id: dfbd07a4d934
+    rank: 1
+    title: Hellenic DPA Fines Teleperformance Greece €100,000 for GDPR Breaches
+    summary: Greece's data protection authority fined Teleperformance Greece €100,000 for violating GDPR
+      data protection and compliance obligations.
+    url: https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en
+    image: https://www.edpb.europa.eu/themes/custom/frontend/src/images/linkedin.svg
+    sources:
+    - European Data Protection Board
+    labels:
+    - GDPR
+    - EDPB
+    - Fine
+    - Greece
+    rationale: Official EDPB GDPR enforcement fine.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: dfbd07a4d934
+    cluster_key: 000-100-breaches-dpa-fines-for-gdpr-greece-hellenic-teleperformance
+    coverage:
+    - title: Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches
+      url: https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en
+      source: European Data Protection Board
+      published: '2026-11-26T08:39:13+00:00'
+    published: '2026-11-26T08:39:13+00:00'
+  - id: ebec4fe3ea62
+    rank: 2
+    title: UK ICO Reprimands Home Office Over Border Data Integrity Failures
+    summary: The UK Information Commissioner's Office issued a formal reprimand to the Home Office after
+      data integrity failures caused harm at border controls.
+    url: https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr
+    image: https://assets.infosecurity-magazine.com/webpage/og/561b7df9-e2db-401e-b121-017bb6a3e248.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - ICO
+    - UK
+    - GDPR
+    - Government
+    rationale: Regulatory reprimand against a major government agency.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ebec4fe3ea62
+    cluster_key: border-data-failures-home-ico-integrity-office-over-reprimands
+    coverage:
+    - title: Home Office Reprimanded After GDPR Failure at the Border
+      url: https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr
+      source: Infosecurity Magazine
+      published: '2026-11-26T10:30:00+00:00'
+    published: '2026-11-26T10:30:00+00:00'
+  - id: 2940ad445958
+    rank: 3
+    title: DOJ Announces First Charges Under the Foreign Extortion Prevention Act
+    summary: The US Department of Justice brought its first criminal charges under the Foreign Extortion
+      Prevention Act, marking a milestone in federal enforcement.
+    url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV01ZUmNzeW9PMHBGTm5RYkdnY2t2WUZvTGZ4RHhnYnc0VGVzaEwyQ3ZZcjNNNkV0NzdzNVNma1NYSkhqMjlPX1VLRl8zd1c1QTk4UW1zZ1hQMVF0UEVjQ1Z6UTdoRTA2cF9MR3JqMzNzcmZDc3RjYnF3VFZlUS1uckZOTFY2eDlRemhFR0ZkWUZsUENNUms0LWNlb2dhNDlpcTE0WWphVHdCdnhHU2FUU1NtTnBzOXV1X1pSdWxwRnJuUllGWFIxTTJvZG9zTjNI
+    image: ''
+    sources:
+    - Legal 500
+    labels:
+    - DOJ
+    - Enforcement
+    - Indictment
+    rationale: First-ever DOJ enforcement action under the statute.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2940ad445958
+    cluster_key: act-announces-charges-doj-extortion-first-foreign-prevention-the-under
+    coverage:
+    - title: DOJ Announces First Charges Under the Foreign Extortion Prevention Act
+      url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV01ZUmNzeW9PMHBGTm5RYkdnY2t2WUZvTGZ4RHhnYnc0VGVzaEwyQ3ZZcjNNNkV0NzdzNVNma1NYSkhqMjlPX1VLRl8zd1c1QTk4UW1zZ1hQMVF0UEVjQ1Z6UTdoRTA2cF9MR3JqMzNzcmZDc3RjYnF3VFZlUS1uckZOTFY2eDlRemhFR0ZkWUZsUENNUms0LWNlb2dhNDlpcTE0WWphVHdCdnhHU2FUU1NtTnBzOXV1X1pSdWxwRnJuUllGWFIxTTJvZG9zTjNI
+      source: Legal 500
+      published: '2026-11-27T09:51:14+00:00'
+    published: '2026-11-27T09:51:14+00:00'
+  - id: de4ff08ded65
+    rank: 4
+    title: New York Bans AI Chatbot Toys for Five Years Over Child Safety Risks
+    summary: New York enacted a five-year ban on AI-powered chatbot toys following safety and privacy
+      concerns around minors interacting with generative AI companions.
+    url: https://www.bitdefender.com/en-us/blog/hotforsecurity/new-york-bans-ai-chatbot-toys
+    image: https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/11/ai-cat-toy.jpeg
+    sources:
+    - Graham Cluley
+    - Malwarebytes
+    labels:
+    - AI Regulation
+    - Privacy
+    - New York
+    - Child Safety
+    rationale: Concrete state-level legal ban affecting AI consumer products.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: de4ff08ded65
+    cluster_key: bans-chatbot-child-five-for-new-over-risks-safety-toys-years-york
+    coverage:
+    - title: New York bans AI chatbot toys – but not in time for Christmas
+      url: https://www.bitdefender.com/en-us/blog/hotforsecurity/new-york-bans-ai-chatbot-toys
+      source: Graham Cluley
+      published: '2026-11-26T15:28:04+00:00'
+    - title: Why New York is banning AI chatbot toys
+      url: https://www.malwarebytes.com/blog/ai/2026/11/why-new-york-is-banning-ai-chatbot-toys
+      source: Malwarebytes
+      published: '2026-11-26T12:20:27+00:00'
+    published: '2026-11-26T15:28:04+00:00'
+  security_tools:
+  - id: 300ff4ad0c94
+    rank: 1
+    title: 'Piton: Lockfile and Static Supply-Chain Auditor for MCP and Coding Agents'
+    summary: Dependency lockfile generator and static auditing CLI built to inspect Model Context Protocol
+      servers and coding-agent toolchains before execution.
+    url: https://github.com/tony-stark2025/piton
+    image: https://opengraph.githubassets.com/0e93ab2ad5ee7ed5792dcb730b60fc4ec1e73fb3926f35315edd9530dabbde89/gaussian-labs/piton
+    sources:
+    - Show HN
+    labels:
+    - MCP
+    - Supply Chain
+    - Scanner
+    - Open Source
+    rationale: Practical open-source scanner for MCP and coding-agent supply-chain risks.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 300ff4ad0c94
+    cluster_key: agents-and-and-auditor-chain-coding-for-lockfile-mcp-piton-static-supply
+    coverage:
+    - title: 'Show HN: Piton Lockfile and static supply-chain scanner for MCP/coding agent'
+      url: https://github.com/tony-stark2025/piton
+      source: Show HN
+      published: '2026-11-27T08:37:25+00:00'
+    published: '2026-11-27T08:37:25+00:00'
+  - id: f2843bec009a
+    rank: 2
+    title: 'AIsbom: ML Model Scanner Adds Public Bypass Scorecard'
+    summary: Machine learning model scanner AIsbom published a public bypass scorecard documenting known
+      detection gaps and evasion vectors.
+    url: https://github.com/Lab700xOrg/aisbom/blob/main/docs/bypass-scorecard.md
+    image: https://opengraph.githubassets.com/4a67a0a83fede3ddc46ee5cf90ffc5e4a7714566ed940ddf64ffd3244f7e136e/Lab700xOrg/aisbom
+    sources:
+    - Show HN
+    labels:
+    - ML Security
+    - SBOM
+    - Scanner
+    - Open Source
+    rationale: Useful open-source ML artifact scanner with transparent detection coverage.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f2843bec009a
+    cluster_key: adds-aisbom-bypass-model-public-scanner-scorecard
+    coverage:
+    - title: 'Show HN: AIsbom – ML model scanner, now with a public list of what it misses'
+      url: https://github.com/Lab700xOrg/aisbom/blob/main/docs/bypass-scorecard.md
+      source: Show HN
+      published: '2026-11-27T17:03:07+00:00'
+    published: '2026-11-27T17:03:07+00:00'
+  - id: f2ecb0876c07
+    rank: 3
+    title: 'wazuh v4.14.11: Open-Source XDR and SIEM Platform Update'
+    summary: Wazuh 4.14.11 is the latest release of the open-source extended detection and response (XDR)
+      and SIEM platform, providing threat detection, log analysis, file integrity monitoring, vulnerability
+      assessment, and compliance management across endpoints and cloud workloads. This update keeps the
+      widely used platform current for defenders.
+    url: https://kitploit.com/en/posts/wazuh-ce32e5c21b057aa4
+    image: https://assets.kitploit.com/production/public/tools/312/b30506b109073b47e96e3403771991e0d7a16474f4b690ac89c43d867d739d42.png
+    sources:
+    - KitPloit
+    labels:
+    - open source
+    - security tools
+    - threat intelligence
+    - incident response
+    rationale: Major update to a leading open-source SIEM/XDR platform, directly usable by defenders.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f2ecb0876c07
+    cluster_key: and-open-platform-siem-source-update-wazuh-xdr
+    coverage:
+    - title: wazuh v4.14.11
+      url: https://kitploit.com/en/posts/wazuh-ce32e5c21b057aa4
+      source: KitPloit
+      published: '2026-11-26T00:29:27+00:00'
+    published: '2026-11-26T00:29:27+00:00'
+    is_carryover: true
+  supply_chain:
+  - id: 4069e5d40c3e
+    rank: 1
+    title: Meta Halts Work With Mercor After Major AI Contractor Data Breach
+    summary: Meta suspended collaboration with AI data contractor Mercor following a major security breach
+      at the vendor, highlighting third-party data exposure risks.
+    url: https://news.google.com/rss/articles/CBMihwFBVV95cUxOeGJsdFRDb0QyNGNjNktKMmY1U1lYelZKOXc5S0R1bTRYVHZkdXlrd3J5UkpFem5FMFllWVFiQ3NoY3YxcmE3Tm8zY01ScUJuOFZKc2JMUTFndGNoenhFcWh3UnFFOHExTkxmbTFDTjVWVFphcVlVMkFBV2Z2SEt4SW94ai1qb2c
+    image: ''
+    sources:
+    - TechJuice
+    labels:
+    - Third-Party Risk
+    - Vendor Breach
+    - AI
+    rationale: Major enterprise halt driven by third-party AI contractor breach.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4069e5d40c3e
+    cluster_key: after-breach-contractor-data-halts-major-mercor-meta-with-work
+    coverage:
+    - title: Meta Halts Work With Mercor After Major AI Data Breach
+      url: https://news.google.com/rss/articles/CBMihwFBVV95cUxOeGJsdFRDb0QyNGNjNktKMmY1U1lYelZKOXc5S0R1bTRYVHZkdXlrd3J5UkpFem5FMFllWVFiQ3NoY3YxcmE3Tm8zY01ScUJuOFZKc2JMUTFndGNoenhFcWh3UnFFOHExTkxmbTFDTjVWVFphcVlVMkFBV2Z2SEt4SW94ai1qb2c
+      source: TechJuice
+      published: '2026-11-27T05:18:30+00:00'
+    published: '2026-11-27T05:18:30+00:00'
+  - id: 91e4bf427b5a
+    rank: 2
+    title: How AI Is Changing Software Supply Chain Attacks
+    summary: OX Security analyzed how attackers use automation and AI to scale malicious packages and
+      repository compromises across modern software build pipelines.
+    url: https://news.google.com/rss/articles/CBMimwFBVV95cUxQdm9DMGdhQW5TR2N2OWRCMHgwUUppWW4zQ2VUT3JEckx3YWgzVzRNaTFVRnJ5YnBpcUM4WGYxSHBrWnFVdTcxQWNrWVZnWXlsZEtCWlQ1Sk1LWE83S0NpVG9hVDMteFZXZUU0M0ZIQzJnMTFiN3hNODV0akFqaGdvLUh1NVM3NERQbXFueHVHUnI4dWJIbEJtYzFYYw
+    image: ''
+    sources:
+    - OX Security
+    labels:
+    - Software Supply Chain
+    - AI
+    - CI/CD
+    rationale: Concrete analysis of evolving supply-chain attack techniques.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 91e4bf427b5a
+    cluster_key: attacks-chain-changing-how-software-supply
+    coverage:
+    - title: 'Plug and Pray: How AI Is Changing Software Supply Chain Attacks'
+      url: https://news.google.com/rss/articles/CBMimwFBVV95cUxQdm9DMGdhQW5TR2N2OWRCMHgwUUppWW4zQ2VUT3JEckx3YWgzVzRNaTFVRnJ5YnBpcUM4WGYxSHBrWnFVdTcxQWNrWVZnWXlsZEtCWlQ1Sk1LWE83S0NpVG9hVDMteFZXZUU0M0ZIQzJnMTFiN3hNODV0akFqaGdvLUh1NVM3NERQbXFueHVHUnI4dWJIbEJtYzFYYw
+      source: OX Security
+      published: '2026-11-27T15:26:20+00:00'
+    published: '2026-11-27T15:26:20+00:00'
+  - id: 3f37a934de3b
+    rank: 3
+    title: 'Eclypsium: Exploited Infrastructure Flaws Stem From Bundled Third-Party Software'
+    summary: Eclypsium's November InfraTrust report finds that most infrastructure security advisories
+      tied to exploited vulnerabilities over the past month stem from flaws in third-party software bundled
+      into network appliances rather than code written by the appliance vendors themselves. The analysis
+      underscores how hardware and appliance owners must track the full component software stack of their
+      devices to assess real supply-chain exposure and prioritize mitigations.
+    url: https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances
+    image: https://www.bleepstatic.com/content/hl-images/2026/07/21/infratrust.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - supply chain
+    - critical infrastructure
+    - vulnerability research
+    rationale: Concrete analysis of exploited flaws in third-party components bundled into network appliances
+      — a recurring supply-chain risk pattern with actionable takeaways for infrastructure operators.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3f37a934de3b
+    cluster_key: bundled-eclypsium-exploited-flaws-from-infrastructure-party-software-stem-third
+    coverage:
+    - title: InfraTrust warns of exploited supply chain flaws in network appliances
+      url: https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances
+      source: BleepingComputer
+      published: '2026-11-25T15:00:00+00:00'
+    published: '2026-11-25T15:00:00+00:00'
+    is_carryover: true
+  threats:
+  - id: c0e7ffea55d0
+    rank: 1
+    title: Iranian Group Volant Manticore Targets Cypriot Organizations in Espionage Push
+    summary: Threat researchers uncovered a Volant Manticore espionage campaign targeting Cypriot organizations
+      to collect intelligence for Tehran.
+    url: https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt08316e419aab95b8/6b071dfb870042f8e04904af/cyprus-tunart-GettyImages-961759390.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - Iran
+    - Volant Manticore
+    - Espionage
+    - Cyprus
+    rationale: New regional targeting by Iranian APT Volant Manticore.
+    is_update: true
+    supersedes: b4625bd2fcb0
+    what_changed: Researchers revealed active Volant Manticore targeting of Cypriot organizations.
+    cluster: b4625bd2fcb0
+    cluster_key: cypriot-espionage-group-iranian-manticore-organizations-push-targets-volant
+    coverage:
+    - title: Cyprus Becomes Espionage Target for Iranian Hackers
+      url: https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers
+      source: Dark Reading
+      published: '2026-11-26T08:00:00+00:00'
+    published: '2026-11-26T08:00:00+00:00'
+  - id: f0f01bf204b3
+    rank: 2
+    title: Settra Ransomware Group Profiled With Leak Site, TTPs, and Indicators
+    summary: SOCRadar detailed the emerging Settra ransomware operation, documenting its extortion leak
+      site, attack techniques, and indicators of compromise for defenders.
+    url: https://news.google.com/rss/articles/CBMid0FVX3lxTE5kV25fSU5Fd1N0cTNwODgxYlZwUTNOdEVocGtxakFzWkZfS1BlNGRLNjd2a2pHOS1HRFNDa2VQbThvT1ZMT2hTS25ReGNneXlCNHJ2dXE3ZU50T1l1aWJRZ0lxQm9PMFBaeEw0Z2hSN1F6OFFBN2FJ
+    image: ''
+    sources:
+    - SOCRadar
+    labels:
+    - Ransomware
+    - Settra
+    - IOCs
+    - Threat Intel
+    rationale: Actionable TTPs and IOCs for an active ransomware group.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f0f01bf204b3
+    cluster_key: and-group-indicators-leak-profiled-ransomware-settra-site-ttps-with
+    coverage:
+    - title: 'Settra Ransomware Group: Victims, Leak Site, TTPs & IOCs'
+      url: https://news.google.com/rss/articles/CBMid0FVX3lxTE5kV25fSU5Fd1N0cTNwODgxYlZwUTNOdEVocGtxakFzWkZfS1BlNGRLNjd2a2pHOS1HRFNDa2VQbThvT1ZMT2hTS25ReGNneXlCNHJ2dXE3ZU50T1l1aWJRZ0lxQm9PMFBaeEw0Z2hSN1F6OFFBN2FJ
+      source: SOCRadar
+      published: '2026-11-27T08:00:00+00:00'
+    published: '2026-11-27T08:00:00+00:00'
+  - id: 420f481ee7bd
+    rank: 3
+    title: Ransomware Attack Cripples Chinese Manufacturer After Backup Failure
+    summary: A ransomware intrusion disrupted production at a Chinese manufacturing company after backup
+      recovery mechanisms failed to restore affected systems.
+    url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmI3NEUyaGhPYlF0Rm9ZaHl0YlM5TS0wcE5ocVF5a2JLVVFYM0xIRmdfMzlyZFVUamZJTWpUeTlMaDJ5VVNaZEpLaHRENUdocmRSQzUzQWlFMXRnOTA2NGRyV1BZejZTQVd3dGdESE1NNDZTT3NzSENFVllyRDE5Mk0zUUNlbDdJc3lWTWt5NzZHWkU1R1J0U0taX284REE
+    image: ''
+    sources:
+    - SC Media
+    labels:
+    - Ransomware
+    - Manufacturing
+    - Backups
+    rationale: Operational impact case study highlighting ransomware resilience risks.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 420f481ee7bd
+    cluster_key: after-attack-backup-chinese-cripples-failure-manufacturer-ransomware
+    coverage:
+    - title: Ransomware attack cripples a Chinese manufacturer after backup failure
+      url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmI3NEUyaGhPYlF0Rm9ZaHl0YlM5TS0wcE5ocVF5a2JLVVFYM0xIRmdfMzlyZFVUamZJTWpUeTlMaDJ5VVNaZEpLaHRENUdocmRSQzUzQWlFMXRnOTA2NGRyV1BZejZTQVd3dGdESE1NNDZTT3NzSENFVllyRDE5Mk0zUUNlbDdJc3lWTWt5NzZHWkU1R1J0U0taX284REE
+      source: SC Media
+      published: '2026-11-27T14:23:07+00:00'
+    published: '2026-11-27T14:23:07+00:00'
+  vulnerabilities:
+  - id: e16a3a89afe4
+    rank: 1
+    title: Drupal Core CVE-2026-136716 Site-Takeover Flaw Added to CISA KEV Amid Active Exploitation
+    summary: Drupal warned of a critical flaw (CVE-2026-136716) in Drupal Core's installer handling that
+      lets unauthenticated attackers take over sites in incomplete installation states; CISA added it
+      to KEV with a Nov 30 federal remediation deadline.
+    url: https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy2EcytpsKiKLhUfvQEADKBG6Ht2NprR2VIhIXPJcNQMIGqKT20l0afBPUVhehKFhRzpkHvl3Qu_qaPjFL3L4UsLYH3L4C1DM63zqskhJV1UAjaPqONaEbNkBFsxVDX2jpPZrMym52WvBx2pHktUiRfdXOcp_23xjTdUOxxjxJtI906XLMmw258Bjah1J2/s1600/drupal-rce.png
+    sources:
+    - The Hacker News
+    - CISA KEV
+    labels:
+    - Drupal
+    - CVE-2026-136716
+    - CISA KEV
+    - Zero-Day
+    - RCE
+    rationale: Actively exploited critical site-takeover flaw added to CISA KEV.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e16a3a89afe4
+    cluster_key: 136716-2026-added-amid-cisa-core-cve-drupal-flaw-kev-site-takeover
+    coverage:
+    - title: Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation
+      url: https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html
+      source: The Hacker News
+      published: '2026-11-26T07:02:34+00:00'
+    - title: 'CISA adds CVE-2026-136716 to Known Exploited Vulnerabilities: Drupal Core Improper Check
+        for Unusual or Exceptional Conditions Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-136716
+      source: CISA KEV
+      published: '2026-11-27T12:00:00+00:00'
+    published: '2026-11-26T07:02:34+00:00'
+  - id: 35e213eed3ee
+    rank: 2
+    title: CISA Adds 10 Exploited Flaws Across Mitel, Juniper, Vates, and Danfoss to KEV
+    summary: CISA added 10 actively exploited vulnerabilities to its KEV catalog, including five Mitel
+      MiCollab bugs (such as arbitrary file upload CVE-2026-133275) alongside Juniper Session Smart Conductor,
+      Vates, and Danfoss flaws.
+    url: https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht82Zul6A6D_rTYZuOr0QQWkA4p8kQXRI-4qAYhdGBdTR0ZNzlHkHCiz3eSv5wm9Gq1rADX0CIEBUu08HBUbWd4fVKtL6f7UrWcaa_nVetYt0DyPj2-f_yM80HEIUbuy57mpftPYHHp1FKCNXvkDnFtsj-V5PWGUvWiNL38OKY3EIKUwKHuoKsIc4oSXeC/s1600/mitel.jpg
+    sources:
+    - The Hacker News
+    - CCB Belgium
+    - eSecurity Planet
+    labels:
+    - CISA KEV
+    - Mitel
+    - Juniper
+    - Active Exploitation
+    rationale: Broad wave of actively exploited enterprise and infrastructure flaws.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 35e213eed3ee
+    cluster_key: across-adds-and-cisa-danfoss-exploited-flaws-juniper-kev-mitel-vates
+    coverage:
+    - title: Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products
+      url: https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html
+      source: The Hacker News
+      published: '2026-11-26T06:44:46+00:00'
+    - title: 'Warning: Actively Exploited Critical Vulnerabilities in Mitel MiCollab, Patch Immediately!'
+      url: https://news.google.com/rss/articles/CBMiugFBVV95cUxOYXdBRDFTWEJZT05QVXRibUp1aWVpd0Y3Ui1tZU1na0Nia19SMmh1MEFEdm83UlEzWmNNSHJQZU1tQ2YzeEs3ZjFwUlN6dk94d2loSWptYzdtblByLUhTM2ZjVl80QVRidXRzTnFaNzNXNHo2MXBVVHNfNlUydC1Bd1ByazMwc2ZGRkJLMzhYVThXY2M0T29nU2RlUzA4MndqZThfZzRjQUt3aUV2RzVXaUlXY2JkQk9odHc
+      source: CCB Belgium
+      published: '2026-11-26T18:59:23+00:00'
+    - title: CISA Adds Exploited Juniper Session Smart Conductor RCE to KEV
+      url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRUZUcVRKdXl2aHNqN08yZVVhWE1RcGdqdDI1TGZuZ0RfamFabF9zd3NUbWdsdFZYbTVCUVV2am9NMUZ5TWtZQXFqYi1icExLRW5SdnA3WENhN0JVU3Buek1yUmlWSmhEdmRkazJyWkxkY0tSLVIwckZrNml5MVBKN3IyZVliSEtmVEl6NUhpeV81RVdhUFRoMjRUNVhvcHFoRWRHUE05aWtoOHVoODVlbnlodXpwOTFt
+      source: eSecurity Planet
+      published: '2026-11-26T23:05:33+00:00'
+    published: '2026-11-26T06:44:46+00:00'
+  - id: aab4e43c1f40
+    rank: 3
+    title: Broadcom Patches Two High-Impact VMware vCenter Bugs
+    summary: Broadcom shipped fixes for two severe remote flaws affecting VMware vCenter Server management
+      appliances.
+    url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1VvYWlkeE9JUk5mSE1jN2RHS1FuZjdFR0dlUnFkRzVDeU9wMWNWc01teWoxZ2ZOa2tZYVZRYUZNaG1namFQanpZSm9ROU9XcHg4MlRZYV9iRkJhS3J3VXNnbUJCTkYyUTlZT3ZVYVRmc0prdEFjdjJWZGZnSmk1YW9GQTN0OEt1cXhvUXlickxsUG5qTFdPYzkzdjFxQUZLU0loVlUtX0RXMGdMM1RoVk8tVUVQaHVx
+    image: ''
+    sources:
+    - Cyber Daily
+    labels:
+    - VMware
+    - vCenter
+    - Broadcom
+    - Critical Vulnerability
+    rationale: Critical virtualization management plane vulnerabilities requiring immediate patching.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: aab4e43c1f40
+    cluster_key: broadcom-bugs-high-impact-patches-two-vcenter-vmware
+    coverage:
+    - title: Patch now! Broadcom discloses pair of critical VMware vCenter vulnerabilities
+      url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1VvYWlkeE9JUk5mSE1jN2RHS1FuZjdFR0dlUnFkRzVDeU9wMWNWc01teWoxZ2ZOa2tZYVZRYUZNaG1namFQanpZSm9ROU9XcHg4MlRZYV9iRkJhS3J3VXNnbUJCTkYyUTlZT3ZVYVRmc0prdEFjdjJWZGZnSmk1YW9GQTN0OEt1cXhvUXlickxsUG5qTFdPYzkzdjFxQUZLU0loVlUtX0RXMGdMM1RoVk8tVUVQaHVx
+      source: Cyber Daily
+      published: '2026-11-27T02:31:03+00:00'
+    published: '2026-11-27T02:31:03+00:00'
+  - id: cd291a968ca9
+    rank: 4
+    title: Joomla! Releases Patches for 58 CMS Vulnerabilities
+    summary: The Joomla! Project shipped security releases resolving 58 CMS defects—four critical, 23
+      high, 29 medium, and two low—flagged by Belgium's CERT.
+    url: https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTJfTjRqLXRJQWwyeW9vbUhUWVdORzZjR2ljbEVTSlZVWWtudkdEU1ZsSXhTb2hyLUxTS0FJX1JYdk1NM0t6bTcxY3J0eWtEOW56d2VMS21BTGExQnlvNXY3MTh2OWIyMWFiYjdIYUN4Vi1WQUhINGNseGl3aFJKNHE4TGtHUk9OcVc2aFRFd2NJTDFHQk1fSXNIUndFMkRRWk9UaFFURmZodWNXblpzRC1PcXE5QVBCbWRUQ3ZDQQ
+    image: ''
+    sources:
+    - CCB Belgium
+    labels:
+    - Joomla
+    - CMS
+    - Patch
+    rationale: Large CMS security release with multiple critical vulnerabilities.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: cd291a968ca9
+    cluster_key: cms-for-joomla-patches-releases-vulnerabilities
+    coverage:
+    - title: 'Warning: Joomla! released security patches for 58 vulnerabilities, including 4 critical,
+        23 high, 29 medium and 2 low. Patch Immediately! | CCB Belgium'
+      url: https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTJfTjRqLXRJQWwyeW9vbUhUWVdORzZjR2ljbEVTSlZVWWtudkdEU1ZsSXhTb2hyLUxTS0FJX1JYdk1NM0t6bTcxY3J0eWtEOW56d2VMS21BTGExQnlvNXY3MTh2OWIyMWFiYjdIYUN4Vi1WQUhINGNseGl3aFJKNHE4TGtHUk9OcVc2aFRFd2NJTDFHQk1fSXNIUndFMkRRWk9UaFFURmZodWNXblpzRC1PcXE5QVBCbWRUQ3ZDQQ
+      source: CCB Belgium
+      published: '2026-11-27T08:00:00+00:00'
+    published: '2026-11-27T08:00:00+00:00'
+  - id: 3bf1a878160a
+    rank: 5
+    title: Palo Alto Assigns CVE-2026-46300 to Fragnesia PAN-OS Firewall Attacks
+    summary: Palo Alto Networks published CVE-2026-46300 for the Fragnesia bug and confirmed threat actors
+      are targeting exposed PAN-OS firewalls.
+    url: https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FSSlN6NjZrbi1MclpPSk9ZaTZFLWFiUGVLUkJJMURzOU1FZjAzeXdyRk9jbnFDbHN2NjVHQUw3a2ctWUlVVGcxdC1MM1ZxOVRLcnFHbm9EVmRxc3lHajZLdVdqVmFpWHBKNHl1R1dZcmY5OFFpNUhFdl85OXZqSjZ5SktyMUpQMDVXaXlwaHhZN2NDaWxLaDBXZw
+    image: ''
+    sources:
+    - Pasquale Pillitteri
+    labels:
+    - Palo Alto
+    - PAN-OS
+    - CVE-2026-46300
+    - Firewall
+    rationale: Follow-up CVE assignment and vendor confirmation on actively exploited firewall flaw.
+    is_update: true
+    supersedes: dd04dd39ced9
+    what_changed: Palo Alto Networks assigned CVE-2026-46300 and confirmed active exploitation.
+    cluster: dd04dd39ced9
+    cluster_key: 2026-46300-alto-assigns-attacks-cve-firewall-fragnesia-palo-pan
+    coverage:
+    - title: Fragnesia CVE-2026-46300, Palo Alto confirms attacks on its firewalls
+      url: https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FSSlN6NjZrbi1MclpPSk9ZaTZFLWFiUGVLUkJJMURzOU1FZjAzeXdyRk9jbnFDbHN2NjVHQUw3a2ctWUlVVGcxdC1MM1ZxOVRLcnFHbm9EVmRxc3lHajZLdVdqVmFpWHBKNHl1R1dZcmY5OFFpNUhFdl85OXZqSjZ5SktyMUpQMDVXaXlwaHhZN2NDaWxLaDBXZw
+      source: Pasquale Pillitteri
+      published: '2026-11-27T21:13:08+00:00'
+    published: '2026-11-27T21:13:08+00:00'
