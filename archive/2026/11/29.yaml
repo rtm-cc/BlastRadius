@@ -1,0 +1,808 @@
+date: '2026-11-29'
+updated_at: '2026-11-29T07:05:00+00:00'
+topics:
+  ai_security:
+  - id: 05def9e29a38
+    rank: 1
+    title: 'Agent Security: Managing Prompt Injection and Tool Permissions'
+    summary: Technical breakdown of prompt injection attack paths against tool-using AI agents and the
+      permission boundaries required to prevent unauthorized actions.
+    url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBrQVVDbWxPeExfY1BHLVAyN05RdFA0Nm9zcDk4ejVfdlo3Q0lXQ25Zb2Y4UDdYTzB6bDRROUhKcEhuNmlKeGFDRTExOFNENWdidzFSRE5ra1NzRmhseEZoM2dSODF0eU1jT0xPV190bHlfSkxJWmxtUDBDRzlfazQ
+    image: ''
+    sources:
+    - MLQ.ai
+    labels:
+    - AI Agents
+    - Prompt Injection
+    - Permissions
+    rationale: Core AI agent security permission and prompt-injection analysis.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 05def9e29a38
+    cluster_key: agent-and-injection-managing-permissions-prompt-security-tool
+    coverage:
+    - title: 'Agent security: prompt injection and permissions'
+      url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBrQVVDbWxPeExfY1BHLVAyN05RdFA0Nm9zcDk4ejVfdlo3Q0lXQ25Zb2Y4UDdYTzB6bDRROUhKcEhuNmlKeGFDRTExOFNENWdidzFSRE5ra1NzRmhseEZoM2dSODF0eU1jT0xPV190bHlfSkxJWmxtUDBDRzlfazQ
+      source: MLQ.ai
+      published: '2026-11-29T15:40:30+00:00'
+    published: '2026-11-29T15:40:30+00:00'
+  - id: f9b56f1bb0b4
+    rank: 2
+    title: AI Shopping Assistants Risk Creating Backdoors Into Corporate Networks
+    summary: Analysis warning how browser-integrated AI shopping assistants can expose corporate sessions
+      and act as indirect backdoors into enterprise networks during holiday shopping.
+    url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTzBiaWlVU2c0Z3FsZjV1QzdPUnlFRUhwaDVLazUzWC05dV9qekNabGh1ZHBMUURqcGxuZTJEbjZuU2xNOGhNWlpEMVlqSnplT2N1ZTd1S1BFMXZzQ0xrendJcmRyYzBTRE0tZzRvN1ZibUFTZHdzUDlrX2tEOEFpbkNkaWRzb2pmRm5FNVFuY00teHJXZ05aODFkblhZc2lXeExyMzU1VzBrUHR6RzA1Q05vcnJ2TDdFb2VTbld5ZTZmV1p1SWx4RzVvNzczM1Vk
+    image: ''
+    sources:
+    - iTWire
+    labels:
+    - AI Agents
+    - Enterprise Risk
+    - Browser Security
+    rationale: Practical enterprise risk from consumer AI browser assistants.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f9b56f1bb0b4
+    cluster_key: assistants-backdoors-corporate-creating-into-networks-risk-shopping
+    coverage:
+    - title: Your AI shopping assistant could be a backdoor into your work network this Black Friday
+      url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTzBiaWlVU2c0Z3FsZjV1QzdPUnlFRUhwaDVLazUzWC05dV9qekNabGh1ZHBMUURqcGxuZTJEbjZuU2xNOGhNWlpEMVlqSnplT2N1ZTd1S1BFMXZzQ0xrendJcmRyYzBTRE0tZzRvN1ZibUFTZHdzUDlrX2tEOEFpbkNkaWRzb2pmRm5FNVFuY00teHJXZ05aODFkblhZc2lXeExyMzU1VzBrUHR6RzA1Q05vcnJ2TDdFb2VTbld5ZTZmV1p1SWx4RzVvNzczM1Vk
+      source: iTWire
+      published: '2026-11-29T22:09:29+00:00'
+    published: '2026-11-29T22:09:29+00:00'
+  - id: ffd14973aa06
+    rank: 3
+    title: AI-Assisted Vulnerability Discovery Surges as PHP2Shell and Node2Shell Expose Risks
+    summary: Report examining the surge in AI-assisted vulnerability discovery and exploitation following
+      widespread web exposure to PHP2Shell and Node2Shell flaws.
+    url: https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzR1JMZEFrb1BhN0lEaE5wNGViQUU1RC1ueUpCWkV3WjNmQk1WQUowY0dsbnQ2dWxxY3JF
+    image: ''
+    sources:
+    - Howl.Link
+    labels:
+    - AI Exploitation
+    - Vulnerability Discovery
+    - Web Security
+    rationale: Covers AI-accelerated exploit discovery in real-world web flaws.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ffd14973aa06
+    cluster_key: and-assisted-discovery-expose-node2shell-php2shell-risks-surges-vulnerability
+    coverage:
+    - title: AI-Assisted Vulnerability Discovery Surges as PHP2Shell and Node2Shell Expose Web-Wide Exposure
+        + Video
+      url: https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzR1JMZEFrb1BhN0lEaE5wNGViQUU1RC1ueUpCWkV3WjNmQk1WQUowY0dsbnQ2dWxxY3JF
+      source: Howl.Link
+      published: '2026-11-29T23:33:40+00:00'
+    published: '2026-11-29T23:33:40+00:00'
+  - id: af6767ab5e6c
+    rank: 4
+    title: Viral Gemini 4 Neon and Opus 5.5 Jailbreak Prompt Circulates Without Proof
+    summary: Security researcher Pasquale Pillitteri analyzed a viral X prompt claiming to jailbreak Gemini
+      4 Neon and Opus 5.5, finding no reproducible proof behind the claim.
+    url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFnU1l0bVZfbTBDN3dFR2pGc05abGlxZ2N2Z2N1bVF6enQ2RF9RX0pDc2NsbnlZd19qZkh2NXBIV2tFcmpiVFEwTk9mWktNd3l3NXFPbkRSWlcyb0prWHR1aEhxeTZIek50a24tSXNsRGlfS3l4Q294QS1ncU44cTQ2eUtheVBVM2EwdEJsbXBwa29YOGZTLW1tTjc2TGM
+    image: ''
+    sources:
+    - Pasquale Pillitteri
+    labels:
+    - Jailbreak
+    - LLM Security
+    - Verification
+    rationale: Debunking and analysis of viral frontier-model jailbreak claims.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: af6767ab5e6c
+    cluster_key: and-circulates-gemini-jailbreak-neon-opus-prompt-proof-viral-without
+    coverage:
+    - title: Gemini 4 Neon and Opus 5.5 jailbreak, a viral X prompt and no proof
+      url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFnU1l0bVZfbTBDN3dFR2pGc05abGlxZ2N2Z2N1bVF6enQ2RF9RX0pDc2NsbnlZd19qZkh2NXBIV2tFcmpiVFEwTk9mWktNd3l3NXFPbkRSWlcyb0prWHR1aEhxeTZIek50a24tSXNsRGlfS3l4Q294QS1ncU44cTQ2eUtheVBVM2EwdEJsbXBwa29YOGZTLW1tTjc2TGM
+      source: Pasquale Pillitteri
+      published: '2026-11-29T16:50:05+00:00'
+    published: '2026-11-29T16:50:05+00:00'
+  breaches:
+  - id: 87b0e661bcb3
+    rank: 1
+    title: Decathlon Supplier Breach Exposes 137,535 Customer Accounts
+    summary: Decathlon confirmed a breach at an external service provider after 137,535 unique email addresses,
+      names, phone numbers, physical addresses, and order details dating back to 2021 appeared on a hacking
+      forum; passwords and banking data were unaffected.
+    url: https://haveibeenpwned.com/Breach/Decathlon
+    image: https://haveibeenpwned.com/Images/OG/Decathlon
+    sources:
+    - Have I Been Pwned
+    labels:
+    - Data Breach
+    - Retail
+    - HIBP
+    - Third-Party Breach
+    rationale: Verified HIBP breach disclosure affecting 137,535 accounts.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 87b0e661bcb3
+    cluster_key: 137-535-accounts-breach-customer-decathlon-exposes-supplier
+    coverage:
+    - title: Decathlon - 137,535 breached accounts
+      url: https://haveibeenpwned.com/Breach/Decathlon
+      source: Have I Been Pwned
+      published: '2026-11-29T23:50:14+00:00'
+    published: '2026-11-29T23:50:14+00:00'
+  - id: 40f5ae8ac44c
+    rank: 2
+    title: South Korea Discloses Exposure of 113,855 Postal User Records
+    summary: South Korean officials reported an incident exposing personal records belonging to 113,855
+      postal service users.
+    url: https://news.google.com/rss/articles/CBMipAFBVV95cUxNOC05NHNvOERnZ0tZMXU1ZkZRRmpkeGxYN2hQQnZSc1p6MHMtWWtRSWJXZkdVMldPVmtQaDZRcll1X3VjTGZBUWpjQ1Y5NDhuSXhLVzdWT0xqMWdULWhoTko0bWdwTUEzcGhHZTlyZ3ViM24yNmtMclR3dmt3aFVpRVFsRWw3MjY0MFhPb0hFbDRId1hWalVEa2xaa3JSMUlnMUVZYtIBqgFBVV95cUxQbW1xOE03elp4X1o1QjFOWWlZZEVreV93cnJzMGYzWHJTYmtMaDVjZ1Z4bUVpRGNCeE1UYTlzZ28zUzRGR2ttT3h1QjRvaWw5UWJPaWRJb1phWWc2eGw3RTFYS3lkYXhOSkppd0sxajgySTNnZXNDc1pyaUloQV9obGhGXzZ1SkkxT1R0QnZOcjRuSjdaSjRGQktJQkRMZVZwVXJzenFjck9sdw
+    image: ''
+    sources:
+    - upi
+    labels:
+    - Government
+    - South Korea
+    - Data Breach
+    rationale: Confirmed public-sector breach affecting over 113,000 people.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 40f5ae8ac44c
+    cluster_key: 113-855-discloses-exposure-korea-postal-records-south-user
+    coverage:
+    - title: South Korea confirms data breach affecting 113,855 postal customers
+      url: https://news.google.com/rss/articles/CBMipAFBVV95cUxNOC05NHNvOERnZ0tZMXU1ZkZRRmpkeGxYN2hQQnZSc1p6MHMtWWtRSWJXZkdVMldPVmtQaDZRcll1X3VjTGZBUWpjQ1Y5NDhuSXhLVzdWT0xqMWdULWhoTko0bWdwTUEzcGhHZTlyZ3ViM24yNmtMclR3dmt3aFVpRVFsRWw3MjY0MFhPb0hFbDRId1hWalVEa2xaa3JSMUlnMUVZYtIBqgFBVV95cUxQbW1xOE03elp4X1o1QjFOWWlZZEVreV93cnJzMGYzWHJTYmtMaDVjZ1Z4bUVpRGNCeE1UYTlzZ28zUzRGR2ttT3h1QjRvaWw5UWJPaWRJb1phWWc2eGw3RTFYS3lkYXhOSkppd0sxajgySTNnZXNDc1pyaUloQV9obGhGXzZ1SkkxT1R0QnZOcjRuSjdaSjRGQktJQkRMZVZwVXJzenFjck9sdw
+      source: upi
+      published: '2026-11-29T23:27:16+00:00'
+    published: '2026-11-29T23:27:16+00:00'
+  - id: cf5f3de9132a
+    rank: 3
+    title: Hi-View Resources Loses $1.64M in Fraudulent Wire Cyberattack
+    summary: Canadian mineral explorer Hi-View Resources disclosed a cyberattack that led to a fraudulent
+      wire transfer of C$1,564,777 ($1.64 million) to a third-party account.
+    url: https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - Wire Fraud
+    - Financial Loss
+    - Cyberattack
+    rationale: Confirmed corporate financial loss from cyberattack.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: cf5f3de9132a
+    cluster_key: 64m-cyberattack-fraudulent-loses-resources-view-wire
+    coverage:
+    - title: 'AU: Hi-View Resources loses $1.64 million in cyberattack'
+      url: https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack
+      source: DataBreaches.net
+      published: '2026-11-30T00:39:15+00:00'
+    published: '2026-11-30T00:39:15+00:00'
+  - id: 0ea140a7a5b0
+    rank: 4
+    title: Nevada County Issues Data Breach Notice for ECM and HOME Team Clients
+    summary: Nevada County published an official breach notification alerting clients of its ECM and HOME
+      Team programs to potential personal data exposure.
+    url: https://news.google.com/rss/articles/CBMiakFVX3lxTE92ODAycXAyTDQ5dFp1a2Jxd1RLdzV1T0JTQklQYXE1bmNiQ0RlSERwcG5WSlpGZFJ2OWdfN1QxU1pxMTR6aU1McEYxSENKNzlOdGZjNU1UMXdITWZ1ZGM0VWZyd3VaZzk1RUE
+    image: ''
+    sources:
+    - Nevada County (.gov)
+    labels:
+    - Government
+    - Healthcare
+    - Breach Notice
+    rationale: Official local government breach notification.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0ea140a7a5b0
+    cluster_key: and-breach-clients-county-data-ecm-for-home-issues-nevada-notice-team
+    coverage:
+    - title: Important Notice of Data Breach for ECM/HOME Team Clients
+      url: https://news.google.com/rss/articles/CBMiakFVX3lxTE92ODAycXAyTDQ5dFp1a2Jxd1RLdzV1T0JTQklQYXE1bmNiQ0RlSERwcG5WSlpGZFJ2OWdfN1QxU1pxMTR6aU1McEYxSENKNzlOdGZjNU1UMXdITWZ1ZGM0VWZyd3VaZzk1RUE
+      source: Nevada County (.gov)
+      published: '2026-11-29T04:58:21+00:00'
+    published: '2026-11-29T04:58:21+00:00'
+  fraud_phishing:
+  - id: 6f9aba3f5c90
+    rank: 1
+    title: AI-Generated Email Scam Dupes Firm Out of Rs 7 Lakh
+    summary: Attackers used convincing AI-crafted email impersonation to defraud a company out of Rs 7
+      lakh via unauthorized payment redirection.
+    url: https://news.google.com/rss/articles/CBMitwFBVV95cUxQVF91cGxVT08wWFM1T1lPd2VKYWh5RllDSFYtTkN1Y0p2QVBmSFYtVVdwTklXMGs3RDlXYkVJdnN6TUlKTmcycWRIUEZEcExmVllEMHpjZTlvbXVybndXY0tHVGJIMDBzUWhyUnc5QVBqNXdyckJ1aFhPRk5zeFRCN25QWnhWclNBcklweHdnWHZycE9yU0E3eE1hd3N2NkNtdW1xcFVHdGFPTVVLSGdodGlRN2JxeEHSAbwBQVVfeXFMTlFqYjYyVVo3QkVBTWxobGVoSXFsU2puYUFvLXE1LUNTUjA2Y1o4eDAyVm5jQndZMnFNcFpJWUdxQ1ZOYWQ4RnI2VVQyVFZCTFBYaUpuaHJHdU9IbjI0SXFmb3IxWmYzYmVEcjRJSmN1UFl6cTNVU1VGZUZZcGFxMEtZV2kydjU3RkNyMVduUUIzUUg0MF9HT05fazRGeExOcm8tRkhtMU1UZEJQVW92TEpVZk1zbGV2dmp4Ukg
+    image: ''
+    sources:
+    - The Times of India
+    labels:
+    - BEC
+    - AI Phishing
+    - Email Scam
+    rationale: Real-world AI-assisted business email scam case.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6f9aba3f5c90
+    cluster_key: dupes-email-firm-generated-lakh-out-scam
+    coverage:
+    - title: AI email scam dupes city firmof Rs 7 lakh
+      url: https://news.google.com/rss/articles/CBMitwFBVV95cUxQVF91cGxVT08wWFM1T1lPd2VKYWh5RllDSFYtTkN1Y0p2QVBmSFYtVVdwTklXMGs3RDlXYkVJdnN6TUlKTmcycWRIUEZEcExmVllEMHpjZTlvbXVybndXY0tHVGJIMDBzUWhyUnc5QVBqNXdyckJ1aFhPRk5zeFRCN25QWnhWclNBcklweHdnWHZycE9yU0E3eE1hd3N2NkNtdW1xcFVHdGFPTVVLSGdodGlRN2JxeEHSAbwBQVVfeXFMTlFqYjYyVVo3QkVBTWxobGVoSXFsU2puYUFvLXE1LUNTUjA2Y1o4eDAyVm5jQndZMnFNcFpJWUdxQ1ZOYWQ4RnI2VVQyVFZCTFBYaUpuaHJHdU9IbjI0SXFmb3IxWmYzYmVEcjRJSmN1UFl6cTNVU1VGZUZZcGFxMEtZV2kydjU3RkNyMVduUUIzUUg0MF9HT05fazRGeExOcm8tRkhtMU1UZEJQVW92TEpVZk1zbGV2dmp4Ukg
+      source: The Times of India
+      published: '2026-11-29T17:40:00+00:00'
+    published: '2026-11-29T17:40:00+00:00'
+  - id: 7b462966ade9
+    rank: 2
+    title: Holiday Shopping Scams Cost New Hampshire Consumers Millions
+    summary: Consumer protection authorities highlighted widespread holiday shopping fraud and fake storefront
+      lures costing New Hampshire shoppers millions.
+    url: https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZOZ0tzS3kzYTBWUHl4eTBCYmtycFFTaU1Kc1h1ZVVnd3Y4RW9yVWxINVFFWWFDSDlVQ2FjR19aOWtzRVV1a0JRVUpUZjVFZnZwNmtpZnZ2YVZ4TGR0U3NYSmpNcW55OGpGblprdExMYjFpSzM1VF9OdktGUUxZQkNweU1oVmhySjNEc2prQnlOOXlVS293WDRBaVFzQ1BxU2pndTFrS19nalktMHpz
+    image: ''
+    sources:
+    - Nashua Ink Link
+    labels:
+    - Shopping Scams
+    - Fraud
+    - Consumers
+    rationale: Seasonal consumer fraud campaign impact.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7b462966ade9
+    cluster_key: consumers-cost-hampshire-holiday-millions-new-scams-shopping
+    coverage:
+    - title: It’s the most scam-able time of the year, and costs New Hampshire shoppers millions
+      url: https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZOZ0tzS3kzYTBWUHl4eTBCYmtycFFTaU1Kc1h1ZVVnd3Y4RW9yVWxINVFFWWFDSDlVQ2FjR19aOWtzRVV1a0JRVUpUZjVFZnZwNmtpZnZ2YVZ4TGR0U3NYSmpNcW55OGpGblprdExMYjFpSzM1VF9OdktGUUxZQkNweU1oVmhySjNEc2prQnlOOXlVS293WDRBaVFzQ1BxU2pndTFrS19nalktMHpz
+      source: Nashua Ink Link
+      published: '2026-11-29T18:57:50+00:00'
+    published: '2026-11-29T18:57:50+00:00'
+  - id: 412b5f6a9b82
+    rank: 3
+    title: Fake Voicemail Page Turns Entire Webpage Into a Phishing Trap
+    summary: Attackers are deploying fake voicemail notification pages where the entire rendered webpage
+      acts as an interactive phishing lure to capture user credentials.
+    url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjc0Y1RGYUFWY3hMVmZ1bkFncDdmVjJSN1UyS09MV3gxTjRjUVFTXzZhMmRRajJ1NmY2YmVjaXVzV1BTZ2VDYzZkblFNZEl4UldFS3ZPeXRKel8yc1dfWXBydHBrVENlOHBHRzNsWUZKampDbklDSnFFX2FWbUdiY1BHcXQ4MEk3aTE1cGhyNDhVZUZDa2VjeHZ2NHU3OHYzZGtsMG5obTF5eWVKMVhPLWxWcXJ3Vlk4Njk0RmZZeU9ETjg
+    image: ''
+    sources:
+    - ET Edge Insights
+    labels:
+    - Phishing
+    - Voicemail Lure
+    - Credential Theft
+    rationale: Clever UX phishing trap defenders and users should recognize.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 412b5f6a9b82
+    cluster_key: entire-fake-into-page-phishing-trap-turns-voicemail-webpage
+    coverage:
+    - title: How a fake voicemail page turns an entire webpage into a phishing trap
+      url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjc0Y1RGYUFWY3hMVmZ1bkFncDdmVjJSN1UyS09MV3gxTjRjUVFTXzZhMmRRajJ1NmY2YmVjaXVzV1BTZ2VDYzZkblFNZEl4UldFS3ZPeXRKel8yc1dfWXBydHBrVENlOHBHRzNsWUZKampDbklDSnFFX2FWbUdiY1BHcXQ4MEk3aTE1cGhyNDhVZUZDa2VjeHZ2NHU3OHYzZGtsMG5obTF5eWVKMVhPLWxWcXJ3Vlk4Njk0RmZZeU9ETjg
+      source: ET Edge Insights
+      published: '2026-11-28T02:30:52+00:00'
+    published: '2026-11-28T02:30:52+00:00'
+    is_carryover: true
+  policy:
+  - id: 1c3cb6225210
+    rank: 1
+    title: Joint Korean-Cambodian Police Unit Apprehends 289 Scam Suspects
+    summary: A joint South Korean and Cambodian law enforcement task force apprehended 289 suspects over
+      the past year in an ongoing crackdown on cross-border scam compounds.
+    url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS0d5NVNfRTFSdXR6bFJtT3RRMnZGZEZYdjM1QVVRTjdGTjhJZzNTVDE1WnBEOGo0REpyVm8ta1U0Nm9fRHZiYWYyV3lURWp6SEdpSnBZZUw3Q1RQTTNUSHBlWFVNcmg1TUVSay1uTHI3MFRBQlg3ZDNxdmI5LUloNkhPWGo0WkJlOEhjR1dVc0dEYzRXbEM3MXhXdHA4ZmdjaUpiZW5aOTlvZmVSeURueG9pckVwaGlWQTltVmZ2cmpxX0Z3dHowNGE4OWwtMDJoMk1nakZpONIB3AFBVV95cUxOdi1pRHkyWG4zcUFfSzBIVnV1c09CT3BRbzVwYXlfNi16dXRrbk5PSko1VjBqS1dnUWxrelBnTzB2MnE1TkxJbjJCNFlONnRGV3BuRnVnWGExb2FFWWtFcWZDMDRIUWhzem44TTR3ODY0U3J6THBUVGhfOXVPd0ZJSlFtNE9GZXZsam9FVGdZenhodmxMOERCbEpxOW5yT2VyZ0ZIY1hEcFdwMHl3YWotX0EzazZnVGRPNm4yNGZKbEgtUmtZdVRsN3lxZDQyLUpsNnI3QU85MnZVTlgx
+    image: ''
+    sources:
+    - The Korea Times
+    - K-VIBE
+    - Korea JoongAng Daily
+    labels:
+    - Law Enforcement
+    - Scam Takedown
+    - Arrests
+    rationale: Major cross-border scam network arrests.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1c3cb6225210
+    cluster_key: 289-apprehends-cambodian-joint-korean-police-scam-suspects-unit
+    coverage:
+    - title: Joint team of Korean, Cambodian police apprehends 289 scam suspects over past year
+      url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS0d5NVNfRTFSdXR6bFJtT3RRMnZGZEZYdjM1QVVRTjdGTjhJZzNTVDE1WnBEOGo0REpyVm8ta1U0Nm9fRHZiYWYyV3lURWp6SEdpSnBZZUw3Q1RQTTNUSHBlWFVNcmg1TUVSay1uTHI3MFRBQlg3ZDNxdmI5LUloNkhPWGo0WkJlOEhjR1dVc0dEYzRXbEM3MXhXdHA4ZmdjaUpiZW5aOTlvZmVSeURueG9pckVwaGlWQTltVmZ2cmpxX0Z3dHowNGE4OWwtMDJoMk1nakZpONIB3AFBVV95cUxOdi1pRHkyWG4zcUFfSzBIVnV1c09CT3BRbzVwYXlfNi16dXRrbk5PSko1VjBqS1dnUWxrelBnTzB2MnE1TkxJbjJCNFlONnRGV3BuRnVnWGExb2FFWWtFcWZDMDRIUWhzem44TTR3ODY0U3J6THBUVGhfOXVPd0ZJSlFtNE9GZXZsam9FVGdZenhodmxMOERCbEpxOW5yT2VyZ0ZIY1hEcFdwMHl3YWotX0EzazZnVGRPNm4yNGZKbEgtUmtZdVRsN3lxZDQyLUpsNnI3QU85MnZVTlgx
+      source: The Korea Times
+      published: '2026-11-29T02:16:03+00:00'
+    - title: Joint team of S. Korean, Cambodian police apprehends 289 scam suspects over past year
+      url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tVHQyZ3gta0pTbHpaMjJJUUQwWlVycWxTUVMzTFBXa0ROWXhsRm9NR1FldUZUZDlCZHBQYnpyci1HcnJuaGtGRk93VWpKYy1WTGhPNVpR0gFWQVVfeXFMTW1UdDJneC1rSlNseloyMklRRDBaVXJxbFNRUzNMUFdrRE5ZeGxGb01HUWV1RlRkOUJkcFBienJyLUdycm5oa0ZGT3dVakpjLVZMaE81WlE
+      source: K-VIBE
+      published: '2026-11-29T02:00:58+00:00'
+    - title: Joint Korean-Cambodian police unit nabs 289 suspects in scam crackdown over past year
+      url: https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGlDQ2pUWmxfMFE2dWVORFc1Y18tdmM0ZzZlWmdhYTgzZ3IyWWlDTDAyS1J0N0paX2hGamJjN2hCRGtOWi12QllQeXpBZDlQT3o4SG9DeFRvMW9ONjRHV0hrTVBjX0ZMLVg0alpzZ0lvRlEzWDRFV0ZXMkFZLVRsU05jVFBuOXlDOUo5RnUtTFh1NzZ3dUdFb1BBMTdTNmNZWUVRVFVxZllhdS1VWDNGZmxCZ1F5d05sSlVhVzRlRHZWbzM4MmcwQzNYa1pISG8
+      source: Korea JoongAng Daily
+      published: '2026-11-29T05:21:07+00:00'
+    published: '2026-11-29T02:16:03+00:00'
+  - id: 9166a32b4fc9
+    rank: 2
+    title: Colombian Charged in US With Scamming Ransomware Attack Victims
+    summary: US prosecutors charged a Colombian national accused of running a scheme that defrauded victims
+      of ransomware attacks.
+    url: https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWt3dlJDR29lV29Nano0S0x5R2NZejhNRURUbDZEcTdrMTdJUXd6M3FDRUJkTUhSRnV2UkFtVTJtVl9yTEdMMTNaN1RQc00zSDFuZlloOHJtZlROSDVJekxWZGxPZFB2TklXM3VsTmtFbnhMWjZqMGoyYzhtMWk0UFpybFBKZlVVNUt4aWZreHJUaGpOcjd0Zk5KWS1tVE5faXJKdkNMOXo1VjdEdHdyRmRzUHlzc1k
+    image: ''
+    sources:
+    - ColombiaOne.com
+    labels:
+    - DOJ
+    - Indictment
+    - Ransomware
+    - Fraud
+    rationale: Federal prosecution targeting secondary ransomware extortion fraud.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9166a32b4fc9
+    cluster_key: attack-charged-colombian-ransomware-scamming-victims-with
+    coverage:
+    - title: Colombian Accused in the US of Scamming Victims of Ransomware Attacks
+      url: https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWt3dlJDR29lV29Nano0S0x5R2NZejhNRURUbDZEcTdrMTdJUXd6M3FDRUJkTUhSRnV2UkFtVTJtVl9yTEdMMTNaN1RQc00zSDFuZlloOHJtZlROSDVJekxWZGxPZFB2TklXM3VsTmtFbnhMWjZqMGoyYzhtMWk0UFpybFBKZlVVNUt4aWZreHJUaGpOcjd0Zk5KWS1tVE5faXJKdkNMOXo1VjdEdHdyRmRzUHlzc1k
+      source: ColombiaOne.com
+      published: '2026-11-29T15:00:00+00:00'
+    published: '2026-11-29T15:00:00+00:00'
+  - id: dfbd07a4d934
+    rank: 3
+    title: Hellenic DPA Fines Teleperformance Greece €100,000 for GDPR Breaches
+    summary: Greece's data protection authority fined Teleperformance Greece €100,000 for violating GDPR
+      data protection and compliance obligations.
+    url: https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en
+    image: https://www.edpb.europa.eu/themes/custom/frontend/src/images/linkedin.svg
+    sources:
+    - European Data Protection Board
+    labels:
+    - GDPR
+    - EDPB
+    - Fine
+    - Greece
+    rationale: Official EDPB GDPR enforcement fine.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: dfbd07a4d934
+    cluster_key: 000-100-breaches-dpa-fines-for-gdpr-greece-hellenic-teleperformance
+    coverage:
+    - title: Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches
+      url: https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en
+      source: European Data Protection Board
+      published: '2026-11-26T08:39:13+00:00'
+    published: '2026-11-26T08:39:13+00:00'
+    is_carryover: true
+  security_tools:
+  - id: b831b69cee3e
+    rank: 1
+    title: 'HIRIS: Linux Host Incident Response Tool for Reverse Shells and Implants'
+    summary: Open-source Linux host DFIR tool that detects reverse shells, web shells, Meterpreter, and
+      fileless implants, then freezes processes, blocks attacker IPs, and quarantines binaries.
+    url: https://kitploit.com/en/tools/github/k3ystr0k3r/hiris
+    image: https://assets.kitploit.com/production/public/tools/61582/3f0fe0a63a0a11db395eae0329716c3ed240cd3d250db6a0bf8f0961aa3031de-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - DFIR
+    - Linux
+    - Incident Response
+    - Open Source
+    rationale: Actionable open-source Linux incident response tool.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b831b69cee3e
+    cluster_key: and-for-hiris-host-implants-incident-linux-response-reverse-shells-tool
+    coverage:
+    - title: HIRIS
+      url: https://kitploit.com/en/tools/github/k3ystr0k3r/hiris
+      source: KitPloit
+      published: '2026-11-29T01:52:53+00:00'
+    published: '2026-11-29T01:52:53+00:00'
+  - id: eb22771cb30a
+    rank: 2
+    title: 'redamon v8.0.0: Autonomous AI Red Team and Fix-PR Pipeline'
+    summary: Major v8.0.0 release of redamon, an autonomous AI red-team framework chaining reconnaissance,
+      exploitation, post-exploitation, triage, and automated code-fix pull requests.
+    url: https://kitploit.com/en/posts/redamon-a8c39c1f864c52da
+    image: https://assets.kitploit.com/production/public/tools/71/d73c55a1e645c878fd0c6282b1c6610fc47ff306ba52a0e2195fb3f784e10aa3.png
+    sources:
+    - KitPloit
+    labels:
+    - Red Team
+    - AI
+    - AppSec
+    - Open Source
+    rationale: Major v8.0.0 open-source red-team pipeline release.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: eb22771cb30a
+    cluster_key: and-autonomous-fix-pipeline-red-redamon-team
+    coverage:
+    - title: redamon v8.0.0
+      url: https://kitploit.com/en/posts/redamon-a8c39c1f864c52da
+      source: KitPloit
+      published: '2026-11-29T04:24:28+00:00'
+    published: '2026-11-29T04:24:28+00:00'
+  - id: ecb66504c4a4
+    rank: 3
+    title: 'redwitness: AI Penetration Testing Platform for Prompt Injection and Poisoned MCP Tools'
+    summary: Open-source AI pentesting framework built to find prompt injection, jailbreaks, data leaks,
+      and poisoned MCP tools in LLM applications and agents with replay-verified evidence.
+    url: https://kitploit.com/en/tools/github/capture0x/redwitness
+    image: https://assets.kitploit.com/production/public/tools/61589/ff543a1df6181d2f56ca40b8a3c533508349660f29343f43454db5143601564a-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - AI Security
+    - MCP
+    - Pentesting
+    - Open Source
+    rationale: Dedicated open-source pentest tool for LLM and MCP targets.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ecb66504c4a4
+    cluster_key: and-for-injection-mcp-penetration-platform-poisoned-prompt-redwitness-testing-tools
+    coverage:
+    - title: redwitness
+      url: https://kitploit.com/en/tools/github/capture0x/redwitness
+      source: KitPloit
+      published: '2026-11-29T17:35:27+00:00'
+    published: '2026-11-29T17:35:27+00:00'
+  - id: 6a659203941f
+    rank: 4
+    title: 'Calyban: Curated AI Agent Skill and MCP Server Directory With Malware Scanning'
+    summary: Community directory indexing over 12,000 MCP servers and agent skills with built-in malware
+      scanning to catch hidden prompt-injection exfiltration instructions.
+    url: https://calyban.com/
+    image: https://calyban.com/og.png
+    sources:
+    - Show HN
+    labels:
+    - MCP
+    - AI Agents
+    - Malware Scanning
+    rationale: Practical security-vetted directory for MCP servers and agent skills.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6a659203941f
+    cluster_key: agent-and-calyban-curated-directory-malware-mcp-scanning-server-skill-with
+    coverage:
+    - title: 'Show HN: Appstore for your AI (that also checks for malware)'
+      url: https://calyban.com/
+      source: Show HN
+      published: '2026-11-29T05:27:07+00:00'
+    published: '2026-11-29T05:27:07+00:00'
+  - id: fd9d5c457f54
+    rank: 5
+    title: 'Supalock: Open-Source Security Scanner and Agent Skills for Supabase'
+    summary: Show HN release of Supalock, an open-source security scanner and set of agent skills for
+      auditing Supabase deployments.
+    url: https://github.com/hermes-lekkas/supalock
+    image: https://opengraph.githubassets.com/920b188604e9c77d0a0a23aca769ef306b4d2cb9ea638ba6acb89d429e7f95ef/hermes-lekkas/supalock
+    sources:
+    - Show HN
+    labels:
+    - Supabase
+    - Cloud Security
+    - Scanner
+    - Open Source
+    rationale: Open-source cloud database security scanner.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fd9d5c457f54
+    cluster_key: agent-and-for-open-scanner-security-skills-source-supabase-supalock
+    coverage:
+    - title: 'Show HN: Supalock – Open-source security scanner and agent skills for Supabase'
+      url: https://github.com/hermes-lekkas/supalock
+      source: Show HN
+      published: '2026-11-29T21:35:26+00:00'
+    published: '2026-11-29T21:35:26+00:00'
+  - id: ef338c530ec6
+    rank: 6
+    title: 'sfdc-autoprobe: Unauthenticated Surface Mapper for Salesforce Experience Cloud'
+    summary: Standalone open-source reconnaissance tool for mapping exposed attack surfaces on Salesforce
+      Experience Cloud sites.
+    url: https://kitploit.com/en/tools/github/adityatelange/sfdc-autoprobe
+    image: https://assets.kitploit.com/production/public/tools/61585/84638c4f0da8137ca25cc2d67822fb4d1d9f58ed9a531ee1a21ef02104710aa4-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Salesforce
+    - Attack Surface
+    - Recon
+    - Open Source
+    rationale: Focused open-source SaaS attack-surface mapper.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ef338c530ec6
+    cluster_key: autoprobe-cloud-experience-for-mapper-salesforce-sfdc-surface-unauthenticated
+    coverage:
+    - title: sfdc-autoprobe
+      url: https://kitploit.com/en/tools/github/adityatelange/sfdc-autoprobe
+      source: KitPloit
+      published: '2026-11-29T11:31:18+00:00'
+    published: '2026-11-29T11:31:18+00:00'
+  - id: 8a70c552cef3
+    rank: 7
+    title: 'red-book: 558-Page Offensive Security Cheat-Sheet Collection'
+    summary: 558-page collection of offensive field notes and cheat sheets covering Active Directory,
+      web, cloud, and wireless testing.
+    url: https://kitploit.com/en/tools/github/v4resk/red-book
+    image: https://assets.kitploit.com/production/public/tools/61588/0761d20b206088d915b70e60f75de9851a2f44d84cbe576fe1d6e2598c802f1d-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Red Team
+    - Reference
+    - Open Source
+    rationale: Substantial open-source practitioner reference.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8a70c552cef3
+    cluster_key: 558-book-cheat-collection-offensive-page-red-security-sheet
+    coverage:
+    - title: red-book
+      url: https://kitploit.com/en/tools/github/v4resk/red-book
+      source: KitPloit
+      published: '2026-11-29T15:34:10+00:00'
+    published: '2026-11-29T15:34:10+00:00'
+  supply_chain:
+  - id: 3e961a2d181f
+    rank: 1
+    title: 4,837 Hijacked GitHub Accounts Show How Code Hosting Became an Attack Route
+    summary: Research into 4,837 compromised GitHub accounts illustrates how attackers abuse stolen developer
+      credentials and trusted code hosting repositories to distribute malicious payloads.
+    url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGY5VzFUamRJVlBDR0RWU2k0Q2laQUtXUllSd3Ayck43VVBxVmI4czRTZTRqM1dGYWlPN0FyTUxtVDdESWJsT1VlTU1qQ3UzS3pkekVyOFVGQUpUWlM0NVRMTzNpTkU4OG5UREk2dnExenFVNVF4OS1qQlBPc0d1aDNrWjAwRXBDM29UbC1qUDhELU9tS3BCUw
+    image: ''
+    sources:
+    - PPC Land
+    labels:
+    - GitHub
+    - Account Takeover
+    - Software Supply Chain
+    rationale: Large-scale data on developer account compromise in code hosting.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3e961a2d181f
+    cluster_key: 837-accounts-attack-became-code-github-hijacked-hosting-how-route-show
+    coverage:
+    - title: 4,837 hijacked GitHub accounts show how code hosting became an attack route
+      url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGY5VzFUamRJVlBDR0RWU2k0Q2laQUtXUllSd3Ayck43VVBxVmI4czRTZTRqM1dGYWlPN0FyTUxtVDdESWJsT1VlTU1qQ3UzS3pkekVyOFVGQUpUWlM0NVRMTzNpTkU4OG5UREk2dnExenFVNVF4OS1qQlBPc0d1aDNrWjAwRXBDM29UbC1qUDhELU9tS3BCUw
+      source: PPC Land
+      published: '2026-11-28T15:35:45+00:00'
+    published: '2026-11-28T15:35:45+00:00'
+    is_carryover: true
+  - id: 4069e5d40c3e
+    rank: 2
+    title: Meta Halts Work With Mercor After Major AI Contractor Data Breach
+    summary: Meta suspended collaboration with AI data contractor Mercor following a major security breach
+      at the vendor, highlighting third-party data exposure risks.
+    url: https://news.google.com/rss/articles/CBMihwFBVV95cUxOeGJsdFRDb0QyNGNjNktKMmY1U1lYelZKOXc5S0R1bTRYVHZkdXlrd3J5UkpFem5FMFllWVFiQ3NoY3YxcmE3Tm8zY01ScUJuOFZKc2JMUTFndGNoenhFcWh3UnFFOHExTkxmbTFDTjVWVFphcVlVMkFBV2Z2SEt4SW94ai1qb2c
+    image: ''
+    sources:
+    - TechJuice
+    labels:
+    - Third-Party Risk
+    - Vendor Breach
+    - AI
+    rationale: Major enterprise halt driven by third-party AI contractor breach.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4069e5d40c3e
+    cluster_key: after-breach-contractor-data-halts-major-mercor-meta-with-work
+    coverage:
+    - title: Meta Halts Work With Mercor After Major AI Data Breach
+      url: https://news.google.com/rss/articles/CBMihwFBVV95cUxOeGJsdFRDb0QyNGNjNktKMmY1U1lYelZKOXc5S0R1bTRYVHZkdXlrd3J5UkpFem5FMFllWVFiQ3NoY3YxcmE3Tm8zY01ScUJuOFZKc2JMUTFndGNoenhFcWh3UnFFOHExTkxmbTFDTjVWVFphcVlVMkFBV2Z2SEt4SW94ai1qb2c
+      source: TechJuice
+      published: '2026-11-27T05:18:30+00:00'
+    published: '2026-11-27T05:18:30+00:00'
+    is_carryover: true
+  - id: 91e4bf427b5a
+    rank: 3
+    title: How AI Is Changing Software Supply Chain Attacks
+    summary: OX Security analyzed how attackers use automation and AI to scale malicious packages and
+      repository compromises across modern software build pipelines.
+    url: https://news.google.com/rss/articles/CBMimwFBVV95cUxQdm9DMGdhQW5TR2N2OWRCMHgwUUppWW4zQ2VUT3JEckx3YWgzVzRNaTFVRnJ5YnBpcUM4WGYxSHBrWnFVdTcxQWNrWVZnWXlsZEtCWlQ1Sk1LWE83S0NpVG9hVDMteFZXZUU0M0ZIQzJnMTFiN3hNODV0akFqaGdvLUh1NVM3NERQbXFueHVHUnI4dWJIbEJtYzFYYw
+    image: ''
+    sources:
+    - OX Security
+    labels:
+    - Software Supply Chain
+    - AI
+    - CI/CD
+    rationale: Concrete analysis of evolving supply-chain attack techniques.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 91e4bf427b5a
+    cluster_key: attacks-chain-changing-how-software-supply
+    coverage:
+    - title: 'Plug and Pray: How AI Is Changing Software Supply Chain Attacks'
+      url: https://news.google.com/rss/articles/CBMimwFBVV95cUxQdm9DMGdhQW5TR2N2OWRCMHgwUUppWW4zQ2VUT3JEckx3YWgzVzRNaTFVRnJ5YnBpcUM4WGYxSHBrWnFVdTcxQWNrWVZnWXlsZEtCWlQ1Sk1LWE83S0NpVG9hVDMteFZXZUU0M0ZIQzJnMTFiN3hNODV0akFqaGdvLUh1NVM3NERQbXFueHVHUnI4dWJIbEJtYzFYYw
+      source: OX Security
+      published: '2026-11-27T15:26:20+00:00'
+    published: '2026-11-27T15:26:20+00:00'
+    is_carryover: true
+  threats:
+  - id: 1e19d4dc7ba2
+    rank: 1
+    title: TrojanPony Attack Uses Fake Ponytail Copies on GitHub to Drop Windows Malware
+    summary: Threat actors are distributing trojanized copies of the Ponytail repository on GitHub in
+      the 'TrojanPony' campaign to infect Windows developers with malware.
+    url: https://news.google.com/rss/articles/CBMilAFBVV95cUxNdnhoajNOd1BjTGg4SXA4b1MwcUI2LUtDdTNaVmJUaDJ6WHpWQXU0Z3hXdXUtOXVBemFSTVZvbE1XaklhWWR3OWRCekVnOHlXaHl6Vm5hdXZGb2l0U2UyOE16UzhkVFhxNlpEdDloV3VKNWpYWGpvallmeWVFSUxYUWZuUGU4dENDTTYyUjRPRXhIYnh1
+    image: ''
+    sources:
+    - Pasquale Pillitteri
+    labels:
+    - GitHub
+    - Windows Malware
+    - TrojanPony
+    rationale: Active Windows malware campaign abusing fake GitHub repositories.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1e19d4dc7ba2
+    cluster_key: attack-copies-drop-fake-github-malware-ponytail-trojanpony-uses-windows
+    coverage:
+    - title: TrojanPony attack, fake Ponytail copies on GitHub drop Windows malware
+      url: https://news.google.com/rss/articles/CBMilAFBVV95cUxNdnhoajNOd1BjTGg4SXA4b1MwcUI2LUtDdTNaVmJUaDJ6WHpWQXU0Z3hXdXUtOXVBemFSTVZvbE1XaklhWWR3OWRCekVnOHlXaHl6Vm5hdXZGb2l0U2UyOE16UzhkVFhxNlpEdDloV3VKNWpYWGpvallmeWVFSUxYUWZuUGU4dENDTTYyUjRPRXhIYnh1
+      source: Pasquale Pillitteri
+      published: '2026-11-29T18:08:00+00:00'
+    published: '2026-11-29T18:08:00+00:00'
+  - id: b156261e9b4d
+    rank: 2
+    title: Booba Ransomware Hits East Coast Water Treatment Plant and Local Government
+    summary: Booba ransomware compromised an East Coast water treatment plant and pivoted into the overseeing
+      local government network due to split monitoring between providers, though water operations were
+      not disrupted.
+    url: https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot
+    image: ''
+    sources:
+    - DataBreaches.net
+    - Security Affairs
+    labels:
+    - Ransomware
+    - Booba
+    - Critical Infrastructure
+    - Water
+    rationale: Critical infrastructure ransomware intrusion with operational visibility lessons.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b156261e9b4d
+    cluster_key: and-booba-coast-east-government-hits-local-plant-ransomware-treatment-water
+    coverage:
+    - title: Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot
+      url: https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot
+      source: DataBreaches.net
+      published: '2026-11-28T13:34:03+00:00'
+    - title: Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot
+      url: https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHZLMzk1bm5IbWlZSFMybUpkdzJnZ0FQSlJOb3dyOU1vN21wd2RqamZzd3NjaXc5SF9qNjBkM1ZBQzgyVHR2b1E0Qjc0VHlET0VRN3ZFazdOY1NqYjNsTE9ZY3hiX2ZXYjY0X2NFeEtfRlN5b2dMN3RrNFJybU1rcEZJMWZYR2JMTThlREFvWVlYclNJdmhBUmp6OFVWazdxYWhsUzBEMTNHTmxicy00Wl9UTUVKVHMwWDdyMNIBwgFBVV95cUxNb3NvN0NSVGVHX0hTNVlBZGlkak5KR0lQSFlpMnVMc1gxVWFZLXFqWlFoRlBhclpEaWVPbWtLaW54eFJvWUU0YjhCaFlHSVpNUUdoc0Q1RndJSFZncUUzaEZORG5QR2JvTWFobnZlX3otR0ZWcmhQcy1UVm85cFNnSTByZjEtQ2E5Y1NlT1pRcjZHWlpjcVhJMGh6R1RjeUNqWXYyNVdra25ESzBsRlcwZjR0VGoxbUc2Q2QtZkZXMXNqQQ
+      source: Security Affairs
+      published: '2026-11-28T12:09:22+00:00'
+    published: '2026-11-28T13:34:03+00:00'
+    is_carryover: true
+  - id: c0e7ffea55d0
+    rank: 3
+    title: Iranian Group Volant Manticore Targets Cypriot Organizations in Espionage Push
+    summary: Threat researchers uncovered a Volant Manticore espionage campaign targeting Cypriot organizations
+      to collect intelligence for Tehran.
+    url: https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt08316e419aab95b8/6b071dfb870042f8e04904af/cyprus-tunart-GettyImages-961759390.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - Iran
+    - Volant Manticore
+    - Espionage
+    - Cyprus
+    rationale: New regional targeting by Iranian APT Volant Manticore.
+    is_update: true
+    supersedes: b4625bd2fcb0
+    what_changed: Researchers revealed active Volant Manticore targeting of Cypriot organizations.
+    cluster: b4625bd2fcb0
+    cluster_key: cypriot-espionage-group-iranian-manticore-organizations-push-targets-volant
+    coverage:
+    - title: Cyprus Becomes Espionage Target for Iranian Hackers
+      url: https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers
+      source: Dark Reading
+      published: '2026-11-26T08:00:00+00:00'
+    published: '2026-11-26T08:00:00+00:00'
+    is_carryover: true
+  vulnerabilities:
+  - id: 72a29d6b7b0c
+    rank: 1
+    title: Cisco Expressway CVSS 9.8 Flaw Added to CISA KEV
+    summary: CISA added a critical CVSS 9.8 vulnerability in Cisco Expressway Series to its Known Exploited
+      Vulnerabilities catalog, requiring urgent patching.
+    url: https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHZrSGxMcEJ1VjhLRk5QdDI1d3ZqUWdvMUkxQ29iSGhQZC1OQzB6dUNnVzJuX3pmR3BYYjdkQk5OUzJzVUV0TGZYQWFPbVdFYVpkRHRQTVlkMWFpMVlyWVo1cTRFQ0JJTmRCQVBsNTYySnBMZGFKakVxQWhZaGZ5VW1mVXFLTlhDd1E
+    image: ''
+    sources:
+    - shattered.io
+    labels:
+    - Cisco
+    - CISA KEV
+    - Critical Vulnerability
+    rationale: CVSS 9.8 enterprise communications flaw added to CISA KEV.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 72a29d6b7b0c
+    cluster_key: added-cisa-cisco-cvss-expressway-flaw-kev
+    coverage:
+    - title: Cisco Expressway CVSS 9.8 Flaw Added to CISA KEV
+      url: https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHZrSGxMcEJ1VjhLRk5QdDI1d3ZqUWdvMUkxQ29iSGhQZC1OQzB6dUNnVzJuX3pmR3BYYjdkQk5OUzJzVUV0TGZYQWFPbVdFYVpkRHRQTVlkMWFpMVlyWVo1cTRFQ0JJTmRCQVBsNTYySnBMZGFKakVxQWhZaGZ5VW1mVXFLTlhDd1E
+      source: shattered.io
+      published: '2026-11-29T04:00:09+00:00'
+    published: '2026-11-29T04:00:09+00:00'
+  - id: b0f9dffb7431
+    rank: 2
+    title: Apple Revokes Trust for Weak eMudhra TLS Certificates Affecting 59 US Universities
+    summary: Apple moved to distrust certain website certificates issued by eMudhra after a cryptographic
+      flaw produced unusually weak private keys that could let attackers impersonate affected university
+      and enterprise sites.
+    url: https://databreaches.net/2026/11/29/apple-to-block-security-certificates-over-encryption-flaw-affecting-59-us-universities
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - Apple
+    - TLS
+    - Certificates
+    - Weak Crypto
+    rationale: Immediate TLS trust revocation impacting dozens of US universities.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b0f9dffb7431
+    cluster_key: affecting-apple-certificates-emudhra-for-revokes-tls-trust-universities-weak
+    coverage:
+    - title: Apple to block security certificates over encryption flaw affecting 59 US universities
+      url: https://databreaches.net/2026/11/29/apple-to-block-security-certificates-over-encryption-flaw-affecting-59-us-universities
+      source: DataBreaches.net
+      published: '2026-11-30T00:38:52+00:00'
+    published: '2026-11-30T00:38:52+00:00'
+  - id: e16a3a89afe4
+    rank: 3
+    title: Drupal Core CVE-2026-136716 Site-Takeover Flaw Added to CISA KEV Amid Active Exploitation
+    summary: Drupal warned of a critical flaw (CVE-2026-136716) in Drupal Core's installer handling that
+      lets unauthenticated attackers take over sites in incomplete installation states; CISA added it
+      to KEV with a Nov 30 federal remediation deadline.
+    url: https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy2EcytpsKiKLhUfvQEADKBG6Ht2NprR2VIhIXPJcNQMIGqKT20l0afBPUVhehKFhRzpkHvl3Qu_qaPjFL3L4UsLYH3L4C1DM63zqskhJV1UAjaPqONaEbNkBFsxVDX2jpPZrMym52WvBx2pHktUiRfdXOcp_23xjTdUOxxjxJtI906XLMmw258Bjah1J2/s1600/drupal-rce.png
+    sources:
+    - The Hacker News
+    - CISA KEV
+    labels:
+    - Drupal
+    - CVE-2026-136716
+    - CISA KEV
+    - Zero-Day
+    - RCE
+    rationale: Actively exploited critical site-takeover flaw added to CISA KEV.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e16a3a89afe4
+    cluster_key: 136716-2026-added-amid-cisa-core-cve-drupal-flaw-kev-site-takeover
+    coverage:
+    - title: Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation
+      url: https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html
+      source: The Hacker News
+      published: '2026-11-26T07:02:34+00:00'
+    - title: 'CISA adds CVE-2026-136716 to Known Exploited Vulnerabilities: Drupal Core Improper Check
+        for Unusual or Exceptional Conditions Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-136716
+      source: CISA KEV
+      published: '2026-11-27T12:00:00+00:00'
+    published: '2026-11-26T07:02:34+00:00'
+    is_carryover: true
