@@ -406,6 +406,7 @@ class RunTest(unittest.TestCase):
             mock.patch.object(config, "CONFIG_DIR", config_dir),
             mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "test"}),
             mock.patch.object(cli.env, "load", return_value=cli.env.Loaded()),
+            mock.patch.object(openrouter, "check_key", return_value=None),
         ]
         for p in patches:
             p.start()
@@ -543,6 +544,121 @@ class RunTest(unittest.TestCase):
         with mock.patch.object(cli.fetch, "fetch_all", broken), contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(cli.main(["run"]), cli.EXIT_FAILED)
         self.assertFalse((self.dir / "archive").exists())
+
+    def test_exhausted_key_fails_fast_without_fetching(self):
+        status = openrouter.KeyStatus(limit_usd=5.0, spend_usd=5.04, remaining_usd=-0.04, resets_at="2026-12-01T00:00Z")
+        buf = io.StringIO()
+        with (
+            mock.patch.object(openrouter, "check_key", return_value=status),
+            mock.patch.object(cli.fetch, "fetch_all", side_effect=AssertionError("should not fetch")),
+            contextlib.redirect_stdout(buf),
+        ):
+            self.assertEqual(cli.main(["run"]), cli.EXIT_FAILED)
+        self.assertIn("ERROR: OpenRouter key limit exceeded", buf.getvalue())
+        self.assertIn("$5.04 of $5.00 used", buf.getvalue())
+
+    def test_low_budget_prints_warning(self):
+        status = openrouter.KeyStatus(limit_usd=5.0, spend_usd=4.70, remaining_usd=0.30, resets_at="2026-12-01T00:00Z")
+        buf = io.StringIO()
+
+        def fake_fetch(sources, settings, window):
+            return [
+                FetchResult(
+                    source=s,
+                    candidates=[candidate("https://t.example/1", topic="tech")] if s.id == "t" else [],
+                    parsed_count=1,
+                )
+                for s in sources
+            ]
+
+        def chat(model, system, user, timeout):
+            return openrouter.Reply(content=answer(pick("https://t.example/1")), cost_usd=0.01)
+
+        with (
+            mock.patch.object(openrouter, "check_key", return_value=status),
+            mock.patch.object(cli.fetch, "fetch_all", fake_fetch),
+            mock.patch.object(openrouter, "chat_json", chat),
+            contextlib.redirect_stdout(buf),
+        ):
+            self.assertEqual(cli.main(["run"]), cli.EXIT_OK)
+        self.assertIn("WARNING: OpenRouter key budget is low", buf.getvalue())
+
+
+class OpenRouterTest(unittest.TestCase):
+    def setUp(self):
+        self.addCleanup(openrouter.configure_fallbacks)
+        p = mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "test-key"})
+        p.start()
+        self.addCleanup(p.stop)
+
+    def _response(self, status_code: int, payload: object) -> mock.Mock:
+        resp = mock.Mock()
+        resp.status_code = status_code
+        resp.ok = 200 <= status_code < 300
+        text = json.dumps(payload) if isinstance(payload, dict) else str(payload)
+        resp.text = text
+        resp.content = text.encode()
+        resp.json.return_value = payload
+        return resp
+
+    def test_check_key_parses_exhausted_budget(self):
+        payload = {
+            "data": {
+                "limit": 5,
+                "limit_remaining": 0,
+                "limit_reset": "monthly",
+                "effective_budget": {
+                    "limit_usd": 5,
+                    "spend_usd": 5.04,
+                    "remaining_usd": -0.04,
+                    "reset_interval": "monthly",
+                    "resets_at": "2026-12-01T00:00:00.000Z",
+                },
+            }
+        }
+        with mock.patch("requests.get", return_value=self._response(200, payload)):
+            status = openrouter.check_key()
+        assert status is not None
+        self.assertTrue(status.exhausted)
+        self.assertEqual((status.limit_usd, status.spend_usd, status.remaining_usd), (5.0, 5.04, -0.04))
+        self.assertIn("$5.04 of $5.00 used", status.describe())
+
+    def test_check_key_raises_on_401_and_ignores_transient_503(self):
+        with mock.patch("requests.get", return_value=self._response(401, {"error": "bad key"})):
+            with self.assertRaises(openrouter.OpenRouterError) as ctx:
+                openrouter.check_key()
+            self.assertFalse(ctx.exception.retryable)
+        with mock.patch("requests.get", return_value=self._response(503, "down")):
+            self.assertIsNone(openrouter.check_key())
+
+    def test_post_does_not_retry_403_but_retries_503(self):
+        with mock.patch("requests.post", return_value=self._response(403, {"error": "limit"})) as post:
+            with self.assertRaises(openrouter.OpenRouterError) as ctx:
+                openrouter._post({"model": "m"}, 10)
+            self.assertFalse(ctx.exception.retryable)
+            self.assertEqual(post.call_count, 1)
+
+        ok = self._response(200, {"choices": [{"message": {"content": "{}"}}], "usage": {"cost": 0.01}})
+        with (
+            mock.patch("requests.post", side_effect=[self._response(503, "busy"), ok]) as post,
+            mock.patch("blastradius.openrouter.time.sleep"),
+        ):
+            data = openrouter._post({"model": "m"}, 10)
+        self.assertEqual(post.call_count, 2)
+        self.assertEqual(data["usage"]["cost"], 0.01)
+
+    def test_chat_json_falls_back_on_404_but_not_on_403(self):
+        openrouter.configure_fallbacks(curate="fallback-model")
+        ok = self._response(200, {"choices": [{"message": {"content": '{"stories": []}'}}], "usage": {"cost": 0.01}})
+        with mock.patch("requests.post", side_effect=[self._response(404, {"error": "no model"}), ok]) as post:
+            reply = openrouter.chat_json("primary-model", "sys", "usr", 10)
+        self.assertEqual(reply.content, '{"stories": []}')
+        self.assertEqual([c.kwargs["json"]["model"] for c in post.call_args_list], ["primary-model", "fallback-model"])
+
+        with mock.patch("requests.post", return_value=self._response(403, {"error": "limit"})) as post:
+            with self.assertRaises(openrouter.OpenRouterError):
+                openrouter.chat_json("primary-model", "sys", "usr", 10)
+            self.assertEqual(post.call_count, 1)
 
 
 if __name__ == "__main__":

@@ -227,10 +227,18 @@ jobs:
       - name: Outcome
         if: steps.due.outputs.run == 'true'
         run: |
+          low_budget=$(grep -m1 '^WARNING: OpenRouter' run.log || true)
+          if [ -n "$low_budget" ]; then
+            echo "::warning title=OpenRouter budget low::$low_budget"
+          fi
           case "${{ steps.run.outputs.status }}" in
             0) echo "Board published." ;;
             2) echo "::warning title=Partial board::At least one topic failed to curate and kept its previous board. See the run report in the summary." ;;
-            *) echo "::error title=No board::Nothing was published. See the run report in the summary."; exit 1 ;;
+            *)
+              reason=$(grep -m1 -E '^(ERROR: OpenRouter|OpenRouter key check failed|OPENROUTER_API_KEY is not set|Every source failed|Every topic failed)' run.log || true)
+              echo "::error title=No board::Nothing was published.${reason:+ $reason} See the run report in the summary."
+              exit 1
+              ;;
           esac
 
   pages:

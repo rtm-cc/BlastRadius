@@ -14,9 +14,10 @@ sources:
     type: rss
     name: "r/netsec"
     url: https://www.reddit.com/r/netsec/.rss
+    enabled: false
     max_age_hours: 48
     max_items: 15
-    notes: Technical infosec community releases, whitepapers with open source code, and security tool announcements.
+    notes: Disabled because Reddit blocks automated RSS fetches (HTTP 404 / interstitial). Technical infosec community releases, whitepapers with open source code, and security tool announcements.
 
   - id: show_hn_security
     type: rss

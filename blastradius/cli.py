@@ -34,6 +34,7 @@ from .textutil import is_article_url, is_opaque_interstitial
 from .window import Window, resolve, utc_now
 
 EXIT_OK, EXIT_FAILED, EXIT_PARTIAL = 0, 1, 2
+LOW_BUDGET_USD = 0.50
 
 
 def _print(line: str = "") -> None:
@@ -189,9 +190,28 @@ def cmd_run(args: argparse.Namespace) -> int:
     cfg = config_module.load()
     settings = cfg.settings
     openrouter.attribute(settings.site.title, settings.site.repo_url)
+    openrouter.configure_fallbacks(curate=settings.models.curate_fallback, search=settings.models.search_fallback)
     if not openrouter.api_key():
         _print("OPENROUTER_API_KEY is not set - every topic needs it to be curated.")
         return EXIT_FAILED
+    try:
+        key_status = openrouter.check_key()
+    except openrouter.OpenRouterError as exc:
+        _print(f"OpenRouter key check failed: {exc}")
+        return EXIT_FAILED
+    if key_status is not None:
+        if key_status.exhausted:
+            _print(
+                f"ERROR: OpenRouter key limit exceeded ({key_status.describe()}). "
+                "Raise or remove the key limit at https://openrouter.ai/settings/keys, "
+                "or update the OPENROUTER_API_KEY secret."
+            )
+            return EXIT_FAILED
+        if key_status.remaining_usd is not None and key_status.remaining_usd < LOW_BUDGET_USD:
+            _print(
+                f"WARNING: OpenRouter key budget is low ({key_status.describe()}). "
+                "Raise the limit or update OPENROUTER_API_KEY before it runs out."
+            )
 
     topics = cfg.enabled_topics
     if args.topic:

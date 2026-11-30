@@ -407,6 +407,8 @@ def curate_topic(
                 reply = chat(model, SYSTEM_PROMPT, message, timeout)
             except openrouter.OpenRouterError as exc:
                 result.error = str(exc)
+                if not exc.retryable:
+                    break
                 continue
             result.cost_usd += reply.cost_usd
             stories, problem = parse_answer(reply.content)

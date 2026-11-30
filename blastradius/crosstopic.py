@@ -164,6 +164,8 @@ def review(
             reply = chat(model, SYSTEM_PROMPT, message, timeout)
         except openrouter.OpenRouterError as exc:
             result.error = str(exc)
+            if not exc.retryable:
+                break
             continue
         result.cost_usd += reply.cost_usd
         groups, problem = _parse(reply.content)

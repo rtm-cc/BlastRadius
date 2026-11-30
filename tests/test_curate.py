@@ -129,6 +129,13 @@ class CurateTopicTest(unittest.TestCase):
         self.assertTrue(result.error.startswith("after 3 calls"))
         self.assertEqual(result.accepted, [])
 
+    def test_non_retryable_error_stops_immediately(self):
+        chat = FakeChat(openrouter.OpenRouterError("HTTP 403", retryable=False, status_code=403), answer(pick(A)))
+        result = self.run_topic(chat, [candidate(A)])
+        self.assertEqual(result.calls, 1)
+        self.assertIn("HTTP 403", result.error)
+        self.assertEqual(result.accepted, [])
+
     def test_miscopied_urls_get_one_repair_round(self):
         chat = FakeChat(answer(pick("https://example.com/typo")), answer(pick(A)))
         result = self.run_topic(chat, [candidate(A)])

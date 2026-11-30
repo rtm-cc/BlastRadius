@@ -30,7 +30,10 @@ class FakeChat:
 
     def __call__(self, model, system, user, timeout):
         self.prompts.append(user)
-        return openrouter.Reply(content=self.replies.pop(0), cost_usd=0.001)
+        reply = self.replies.pop(0)
+        if isinstance(reply, Exception):
+            raise reply
+        return openrouter.Reply(content=reply, cost_usd=0.001)
 
 
 def board():
@@ -114,6 +117,14 @@ class ReviewTest(unittest.TestCase):
         b, result, _ = self.run_review(answer(), b=b)
         self.assertEqual(len(result.removed), 1)
         self.assertEqual(sum(len(slist) for slist in b.values()), 1)
+
+    def test_non_retryable_error_stops_immediately(self):
+        chat = FakeChat(openrouter.OpenRouterError("HTTP 403", retryable=False, status_code=403), answer())
+        b = board()
+        result = crosstopic.review(b, {}, TOPICS, "m", 3, 10, chat=chat)
+        self.assertEqual(result.calls, 1)
+        self.assertIn("HTTP 403", result.error)
+        self.assertEqual(b, board())
 
 
 if __name__ == "__main__":
