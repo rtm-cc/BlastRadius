@@ -10,13 +10,14 @@ name: Board
 #              curates through OpenRouter, writes today's board to archive/
 #              and commits it - tomorrow's run reads it to know what is
 #              already published.
-#   pages      every run on main when checks pass: builds the site
-#              from archive/ and deploys it to GitHub Pages.
+#   build-pages  every run on main when checks pass: builds the site
+#                from archive/ and uploads the Pages artifact.
+#   pages        deploys the uploaded artifact to GitHub Pages.
 #
 # One workflow, not two, on purpose: a commit pushed with GITHUB_TOKEN
 # never starts another workflow, so the digest's own run has to deploy what
-# it just committed. pages checks out the branch head for the same reason -
-# the commit that started the run is the one from before the digest's.
+# it just committed. build-pages checks out the branch head for the same
+# reason - the commit that started the run is the one from before the digest's.
 #
 # Set up once, in the repository (README "GitHub setup"):
 #   Settings -> Secrets and variables -> Actions -> New repository secret:
@@ -149,7 +150,7 @@ jobs:
     timeout-minutes: 45
     permissions:
       contents: write   # commit archive/
-    # Read by pages: a scheduled or only_if_due run that found the board
+    # Read by build-pages: a scheduled or only_if_due run that found the board
     # done has nothing new to deploy.
     outputs:
       curated: ${{ steps.due.outputs.run }}
@@ -241,8 +242,8 @@ jobs:
               ;;
           esac
 
-  pages:
-    name: Deploy GitHub Pages
+  build-pages:
+    name: Build GitHub Pages
     needs: [lint, typecheck, security, test, digest]
     if: >-
       !cancelled()
@@ -258,11 +259,6 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       # The branch head, so the digest's fresh commit is what gets built.
       - uses: actions/checkout@v7
@@ -275,8 +271,24 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m blastradius build-site
       - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: public
+          include-hidden-files: true
+
+  # Separate job so the artifact index settles before deploy-pages queries it,
+  # and re-running a failed deploy never uploads a second artifact.
+  pages:
+    name: Deploy GitHub Pages
+    needs: build-pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v5
