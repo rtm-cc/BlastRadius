@@ -140,10 +140,11 @@
 
     runStatus.replaceChildren(
       el("span", "run-dot"),
-      el("span", null, stateLabel + " · " + age)
+      el("span", null, stateLabel),
+      el("span", "run-tooltip", "Last run " + age + " · " + exactWhen + " (" + boot.timezone + ")")
     );
     runStatus.className = "run-badge " + (outdated ? "is-outdated" : "is-updated");
-    runStatus.title = "Last run: " + exactWhen + " (" + boot.timezone + ")";
+    runStatus.removeAttribute("title");
     runStatus.setAttribute("aria-label", stateLabel + ", last run " + age + " (" + exactWhen + ")");
     runStatus.hidden = false;
   }

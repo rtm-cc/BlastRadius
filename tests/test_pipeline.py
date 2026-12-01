@@ -390,6 +390,7 @@ class SiteTest(unittest.TestCase):
         boot = json.loads(page.split('id="boot">')[1].split("</script>")[0])
         self.assertIsNone(boot["lastRunAt"])
         self.assertIn('id="run-status"', page)
+        self.assertIn('<span class="desc-pill">past 24 hours</span>', page)
 
         # Published archive + rebuild days later -> lastRunAt stays at the run time.
         run_time = NOW - timedelta(hours=40)

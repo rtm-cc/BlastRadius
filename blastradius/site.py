@@ -239,10 +239,14 @@ def _credit(author: str, url: str) -> str:
 
 
 def _description(desc: str) -> str:
-    """ "A small tagline/description under the title in the header."""
+    """A small tagline/description under the title in the header."""
     if not desc:
         return ""
-    return f'<p class="brand-desc">{html.escape(desc)}</p>'
+    escaped = html.escape(desc)
+    needle = "past 24 hours"
+    if needle in escaped:
+        escaped = escaped.replace(needle, f'<span class="desc-pill">{needle}</span>', 1)
+    return f'<p class="brand-desc">{escaped}</p>'
 
 
 def _github_link(url: str) -> str:
@@ -344,7 +348,7 @@ def _page(
       </button>
       <button type="button" id="latest" class="text-btn">Latest</button>
     </nav>
-    <span id="run-status" class="run-badge" hidden></span>
+    <span id="run-status" class="run-badge" tabindex="0" hidden></span>
   </div>
   <div class="bar-actions">
     <form class="search" id="search-form" role="search">
