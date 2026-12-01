@@ -14,6 +14,7 @@
   var prevButton = document.getElementById("prev");
   var nextButton = document.getElementById("next");
   var latestButton = document.getElementById("latest");
+  var runStatus = document.getElementById("run-status");
   var searchForm = document.getElementById("search-form");
   var searchInput = document.getElementById("q");
 
@@ -23,6 +24,7 @@
   var dayCache = {};
   var searchIndex = null;
   var SEARCH_LIMIT = 300;
+  var STALE_HOURS = 30;
 
   // --- small helpers ------------------------------------------------------
 
@@ -108,6 +110,42 @@
     if (isNaN(when)) return "";
     var time = TIME.format(when);
     return DAY_IN_ZONE.format(when) === boardDay ? time : SHORT_DATE.format(when) + ", " + time;
+  }
+
+  function formatAge(ms) {
+    var mins = Math.floor(ms / 60000);
+    if (mins < 1) return "just now";
+    if (mins < 60) return mins + "m ago";
+    var hours = Math.floor(mins / 60);
+    if (hours < 48) return hours + "h ago";
+    return Math.floor(hours / 24) + "d ago";
+  }
+
+  function updateRunStatus() {
+    if (!runStatus) return;
+    if (!boot.lastRunAt) {
+      runStatus.hidden = true;
+      return;
+    }
+    var when = new Date(boot.lastRunAt);
+    if (isNaN(when)) {
+      runStatus.hidden = true;
+      return;
+    }
+    var diffMs = Math.max(0, Date.now() - when.getTime());
+    var outdated = diffMs / 3600000 >= STALE_HOURS;
+    var age = formatAge(diffMs);
+    var stateLabel = outdated ? "Outdated" : "Updated";
+    var exactWhen = formatDay(DAY_IN_ZONE.format(when)) + ", " + TIME.format(when);
+
+    runStatus.replaceChildren(
+      el("span", "run-dot"),
+      el("span", null, stateLabel + " · " + age)
+    );
+    runStatus.className = "run-badge " + (outdated ? "is-outdated" : "is-updated");
+    runStatus.title = "Last run: " + exactWhen + " (" + boot.timezone + ")";
+    runStatus.setAttribute("aria-label", stateLabel + ", last run " + age + " (" + exactWhen + ")");
+    runStatus.hidden = false;
   }
 
   // --- routing --------------------------------------------------------------
@@ -713,5 +751,7 @@
 
   window.addEventListener("popstate", route);
 
+  updateRunStatus();
+  setInterval(updateRunStatus, 60000);
   route();
 })();

@@ -372,6 +372,39 @@ class SiteTest(unittest.TestCase):
         self.assertNotIn("javascript:", entry.link)
         self.assertIn("#s1", entry.link)
 
+    def test_last_run_at_tracks_run_not_rebuild(self):
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp)
+        archive = Archive(tmp / "archive")
+        cfg = config.load(REPO / "config")
+        cfg = config.Config(
+            settings=config.Settings(site=config.SiteSettings(directory=str(tmp / "public"), title="T")),
+            topics=cfg.topics,
+            columns=cfg.columns,
+            sources=cfg.sources,
+        )
+
+        # Empty archive -> no lastRunAt.
+        out = site.build(cfg, archive, NOW)
+        page = (out / "index.html").read_text()
+        boot = json.loads(page.split('id="boot">')[1].split("</script>")[0])
+        self.assertIsNone(boot["lastRunAt"])
+        self.assertIn('id="run-status"', page)
+
+        # Published archive + rebuild days later -> lastRunAt stays at the run time.
+        run_time = NOW - timedelta(hours=40)
+        archive.publish("2026-10-25", {"tech": [{"id": "s1", "rank": 1, "title": "x", "url": "https://x/1"}]}, run_time)
+        out = site.build(cfg, archive, NOW)
+        boot = json.loads((out / "index.html").read_text().split('id="boot">')[1].split("</script>")[0])
+        self.assertEqual(boot["lastRunAt"], run_time.isoformat(timespec="seconds"))
+
+        # A newer State.last_run wins (e.g. a run that recorded state after the newest archived day).
+        state_time = NOW - timedelta(hours=5)
+        State(archive.directory).record_run(state_time, 1, 0.01)
+        out = site.build(cfg, archive, NOW)
+        boot = json.loads((out / "index.html").read_text().split('id="boot">')[1].split("</script>")[0])
+        self.assertEqual(boot["lastRunAt"], state_time.isoformat(timespec="seconds"))
+
 
 class RunTest(unittest.TestCase):
     """A whole run, with the network replaced."""

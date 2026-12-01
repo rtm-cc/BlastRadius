@@ -41,6 +41,7 @@ from pathlib import Path
 from .archive import Archive
 from .config import Config, ConfigError
 from .models import Story
+from .state import State
 
 ASSETS = Path(__file__).parent / "assets"
 SAFE_SCHEMES = ("https://", "http://")
@@ -173,12 +174,16 @@ def build(config: Config, archive: Archive, generated_at: datetime) -> Path:
         digest.update((ASSETS / icon).read_bytes())
     version = digest.hexdigest()[:8]
 
+    run_times = [t for t in (State(archive.directory).last_run, archive.last_updated_at()) if t is not None]
+    last_run_at = max(run_times).astimezone(UTC).isoformat(timespec="seconds") if run_times else None
+
     boot = {
         "title": settings.title,
         "timezone": config.settings.timezone,
         "dateFormat": settings.date_format,
         "coloredTags": settings.colored_tags,
         "generatedAt": generated_at.isoformat(timespec="seconds"),
+        "lastRunAt": last_run_at,
         "repoUrl": _safe_url(settings.repo_url),
         "days": sorted(by_day),
         "topics": [{"id": t.id, "name": t.name, "color": t.color, "enabled": t.enabled} for t in config.topics],
@@ -325,19 +330,22 @@ def _page(
     </div>
     {desc_html}
   </div>
-  <nav class="days" aria-label="Board day">
-    <button type="button" id="prev" class="icon-btn" aria-label="Previous day">
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
-    </button>
-    <label class="day-pick">
-      <span id="day-label"></span>
-      <input type="date" id="day" aria-label="Jump to a day">
-    </label>
-    <button type="button" id="next" class="icon-btn" aria-label="Next day">
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
-    </button>
-    <button type="button" id="latest" class="text-btn">Latest</button>
-  </nav>
+  <div class="nav-wrap">
+    <nav class="days" aria-label="Board day">
+      <button type="button" id="prev" class="icon-btn" aria-label="Previous day">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
+      </button>
+      <label class="day-pick">
+        <span id="day-label"></span>
+        <input type="date" id="day" aria-label="Jump to a day">
+      </label>
+      <button type="button" id="next" class="icon-btn" aria-label="Next day">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
+      </button>
+      <button type="button" id="latest" class="text-btn">Latest</button>
+    </nav>
+    <span id="run-status" class="run-badge" hidden></span>
+  </div>
   <div class="bar-actions">
     <form class="search" id="search-form" role="search">
       <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M13.5 13.5 18 18"/></svg>

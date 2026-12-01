@@ -65,6 +65,24 @@ class Archive:
         year, month, dom = day.split("-")
         return self.directory / year / month / f"{dom}.yaml"
 
+    def last_updated_at(self) -> datetime | None:
+        """Timestamp when the newest archived day was published, if recorded."""
+        days = self.days()
+        if not days:
+            return None
+        path = self.path(days[-1])
+        try:
+            data = load(path.read_text(encoding="utf-8"))
+        except (yaml.YAMLError, OSError):
+            return None
+        if not isinstance(data, dict) or not data.get("updated_at"):
+            return None
+        try:
+            parsed = datetime.fromisoformat(str(data["updated_at"]))
+        except ValueError:
+            return None
+        return parsed if parsed.tzinfo else parsed.replace(tzinfo=UTC)
+
     def load_day(self, day: str) -> dict[str, list[Story]]:
         """topic id -> that topic's stories in rank order. Empty if the day
         has no file."""

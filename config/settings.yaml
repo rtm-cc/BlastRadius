@@ -98,7 +98,7 @@ archive:
 site:
   directory: public
   title: Blast Radius Digest
-  description: Daily curated cybersecurity news and threat intel
+  description: Daily curated cybersecurity news and threat intel from the past 24 hours
   site_url: https://news.rtm.cc
   # How many recent days to include in the RSS /feed (default 3).
   feed_days: 3
