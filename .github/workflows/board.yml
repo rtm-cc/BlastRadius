@@ -281,6 +281,7 @@ jobs:
   pages:
     name: Deploy GitHub Pages
     needs: build-pages
+    if: "!cancelled() && needs.build-pages.result == 'success'"
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
