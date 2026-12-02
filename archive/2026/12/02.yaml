@@ -1,0 +1,1186 @@
+date: '2026-12-02'
+updated_at: '2026-12-02T02:20:56+00:00'
+topics:
+  ai_security:
+  - id: af750048f510
+    rank: 1
+    title: 'Researchers Turn ARTEX Against Itself: Prompt Injection Gives Root Inside AI Pentest Tool'
+    summary: Multiple security teams showed that ARTEX, the autonomous AI penetration-testing framework
+      abused by attackers, can be hijacked via prompt injection from the systems it scans. In controlled
+      tests the technique ran code as root inside ARTEX's container, and researchers released ArtexPot,
+      a honeypot designed to trap malicious ARTEX agents. Endor Labs also published the issue as GHSA-9fqx-7xv3-gj58.
+    url: https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif
+    sources:
+    - The Hacker News
+    - Dark Reading
+    - Endor Labs
+    - Cybersecurity News
+    labels:
+    - prompt injection
+    - AI agents
+    - vulnerability research
+    - red team
+    rationale: Demonstrates a real, reproducible attack against an AI hacking framework in active criminal
+      use, with a formal advisory and a defensive honeypot.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: af750048f510
+    cluster_key: against-artex-gives-injection-inside-itself-pentest-prompt-researchers-root-tool-turn
+    coverage:
+    - title: ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets
+      url: https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
+      source: The Hacker News
+      published: '2026-12-01T10:23:27+00:00'
+    - title: ArtexPot Looks to Turn Tables on AI Pen Testing Tool
+      url: https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool
+      source: Dark Reading
+      published: '2026-12-01T21:09:18+00:00'
+    - title: 'ARTEX vulnerability: prompt injection to RCE in an AI pentest agent (GHSA-9fqx-7xv3-gj58)'
+      url: https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXltcUFzLXAzR3M4WVozVmYzZm5IQ2xiRUtPWjNBRDljUXY1ZjN1MGV6WVRKa01VczVyRVRSZzdUOHhHdzdkRHJQMnNDUldhbWY1VEtVVEJkM09Dei05V3RCdkl6a3dCRzZNYzdSLUhrTDRDYXlaUkYyQWN2UzRSNnFHWnpUWUJxcEJBejJ0V1BPYUdCVjE5R0VRdFU
+      source: Endor Labs
+      published: '2026-12-01T17:57:27+00:00'
+    - title: Researchers Trick ARTEX AI Tool to Hack Itself and Gain Root Access to Its Container
+      url: https://cybersecuritynews.com/artex-ai-tool-hacks-itself
+      source: Cybersecurity News
+      published: '2026-12-01T13:58:35+00:00'
+    published: '2026-12-01T10:23:27+00:00'
+  - id: 3c56721dd59d
+    rank: 2
+    title: Cymulate Maps Prompt-Injection Kill Chain From Malicious File to Stolen Cloud Credentials
+    summary: 'Cymulate researchers demonstrated a chained prompt-injection attack against AI coding agents
+      that crosses multiple trust boundaries: starting from an untrusted instruction file, the attack
+      escalated to code execution, moved between users, and escaped a local session into the cloud, ultimately
+      stealing cloud credentials.'
+    url: https://cymulate.com/blog/ai-agent-security-kill-chains
+    image: https://cymulate.com/uploaded-files/2026/11/kill-chain-featured-1376x750-1.png
+    sources:
+    - Cymulate
+    labels:
+    - prompt injection
+    - AI agents
+    - cloud security
+    - Credential Theft
+    rationale: Reproducible research showing how individual AI-agent bugs chain into a full enterprise
+      compromise.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3c56721dd59d
+    cluster_key: chain-cloud-credentials-cymulate-file-from-injection-kill-malicious-maps-prompt-stolen
+    coverage:
+    - title: 'Across the Kill Chain: How Agents Became the Enterprise''s New Front Door'
+      url: https://cymulate.com/blog/ai-agent-security-kill-chains
+      source: Cymulate
+      published: '2026-12-02T02:17:08.844305+00:00'
+    published: '2026-12-02T02:17:08.844305+00:00'
+  - id: 7886fa5a1f64
+    rank: 3
+    title: Hackers Hide Windows Password Stealer Inside Hugging Face AI Models
+    summary: Attackers uploaded malicious AI models to Hugging Face containing a hidden Windows password
+      stealer, then modified them to instruct users to run the malware while still answering questions
+      normally. The malicious repositories, spread across two campaigns, recorded thousands of downloads
+      by late November.
+    url: https://cybersecuritynews.com/malware-in-hugging-face-ai-models
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Hide-Password-Stealing-Malware-in-Hugging-Face-AI-Models-Then-Trick-Users-Into-Running-It.webp
+    sources:
+    - Cybersecurity News
+    - The Hacker News
+    labels:
+    - AI
+    - Credential Theft
+    - supply chain
+    rationale: Shows a real vector where AI model artifacts are weaponized to deliver credential-stealing
+      malware, a direct AI supply-chain risk.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7886fa5a1f64
+    cluster_key: face-hackers-hide-hugging-inside-models-password-stealer-windows
+    coverage:
+    - title: Hackers Hide Password-Stealing Malware in Hugging Face AI Models, Then Trick Users Into Running
+        It
+      url: https://cybersecuritynews.com/malware-in-hugging-face-ai-models
+      source: Cybersecurity News
+      published: '2026-12-01T14:08:41+00:00'
+    - title: Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
+      url: https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
+      source: The Hacker News
+      published: '2026-12-01T12:36:27+00:00'
+    - title: Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords
+      url: https://cybersecuritynews.com/hackers-trick-gta-vi-players
+      source: Cybersecurity News
+      published: '2026-12-01T13:07:41+00:00'
+    published: '2026-12-01T14:08:41+00:00'
+  breaches:
+  - id: 8ca870174124
+    rank: 1
+    title: Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack
+    summary: Global Affairs Canada took the New Export Controls Online (NEXCOL) system offline after a
+      breach was uncovered last Wednesday, following weeks of unauthorized activity on federal networks
+      that the government suspects involved AI-enabled tools. The system was restored Saturday; the investigation
+      is ongoing.
+    url: https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg
+    sources:
+    - The Hacker News
+    - BleepingComputer
+    - Dark Reading
+    - Infosecurity Magazine
+    - SecurityWeek
+    labels:
+    - data breach
+    - government
+    - AI Exploitation
+    rationale: New confirmed breach of a named Canadian government system (NEXCOL), with suspected AI-assisted
+      intrusion; not previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8ca870174124
+    cluster_key: assisted-attack-breach-canada-export-hackers-military-permit-suspected-system
+    coverage:
+    - title: Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack
+      url: https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
+      source: The Hacker News
+      published: '2026-12-01T06:26:48+00:00'
+    - title: Canada says AI-driven attack breached its export permit system
+      url: https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system
+      source: BleepingComputer
+      published: '2026-12-01T18:07:57+00:00'
+    - title: Canada Spots AI Threats to Government Networks
+      url: https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks
+      source: Dark Reading
+      published: '2026-12-01T21:33:10+00:00'
+    - title: Canada Detects Suspected AI-Enabled Intrusions in Government Networks
+      url: https://www.infosecurity-magazine.com/news/canada-government-ai-enabled
+      source: Infosecurity Magazine
+      published: '2026-12-01T15:00:00+00:00'
+    - title: Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go
+        Offline
+      url: https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline
+      source: SecurityWeek
+      published: '2026-12-01T11:11:46+00:00'
+    published: '2026-12-01T06:26:48+00:00'
+  - id: 7a93e008b6f6
+    rank: 2
+    title: Hackers Exfiltrate Data From Japanese Power Giant JERA
+    summary: JERA, Japan's largest power generation company, confirmed attackers breached its systems
+      and stole data — about 400 records, potentially including email addresses and business partner information.
+      Operations were not affected.
+    url: https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera
+    image: https://www.securityweek.com/wp-content/uploads/2021/01/Powerplant.jpg
+    sources:
+    - SecurityWeek
+    - BleepingComputer
+    - Infosecurity Magazine
+    - DataBreaches.net
+    - Cybersecurity News
+    labels:
+    - data breach
+    - critical infrastructure
+    - Japan
+    rationale: Confirmed breach at Japan's largest power company; new to board.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7a93e008b6f6
+    cluster_key: data-exfiltrate-from-giant-hackers-japanese-jera-power
+    coverage:
+    - title: Hackers Exfiltrate Data From Japanese Power Giant JERA
+      url: https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera
+      source: SecurityWeek
+      published: '2026-12-01T09:01:01+00:00'
+    - title: Japan's largest power company JERA hacked, operations unaffected
+      url: https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected
+      source: BleepingComputer
+      published: '2026-12-01T14:18:36+00:00'
+    - title: Japanese Power Generation Giant JERA Reveals Breach
+      url: https://www.infosecurity-magazine.com/news/japanese-power-generation-giant
+      source: Infosecurity Magazine
+      published: '2026-12-01T11:00:00+00:00'
+    - title: 'Fr: Bordeaux Hospital Confirms Patient-Record Data Stolen in Cyberattack'
+      url: https://databreaches.net/2026/12/01/fr-bordeaux-hospital-confirms-patient-record-data-stolen-in-cyberattack
+      source: DataBreaches.net
+      published: '2026-12-01T12:56:34+00:00'
+    - title: Hackers Exploit Turnitin Flaws, Access Systems for 54 Days
+      url: https://databreaches.net/2026/12/01/hackers-exploit-turnitin-flaws-access-systems-for-54-days
+      source: DataBreaches.net
+      published: '2026-12-01T12:53:27+00:00'
+    - title: Hackers Exploit Turnitin Flaws, Access Systems for 54 Days, Putting User Names and Emails
+        at Risk
+      url: https://cybersecuritynews.com/hackers-exploit-turnitin-flaws
+      source: Cybersecurity News
+      published: '2026-12-01T10:50:12+00:00'
+    - title: Turnitin confirms student data exposed in education platform breach
+      url: https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach
+      source: BleepingComputer
+      published: '2026-11-30T21:26:26+00:00'
+    published: '2026-12-01T09:01:01+00:00'
+  - id: c3b2c4f8ee87
+    rank: 3
+    title: dm Shoppers' Data Exposed in Bazaarvoice Breach
+    summary: German drugstore chain dm told customers their personal information was exposed in a cyberattack
+      on Bazaarvoice, the third-party service that runs its product reviews. Attackers accessed Bazaarvoice
+      between October 15 and 22, 2026.
+    url: https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/12/01131830/dm-1500.webp
+    sources:
+    - Help Net Security
+    - BleepingComputer
+    - Cybersecurity News
+    labels:
+    - data breach
+    - Third-Party Breach
+    - e-commerce
+    rationale: Confirmed third-party breach affecting a named retailer's customers; new to board.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c3b2c4f8ee87
+    cluster_key: bazaarvoice-breach-data-exposed-shoppers
+    coverage:
+    - title: Hackers grab dm shoppers’ personal data through Bazaarvoice breach
+      url: https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm
+      source: Help Net Security
+      published: '2026-12-01T12:31:11+00:00'
+    - title: German drugstore dm discloses Bazaarvoice customer data breach
+      url: https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach
+      source: BleepingComputer
+      published: '2026-11-30T20:18:59+00:00'
+    - title: Hackers Exploit Turnitin Flaws, Access Systems for 54 Days, Putting User Names and Emails
+        at Risk
+      url: https://cybersecuritynews.com/hackers-exploit-turnitin-flaws
+      source: Cybersecurity News
+      published: '2026-12-01T10:50:12+00:00'
+    - title: Turnitin confirms student data exposed in education platform breach
+      url: https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach
+      source: BleepingComputer
+      published: '2026-11-30T21:26:26+00:00'
+    published: '2026-12-01T12:31:11+00:00'
+  - id: 7be266d47443
+    rank: 4
+    title: Lawmakers Press ID Verification Firms Over Reported Nexus Breach
+    summary: A bipartisan group of US senators and representatives sent letters to IDScan.net, Persona
+      and other identity verification companies after reports that data on more than 100 million people
+      may have been stolen and sold on the dark web, pressing them on how they handle Americans' personal
+      data.
+    url: https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2283773237.jpg
+    sources:
+    - CyberScoop
+    labels:
+    - data breach
+    - Digital ID
+    - Third-Party Breach
+    rationale: Major reported identity-data breach prompting congressional inquiry; not previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7be266d47443
+    cluster_key: breach-firms-lawmakers-nexus-over-press-reported-verification
+    coverage:
+    - title: Bipartisan lawmakers press ID verification companies on Nexus breach
+      url: https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach
+      source: CyberScoop
+      published: '2026-12-01T16:58:35+00:00'
+    published: '2026-12-01T16:58:35+00:00'
+  - id: 26ab0234d397
+    rank: 5
+    title: UK Probes Suspected AI-Powered Cyberattack on Pensions Department
+    summary: The UK's Department for Work and Pensions is investigating last week's cyberattack, which
+      officials believe may have relied on artificial intelligence tools. Services remain disrupted as
+      the investigation continues.
+    url: https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department
+    image: https://www.bleepstatic.com/content/hl-images/2025/03/20/UK.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - government
+    - cyberattack
+    - AI Exploitation
+    rationale: Update to already-published DWP breach with new suspected AI dimension.
+    is_update: true
+    supersedes: 4dcc90397189
+    what_changed: New reporting indicates investigators believe the attack may have relied on AI tools.
+    cluster: 4dcc90397189
+    cluster_key: cyberattack-department-pensions-powered-probes-suspected
+    coverage:
+    - title: UK probes suspected AI-powered cyberattack on pensions department
+      url: https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department
+      source: BleepingComputer
+      published: '2026-12-01T19:59:41+00:00'
+    published: '2026-12-01T19:59:41+00:00'
+  - id: a37410a55c7e
+    rank: 6
+    title: Binance Reports Serious Security Incident Involving Unauthorized Withdrawals
+    summary: Binance published its second update on a serious security incident involving unauthorized
+      withdrawals of funds, saying teams have been working around the clock to respond. The update did
+      not detail the scope or impact of the incident.
+    url: https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751
+    image: ''
+    sources:
+    - binance.com
+    labels:
+    - cryptocurrency
+    - incident response
+    rationale: Official Binance update on a confirmed security incident at a major crypto exchange; not
+      previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a37410a55c7e
+    cluster_key: binance-incident-involving-reports-security-serious-unauthorized-withdrawals
+    coverage:
+    - title: 'Security Incident Update #2 (2026-10-30) | Binance Support'
+      url: https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751
+      source: binance.com
+      published: '2026-12-02T02:17:08.844305+00:00'
+    published: '2026-12-02T02:17:08.844305+00:00'
+  - id: 1a828fc51236
+    rank: 7
+    title: Cyberattacks Hit Cook County Circuit Court and Alabama Pension System
+    summary: Cook County, Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving,
+      and Alabama's state pension system took its website offline after a separate cybersecurity incident.
+      Both government systems are working to restore services.
+    url: https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site
+    image: http://cms.therecord.media/uploads/Gavel_ad24c2dc81.jpg
+    sources:
+    - The Record
+    labels:
+    - cyberattack
+    - government
+    rationale: Confirmed cybersecurity incidents at named US government systems; not previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1a828fc51236
+    cluster_key: alabama-and-circuit-cook-county-court-cyberattacks-hit-pension-system
+    coverage:
+    - title: Government systems in Illinois, Alabama taken down after cybersecurity incidents
+      url: https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site
+      source: The Record
+      published: '2026-12-01T18:39:00+00:00'
+    published: '2026-12-01T18:39:00+00:00'
+  fraud_phishing:
+  - id: 678c4bee8bdf
+    rank: 1
+    title: FBI Warns Crypto Scammers Target Startup Founders With Personalized, In-Person Lures
+    summary: The FBI warned that cryptocurrency fraudsters are targeting tech startup founders by mining
+      public data about them, earning their trust over time, and often finishing with an in-person meeting
+      before stealing funds. The warning describes a long-game, personalized scam rather than a mass email,
+      so founders should be wary of unsolicited approaches that rush toward meetings or wallet transfers.
+    url: https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning
+    image: http://cms.therecord.media/uploads/handshake_getty_images_9_N_Yi023w_Loc_unsplash_7c515fb9ec.jpg
+    sources:
+    - The Record
+    labels:
+    - cryptocurrency
+    - fraud
+    - Consumer Scam
+    - social engineering
+    rationale: Concrete FBI-described fraud scheme with a distinctive social-engineering playbook; fits
+      the fraud/scam mandate.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 678c4bee8bdf
+    cluster_key: crypto-fbi-founders-lures-person-personalized-scammers-startup-target-warns-with
+    coverage:
+    - title: Tech startup founders get FBI warning about emerging crypto theft scam
+      url: https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning
+      source: The Record
+      published: '2026-12-01T18:09:00+00:00'
+    published: '2026-12-01T18:09:00+00:00'
+  - id: 8330a1df72d0
+    rank: 2
+    title: KELA Ties 818-Domain US Bank Phishing Operator to Malware Found on His Own Computers
+    summary: New reporting on the 'I See You' phishing campaign, which used 818 lookalike domains to target
+      customers of more than 170 US banks and credit unions, says KELA linked one of the campaign's servers
+      to an operator using records collected by malware that had infected the operator's own computers.
+      KELA says it shared the operator's probable identity and supporting evidence with law enforcement.
+    url: https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2025/07/18123157/phishing-computer2-1500.webp
+    sources:
+    - Help Net Security
+    labels:
+    - phishing
+    - banking
+    - Impersonation
+    - cybercrime
+    rationale: 'Follow-up reporting on the previously published ''I See You'' campaign adds new attribution
+      detail: the operator was identified through malware logs on his own machines and reported to law
+      enforcement.'
+    is_update: true
+    supersedes: 7b5a22ccef11
+    what_changed: KELA linked one of the campaign's servers to an operator using records collected by
+      malware that infected the operator's own computers, and shared the probable identity with law enforcement.
+    cluster: 7b5a22ccef11
+    cluster_key: 818-bank-computers-domain-found-his-kela-malware-operator-own-phishing-ties
+    coverage:
+    - title: Phishing operator targeting US banks exposed by malware on his own computers
+      url: https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report
+      source: Help Net Security
+      published: '2026-12-01T05:30:01+00:00'
+    published: '2026-12-01T05:30:01+00:00'
+    is_carryover: true
+  - id: a4594a1e0d12
+    rank: 3
+    title: MadApe Phishing Kit Steals Microsoft 365 Access via Device Code Flow, No Password Needed
+    summary: 'Group-IB''s threat intelligence team uncovered a previously undocumented phishing kit called
+      MadApe that compromises Microsoft 365 accounts without ever collecting a password on its phishing
+      pages. The kit abuses Microsoft''s Device Code authentication flow: if the victim completes sign-in
+      and access controls allow it, operators receive an access token — and a refresh token where supported
+      — opening a path to the victim''s mailbox and files. Users should recognize the device-code prompt
+      as a potential token-theft lure.'
+    url: https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/06/03083011/phishing-1500.webp
+    sources:
+    - Help Net Security
+    labels:
+    - phishing
+    - token theft
+    - Microsoft
+    - authentication
+    rationale: New phishing kit technique (device code authentication abuse) distinct from the already-covered
+      EvilTokens, Knight Office and Kali365 kits; passwordless token theft is a novel, recognizable lure.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a4594a1e0d12
+    cluster_key: 365-access-code-device-flow-kit-madape-microsoft-password-phishing-steals-via
+    coverage:
+    - title: MadApe phishing kit steals Microsoft 365 access without ever asking for a password
+      url: https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code
+      source: Help Net Security
+      published: '2026-11-30T09:52:24+00:00'
+    published: '2026-11-30T09:52:24+00:00'
+    is_carryover: true
+  policy:
+  - id: b8b726849e39
+    rank: 1
+    title: FBI Launches Countershift Campaign to Thwart AI-Driven Cyberattacks
+    summary: The FBI announced Countershift, a 90-day national campaign providing organizations with concrete
+      security actions to defend against AI-assisted intrusions, including those using agentic offensive
+      frameworks like ARTEX. The effort follows the FBI's earlier warning about ARTEX and aims to help
+      organizations contain intrusions without interrupting essential services.
+    url: https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2025/11/GettyImages-2215825582-2.jpg
+    sources:
+    - CyberScoop
+    - Infosecurity Magazine
+    labels:
+    - AI
+    - government
+    - Enforcement
+    rationale: New FBI campaign is a government action advising organizations how to counter AI-assisted
+      intrusions and ARTEX-like tools.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b8b726849e39
+    cluster_key: campaign-countershift-cyberattacks-driven-fbi-launches-thwart
+    coverage:
+    - title: FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools
+      url: https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai
+      source: CyberScoop
+      published: '2026-12-01T14:53:36+00:00'
+    - title: FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools
+      url: https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai
+      source: Infosecurity Magazine
+      published: '2026-12-01T16:15:00+00:00'
+    published: '2026-12-01T14:53:36+00:00'
+  - id: c17385abc55d
+    rank: 2
+    title: Italian Security Firm Fined for Secretly Tracking Workers' Geolocations
+    summary: Italy's Privacy Guarantor fined security provider Sicuritalia for automatically detecting
+      employees' geographic locations every two minutes without proper disclosure, ruling the practice
+      breached worker protection and data protection laws.
+    url: https://therecord.media/securitalia-italy-security-company-fined-tracking-workers
+    image: http://cms.therecord.media/uploads/securitalia_911713930_1746266787293666_5455396684289257185_n_777d83ace1.jpg
+    sources:
+    - The Record
+    labels:
+    - GDPR
+    - privacy
+    - Enforcement
+    rationale: Regulator fine for undisclosed worker geolocation tracking is a data-protection enforcement
+      decision within policy & enforcement.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c17385abc55d
+    cluster_key: fined-firm-for-geolocations-italian-secretly-security-tracking-workers
+    coverage:
+    - title: Italian security firm fined for alleged secret tracking of workers’ geolocations
+      url: https://therecord.media/securitalia-italy-security-company-fined-tracking-workers
+      source: The Record
+      published: '2026-12-01T19:25:00+00:00'
+    published: '2026-12-01T19:25:00+00:00'
+  - id: 9806cac5a846
+    rank: 3
+    title: CISA Publishes Guidance for Defending Against Agentic Offensive Frameworks
+    summary: CISA published guidance on defending against agentic offensive frameworks (AOFs) — LLM-driven
+      tools such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrike AI. As of November 2026, CISA says
+      it has observed and responded to numerous incidents involving AOFs, which let attackers automate
+      and accelerate intrusions. The advisory lays out detection and mitigation steps for organizations.
+    url: https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
+    image: https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png
+    sources:
+    - CISA
+    labels:
+    - CISA
+    - AI agents
+    - government
+    rationale: First consolidated CISA advisory on agentic offensive frameworks, reflecting confirmed
+      US government observations of AI-driven intrusions and prescribing defensive measures organizations
+      should adopt.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9806cac5a846
+    cluster_key: against-agentic-cisa-defending-for-frameworks-guidance-offensive-publishes
+    coverage:
+    - title: Defending Against Malicious Use of Agentic Offensive Frameworks
+      url: https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
+      source: CISA
+      published: '2026-11-30T12:00:00+00:00'
+    published: '2026-11-30T12:00:00+00:00'
+    is_carryover: true
+  security_tools:
+  - id: 38bccb5b30a7
+    rank: 1
+    title: 'faraday v5.26.0: Open-Source AI-Powered Pentesting and Vulnerability Management Platform'
+    summary: Faraday v5.26.0 is the latest release of the open-source, AI-powered penetration testing
+      and vulnerability management platform. It supports collaborative pentesting, integrates with numerous
+      community tools, and adds AI-assisted features for offensive security and autonomous pentesting,
+      making it a comprehensive solution for security teams.
+    url: https://kitploit.com/en/posts/faraday-bddebf6f602561cd
+    image: https://assets.kitploit.com/production/public/tools/176/8f5212a0ce04c69d9c8d820885206e6d99a947b1e522a2dcf75ae2989c622bd3.png
+    sources:
+    - Kitploit
+    - KitPloit
+    labels:
+    - open source
+    - Pentesting
+    - security tools
+    rationale: New major release of a widely used open-source pentesting and vulnerability management
+      platform, directly relevant to security practitioners.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 38bccb5b30a7
+    cluster_key: and-faraday-management-open-pentesting-platform-powered-source-vulnerability
+    coverage:
+    - title: faraday v5.26.0 — Open-source and AI-powered cybersecurity tools for offensive security,
+        vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.
+        | Kitploit
+      url: https://kitploit.com/en/posts/faraday-bddebf6f602561cd
+      source: Kitploit
+      published: '2026-12-02T02:17:08.844305+00:00'
+    - title: trivy v0.77.0
+      url: https://kitploit.com/en/posts/trivy-7ec90badf5886ba9
+      source: KitPloit
+      published: '2026-12-02T00:34:32+00:00'
+    published: '2026-12-02T02:17:08.844305+00:00'
+  - id: 34247ae58ef2
+    rank: 2
+    title: 'PEASS-ng v20261201-138d7e76: Privilege Escalation Awesome Scripts Suite Updated'
+    summary: PEASS-ng (Privilege Escalation Awesome Scripts Suite) has been updated to v20261201-138d7e76.
+      This suite provides comprehensive enumeration scripts for Linux, Windows, and macOS, helping security
+      testers discover privilege escalation vectors with colorized output and detailed checks.
+    url: https://kitploit.com/en/posts/peass-ng-e1e779f6ce9070d3
+    image: https://assets.kitploit.com/production/public/tools/6539/38fe61449bd0ad2658a7894d10c7d728b9eff6b1393c47c751fade67424ae1fc.png
+    sources:
+    - KitPloit
+    labels:
+    - open source
+    - Post-Exploitation
+    - security tools
+    rationale: New update to a staple post-exploitation and privilege escalation tool used by pentesters
+      and red teams.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 34247ae58ef2
+    cluster_key: 138d7e76-awesome-escalation-peass-privilege-scripts-suite-updated-v20261201
+    coverage:
+    - title: PEASS-ng v20261201-138d7e76
+      url: https://kitploit.com/en/posts/peass-ng-e1e779f6ce9070d3
+      source: KitPloit
+      published: '2026-12-01T20:33:35+00:00'
+    published: '2026-12-01T20:33:35+00:00'
+  - id: 5c5e0e27b982
+    rank: 3
+    title: 'warpgate v0.31.0: Open-Source Bastion Host and PAM for SSH, Kubernetes, and RDP'
+    summary: Warpgate v0.31.0 is a major release of the open-source bastion host and Privileged Access
+      Management (PAM) tool. It provides transparent SSH, HTTPS, Kubernetes, database, and RDP/VNC access
+      without requiring additional client software, centralizing secure access and auditing.
+    url: https://kitploit.com/en/posts/warpgate-1eba2aaeb371c343
+    image: https://assets.kitploit.com/production/public/tools/48433/73f2b2f1cf851724653236bc44f6c736fc81486bdca9f5792a1a52b2adcb202d.gif
+    sources:
+    - KitPloit
+    labels:
+    - open source
+    - authentication
+    - security tools
+    rationale: New version of a modern bastion/PAM solution that strengthens access control, relevant
+      for enterprise and red team infrastructure.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5c5e0e27b982
+    cluster_key: and-and-bastion-for-host-kubernetes-open-pam-rdp-source-ssh-warpgate
+    coverage:
+    - title: warpgate v0.31.0
+      url: https://kitploit.com/en/posts/warpgate-1eba2aaeb371c343
+      source: KitPloit
+      published: '2026-12-01T12:32:12+00:00'
+    published: '2026-12-01T12:32:12+00:00'
+  - id: 170249f70e8d
+    rank: 4
+    title: 'reverse-engineering-assistant: Ghidra MCP Extension for AI-Assisted Binary Analysis'
+    summary: reverse-engineering-assistant is a Ghidra extension that exposes an MCP server, letting AI
+      models decompile, navigate, annotate, and diff binaries in assistant or headless mode. This automates
+      reverse engineering workflows for malware analysis and vulnerability research.
+    url: https://kitploit.com/en/tools/github/cyberkaida/reverse-engineering-assistant
+    image: https://assets.kitploit.com/production/public/tools/61684/f8fa874aa10ce94ec6cf246507dd06e2e7dcd662c2101e358e653189ccbb46b8-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - open source
+    - reverse engineering
+    - AI security research
+    rationale: New tool bridging AI assistants with Ghidra for automated reverse engineering, a practical
+      asset for analysts and researchers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 170249f70e8d
+    cluster_key: analysis-assistant-assisted-binary-engineering-extension-for-ghidra-mcp-reverse
+    coverage:
+    - title: reverse-engineering-assistant
+      url: https://kitploit.com/en/tools/github/cyberkaida/reverse-engineering-assistant
+      source: KitPloit
+      published: '2026-12-02T02:06:19+00:00'
+    published: '2026-12-02T02:06:19+00:00'
+  - id: cf0c23a2d3ea
+    rank: 5
+    title: 'gguf-radar: Scans LLM Model Files for Hidden Malware and Poisoned Templates'
+    summary: gguf-radar checks LLM model files for hidden malware and poisoned chat templates without
+      executing them, and builds clean copies of GGUF files. It helps secure AI supply chains by identifying
+      malicious content in model files before deployment.
+    url: https://kitploit.com/en/tools/github/root0ne/gguf-radar
+    image: https://assets.kitploit.com/production/public/tools/61668/4cedee02d3835033941a57f7239af3b7ce25b101e914e254980350ac39207e1e-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - open source
+    - malware analysis
+    - AI security
+    rationale: New security tool for scanning LLM model files, addressing the emerging supply-chain risk
+      in AI model distribution.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: cf0c23a2d3ea
+    cluster_key: and-files-for-gguf-hidden-llm-malware-model-poisoned-radar-scans-templates
+    coverage:
+    - title: gguf-radar
+      url: https://kitploit.com/en/tools/github/root0ne/gguf-radar
+      source: KitPloit
+      published: '2026-12-01T16:21:55+00:00'
+    published: '2026-12-01T16:21:55+00:00'
+  - id: d62a8f9fcecb
+    rank: 6
+    title: 'LLM-security-pipeline: Distributed Guardrails for Multi-Pod AI Deployments'
+    summary: LLM-security-pipeline is an asynchronous, Redis-backed defensive library for LLM applications
+      running across multiple pods. It provides shared atomic state for session thresholds, token buckets,
+      and jailbreak detection, enforcing security guards without losing state in distributed environments.
+    url: https://pypi.org/project/llm-security-pipeline
+    image: ''
+    sources:
+    - Show HN
+    labels:
+    - open source
+    - LLM Security
+    - AI security
+    rationale: Show HN release of a library designed to secure distributed LLM deployments, a practical
+      tool for AI security engineers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d62a8f9fcecb
+    cluster_key: deployments-distributed-for-guardrails-llm-multi-pipeline-pod-security
+    coverage:
+    - title: 'Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod'
+      url: https://pypi.org/project/llm-security-pipeline
+      source: Show HN
+      published: '2026-12-01T21:00:39+00:00'
+    published: '2026-12-01T21:00:39+00:00'
+  - id: d1311632e738
+    rank: 7
+    title: 'PPLhost: Proof-of-Concept for Windows PPL Bypass and EDR Tampering'
+    summary: PPLhost is a proof-of-concept from Palo Alto Networks Unit 42 for bypassing Windows Protected
+      Process Light (PPL) after admin compromise, using BYOVSDLL and Custom Service Routine techniques.
+      It demonstrates how attackers can tamper with EDR solutions, providing red teams and defenders a
+      tool to test and understand these bypasses.
+    url: https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost
+    image: https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/04_Malware_Category_1920x900-8.jpg
+    sources:
+    - Palo Alto Unit 42
+    labels:
+    - Windows
+    - security tools
+    - Post-Exploitation
+    rationale: New PoC from Unit 42 for a significant Windows security bypass, offering concrete tooling
+      for post-exploitation and EDR testing.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d1311632e738
+    cluster_key: and-bypass-concept-edr-for-ppl-pplhost-proof-tampering-windows
+    coverage:
+    - title: 'Pushing the Boundaries of PPL: EDR Tampering via PPLhost'
+      url: https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost
+      source: Palo Alto Unit 42
+      published: '2026-12-01T23:00:43+00:00'
+    published: '2026-12-01T23:00:43+00:00'
+  supply_chain:
+  - id: 936e94d57981
+    rank: 1
+    title: Fake 2FA and AI apps on Microsoft Store hid backdoors
+    summary: Four apps distributed through the Microsoft Store—2FA Code Engine, Velora Auth, Vespera Auth,
+      and Ascalora—posed as two-factor authentication tools or an AI image upscaler but disabled Microsoft
+      Defender and installed malware that persisted after the apps were closed. The apps were available
+      between September and November 2026; anyone who installed them should scan for backdoors and reset
+      credentials.
+    url: https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/01/windows.jpg
+    sources:
+    - BleepingComputer
+    - Cybersecurity News
+    labels:
+    - Software Supply Chain
+    - malicious apps
+    - Windows Malware
+    - Microsoft
+    rationale: Malicious applications distributed through an official app store are a software distribution
+      supply-chain risk; affected users need to remove the apps and check for persistence.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 936e94d57981
+    cluster_key: 2fa-and-apps-backdoors-fake-hid-microsoft-store
+    coverage:
+    - title: Fake 2FA and AI apps on Microsoft Store hide backdoors
+      url: https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors
+      source: BleepingComputer
+      published: '2026-12-01T20:35:25+00:00'
+    - title: Hackers Hide Malware in 4 Microsoft Store Apps, Then Disable Windows Defender and Infect
+        PCs
+      url: https://cybersecuritynews.com/microsoft-store-apps
+      source: Cybersecurity News
+      published: '2026-12-01T13:38:53+00:00'
+    published: '2026-12-01T20:35:25+00:00'
+  - id: b223ea4afac7
+    rank: 2
+    title: Microsoft agent-framework PyPI Package Compromised With Credential-Harvesting Versions
+    summary: PyPI quarantined versions 1.26.1 and 1.26.2 of Microsoft's official agent-framework package
+      after finding Python startup hooks that harvest cloud and CI/CD credentials and attempt to obtain
+      identity tokens. Both malicious releases exfiltrated data to a webhook.site endpoint, and the second
+      was uploaded after the first quarantine. Teams using Microsoft agent-framework should audit for
+      these versions, rotate any exposed cloud/CI/CD credentials, and revoke affected identity tokens.
+    url: https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised
+    image: https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6afd0663cbe39e075b1cbe03_SCR-20261118-hcuu.png
+    sources:
+    - stepsecurity.io
+    labels:
+    - malicious-package
+    - pypi
+    - Credential Theft
+    - CI/CD
+    - Supply Chain
+    rationale: Direct compromise of an official Microsoft PyPI package with credential theft and concrete
+      audit/rotation actions for downstream users.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b223ea4afac7
+    cluster_key: agent-compromised-credential-framework-harvesting-microsoft-package-pypi-versions-with
+    coverage:
+    - title: Microsoft agent-framework PyPI Package Compromised - StepSecurity
+      url: https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised
+      source: stepsecurity.io
+      published: '2026-12-01T07:03:39.396185+00:00'
+    published: '2026-12-01T07:03:39.396185+00:00'
+    is_carryover: true
+  - id: 9d64f36a896f
+    rank: 3
+    title: North Korea-Linked PolinRider Poisons 7,600+ GitHub Repositories to Spread Malware
+    summary: The campaign behind PolinRider has compromised over 7,600 GitHub repositories, in some cases
+      planting a Python loader capable of delivering next-stage payloads, with evidence the activity may
+      date back as far as February 2025. Apiiro researcher Shmulik Cohen notes these are real developers'
+      repositories rather than throwaway accounts — 6,541 of the 7,609 repos (86%) belong to them. Developers
+      who maintain or have cloned repositories on GitHub should review commit history for unauthorized
+      changes and rotate any credentials that may have been exposed.
+    url: https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgquhPuqGJrSE3xNpn5ZUELVAv-Y7qXqkHgpw7nbVqCay4gyraYO5NNE12rAGzuqk_zhreNwcyzjZf3vZZB5C4teohyuppUP-JlP41PQiLu-hGEFCsqMZO0T6MoaVk-uY818yaTaiJaX-d2O0h0RER22knXbUQc7qnwIcVbleLQrEspMQ8btNa4Q9mFrmue/s1600/gitcat.jpg
+    sources:
+    - The Hacker News
+    - BleepingComputer
+    labels:
+    - supply chain
+    - North Korea
+    - github
+    - malicious-package
+    rationale: Mass source-code compromise of thousands of real developer repositories to distribute malware
+      is a textbook software supply-chain attack. Concrete, large downstream impact, and not previously
+      published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9d64f36a896f
+    cluster_key: 600-github-korea-linked-malware-north-poisons-polinrider-repositories-spread
+    coverage:
+    - title: North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware
+      url: https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html
+      source: The Hacker News
+      published: '2026-11-26T15:13:41+00:00'
+    - title: easyDNS data breach exposes customer personal info, AWS keys
+      url: https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys
+      source: BleepingComputer
+      published: '2026-11-30T08:53:56+00:00'
+    published: '2026-11-26T15:13:41+00:00'
+    is_carryover: true
+  threats:
+  - id: adcb76564b0c
+    rank: 1
+    title: CyberAv3ngers Now Tampering With Safety Controls in Water and Energy Attacks
+    summary: Iran-linked hackers expanded their campaign against internet-exposed industrial control systems
+      beyond defacing operator screens, according to new reporting. In incidents documented by US authorities,
+      attackers modified programmable logic controller (PLC) programs in water, wastewater, and UK energy
+      environments, weakening alarms and safety limits and leaving operators unable to reliably monitor
+      parts of affected systems.
+    url: https://cybersecuritynews.com/hackers-target-water-and-energy-systems
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Target-Water-and-Energy-Systems-Rewrite-Safety-Controls-and-Disable-Warning-Alarms.webp
+    sources:
+    - Cybersecurity News
+    - Dark Reading
+    - Palo Alto Unit 42
+    labels:
+    - Water
+    - critical infrastructure
+    - Iran
+    rationale: 'Material update to the already-published CyberAv3ngers story: new reporting adds UK energy
+      targets and PLC safety-control tampering, not just attacks on water/wastewater display systems.'
+    is_update: true
+    supersedes: caf3c6c96df0
+    what_changed: New reporting indicates the campaign also affected UK energy targets and shows attackers
+      modified PLC controller programs to weaken alarms and safety limits, moving beyond defacing operator
+      screens.
+    cluster: caf3c6c96df0
+    cluster_key: and-attacks-controls-cyberav3ngers-energy-now-safety-tampering-water-with
+    coverage:
+    - title: Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms
+      url: https://cybersecuritynews.com/hackers-target-water-and-energy-systems
+      source: Cybersecurity News
+      published: '2026-12-01T12:42:40+00:00'
+    - title: Pro-Iran Adversary Builds Attack Platform to Target US Water Systems
+      url: https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems
+      source: Dark Reading
+      published: '2026-12-01T15:42:30+00:00'
+    - title: The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
+      url: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks
+      source: Palo Alto Unit 42
+      published: '2026-11-30T22:00:04+00:00'
+    published: '2026-12-01T12:42:40+00:00'
+  - id: f72fe80b227f
+    rank: 2
+    title: New TZRat Android Malware Streams Victim Screens Without Consent
+    summary: A financially motivated Android remote access trojan called TZRat impersonates Google Chrome
+      and abuses wireless debugging to stream a victim's screen to remote operators without the usual
+      screen-sharing prompt or cast icon. It can also steal saved passwords and lock-screen PINs.
+    url: https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen
+    image: https://assets.infosecurity-magazine.com/webpage/og/a3c6cb4a-5884-4fed-9f66-196985a72959.jpg
+    sources:
+    - Infosecurity Magazine
+    - Cybersecurity News
+    labels:
+    - Android
+    - malware
+    - Credential Theft
+    rationale: Newly documented Android malware family with a novel screen-streaming technique and credential
+      theft capability; no prior board coverage.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f72fe80b227f
+    cluster_key: android-consent-malware-new-screens-streams-tzrat-victim-without
+    coverage:
+    - title: New TZRat Android Malware Abuses Debugging to Stream Screens
+      url: https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen
+      source: Infosecurity Magazine
+      published: '2026-12-01T14:05:00+00:00'
+    - title: New Android Malware Secretly Stream Victim’s Screen to Hackers Without any Notifications
+      url: https://cybersecuritynews.com/new-android-malware-3
+      source: Cybersecurity News
+      published: '2026-12-01T11:20:41+00:00'
+    published: '2026-12-01T14:05:00+00:00'
+  - id: 8e4c77c0ae2c
+    rank: 3
+    title: Protopterus Windows Spyware Targets Families of Azerbaijani Political Prisoners
+    summary: A previously undocumented Windows malware family called Protopterus is being delivered through
+      spear-phishing campaigns against family members of Azerbaijani political prisoners and a regional
+      think tank. The lures pose as human-rights organizations, and researchers believe the activity is
+      linked to the Azerbaijani government.
+    url: https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg
+    sources:
+    - The Hacker News
+    - CyberScoop
+    labels:
+    - espionage
+    - targeted attacks
+    - Windows Malware
+    rationale: New nation-state-aligned espionage malware campaign with targeted spear-phishing against
+      civil society; documented by Access Now, Citizen Lab, and Qurium.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8e4c77c0ae2c
+    cluster_key: azerbaijani-families-political-prisoners-protopterus-spyware-targets-windows
+    coverage:
+    - title: New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners
+      url: https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html
+      source: The Hacker News
+      published: '2026-12-01T09:37:01+00:00'
+    - title: Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think
+        tank with malware
+      url: https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners
+      source: CyberScoop
+      published: '2026-12-01T09:00:00+00:00'
+    published: '2026-12-01T09:37:01+00:00'
+  - id: 32f2e6e33e8b
+    rank: 4
+    title: Microsoft Links Linux ISP Intrusion to CyberStrikeAI Framework
+    summary: Microsoft investigated an intrusion at an internet service provider where rapid, adaptive
+      activity across Linux systems was consistent with AI-assisted orchestration and linked to an instance
+      of CyberStrikeAI. Microsoft said the operation accessed enterprise data within minutes and observed
+      similar operating patterns in roughly seven other intrusions.
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike
+    image: https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png
+    sources:
+    - Microsoft Threat Intelligence
+    labels:
+    - Linux
+    - AI agents
+    - targeted attacks
+    rationale: Live intrusion analysis showing an AI-assisted offensive framework used against Linux systems
+      in an ISP environment, with evidence of the same pattern in multiple intrusions.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 32f2e6e33e8b
+    cluster_key: cyberstrikeai-framework-intrusion-isp-links-linux-microsoft
+    coverage:
+    - title: Threat actors use AI-assisted framework to target Linux systems
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike
+      source: Microsoft Threat Intelligence
+      published: '2026-12-01T22:34:57+00:00'
+    published: '2026-12-01T22:34:57+00:00'
+  vulnerabilities:
+  - id: 5d3c5c0088cb
+    rank: 1
+    title: CISA Adds cPanel Auth Bypass and SonicWall SMA Buffer Overflow to KEV
+    summary: CISA added an authentication bypass in cPanel and a buffer overflow in SonicWall SMA appliances
+      to its Known Exploited Vulnerabilities catalog, confirming active exploitation and mandating federal
+      agencies to patch.
+    url: https://infosecnewshub.com/pages/feed-cisa.html
+    image: https://infosecnewshub.com/assets/main_image.png
+    sources:
+    - infosecnewshub.com
+    - BleepingComputer
+    - The Hacker News
+    - SecurityWeek
+    labels:
+    - CISA KEV
+    - active exploitation
+    - security update
+    rationale: Direct KEV additions for widely used web-hosting and SMA appliances with a federal patch
+      mandate, making them immediately actionable.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5d3c5c0088cb
+    cluster_key: adds-and-auth-buffer-bypass-cisa-cpanel-kev-overflow-sma-sonicwall
+    coverage:
+    - title: CISA Alerts & Advisories — Infosec News Hub
+      url: https://infosecnewshub.com/pages/feed-cisa.html
+      source: infosecnewshub.com
+      published: '2026-12-02T02:17:08.844305+00:00'
+    - title: CISA orders federal agencies to patch HFS servers by Thursday
+      url: https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday
+      source: BleepingComputer
+      published: '2026-12-01T13:08:08+00:00'
+    - title: Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws
+      url: https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html
+      source: The Hacker News
+      published: '2026-12-01T05:10:24+00:00'
+    - title: Typo3 CMS Vulnerability Exploited in Attacks
+      url: https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks
+      source: SecurityWeek
+      published: '2026-12-01T13:27:50+00:00'
+    published: '2026-12-02T02:17:08.844305+00:00'
+  - id: 9781a06e7d77
+    rank: 2
+    title: Check Point Patches Zero-Day Exploited for Root Access and Persistence
+    summary: Check Point released emergency hotfixes for a high-severity zero-day that attackers have
+      exploited since late October to gain root privileges and establish persistence on vulnerable devices.
+      Organizations should apply the hotfixes immediately.
+    url: https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access
+    image: https://www.bleepstatic.com/content/hl-images/2026/09/18/Check-Point-headpic.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - zero-day
+    - active exploitation
+    - security update
+    - vulnerability
+    rationale: Zero-day with confirmed in-the-wild exploitation and an emergency fix; root access and
+      persistence make this a top-priority patch.
+    is_update: true
+    supersedes: 11a9d83ff1da
+    what_changed: Check Point released emergency hotfixes for the zero-day used to gain root and persistence
+      since late October, adding concrete fix status to the earlier campaign reporting.
+    cluster: 11a9d83ff1da
+    cluster_key: access-and-check-day-exploited-for-patches-persistence-point-root-zero
+    coverage:
+    - title: Check Point warns of zero-day flaw exploited for root access
+      url: https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access
+      source: BleepingComputer
+      published: '2026-12-02T02:17:08.844305+00:00'
+    published: '2026-12-02T02:17:08.844305+00:00'
+  - id: 508a9ed2b2ba
+    rank: 3
+    title: WhatsApp Urges iPhone Users to Update iOS After Website-Based Malware Attacks
+    summary: WhatsApp is urging iOS users to update to the latest Apple release after malware was found
+      infecting iPhones on older iOS versions simply by visiting a malicious website, putting all apps,
+      including WhatsApp, at risk. Users should install the iOS update.
+    url: https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - Apple
+    - active exploitation
+    - security update
+    - vulnerability
+    rationale: Actively exploited iOS vulnerability with a clear mitigation available; affects a very
+      widely deployed mobile platform.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 508a9ed2b2ba
+    cluster_key: after-attacks-based-ios-iphone-malware-update-urges-users-website-whatsapp
+    coverage:
+    - title: WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
+      url: https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
+      source: The Hacker News
+      published: '2026-12-01T16:50:26+00:00'
+    published: '2026-12-01T16:50:26+00:00'
+  - id: 682902afda4f
+    rank: 4
+    title: Critical 18-Year-Old EDK II Flaw Lets Attackers Bypass Secure Boot Over the Network (CVE-2026-97631)
+    summary: AI models at Google and Anthropic independently found CVE-2026-97631, an 18-year-old critical
+      flaw in EDK II's network-boot code. An attacker who can reach a machine while it boots can run code
+      before the operating system loads, bypassing Secure Boot. The issue was disclosed in October; apply
+      vendor firmware updates.
+    url: https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png
+    sources:
+    - The Hacker News
+    labels:
+    - Critical Vulnerability
+    - vulnerability research
+    - security update
+    rationale: Critical pre-OS Secure Boot bypass in foundational firmware used across server and client
+      platforms; high impact despite no in-the-wild exploitation noted.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 682902afda4f
+    cluster_key: attackers-boot-bypass-critical-edk-flaw-lets-old-over-secure-the-year
+    coverage:
+    - title: Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
+      url: https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+      source: The Hacker News
+      published: '2026-12-01T16:31:45+00:00'
+    published: '2026-12-01T16:31:45+00:00'
+  - id: 6cb9278bfd1a
+    rank: 5
+    title: CISA Warns of Critical Mirth Connect Flaws Allowing Script Execution and Credential Theft (CVE-2026-128050,
+      CVE-2026-128061, CVE-2026-128062)
+    summary: CISA published a medical-device advisory for Nextgen Healthcare Mirth Connect BridgeLink
+      versions before 26.3.1, warning that three vulnerabilities rated CVSS 9.8 can let attackers execute
+      arbitrary scripts, steal credentials, and impersonate servers for man-in-the-middle attacks. Apply
+      the vendor update.
+    url: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01
+    image: https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png
+    sources:
+    - CISA
+    labels:
+    - CISA
+    - Critical Vulnerability
+    - healthcare
+    - vulnerability
+    rationale: CISA-issued critical advisory for healthcare integration software with a high CVSS score
+      and credential-theft impact, so it should be patched promptly.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6cb9278bfd1a
+    cluster_key: allowing-and-cisa-connect-credential-critical-execution-flaws-mirth-script-theft-warns
+    coverage:
+    - title: Nextgen Healthcare Mirth Connect
+      url: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01
+      source: CISA
+      published: '2026-12-01T12:00:00+00:00'
+    - title: OFFIS DCMTK (DICOM Toolkit)
+      url: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02
+      source: CISA
+      published: '2026-12-01T12:00:00+00:00'
+    - title: WAGO OS Linux
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01
+      source: CISA
+      published: '2026-12-01T12:00:00+00:00'
+    published: '2026-12-01T12:00:00+00:00'
+  - id: f3d3ed17a25b
+    rank: 6
+    title: USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Run Commands as Root
+    summary: Researchers at Drivesec showed that a crafted USB storage device can trigger a Linux kernel
+      flaw, dubbed USB2Shell, and execute a root command before anyone logs in, simply by being plugged
+      in. The kernel fixed the issue in September; ensure patched kernels are used on systems where untrusted
+      USB devices are a risk.
+    url: https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png
+    sources:
+    - The Hacker News
+    labels:
+    - Linux kernel
+    - vulnerability
+    - security update
+    rationale: Root-level Linux kernel vulnerability with a realistic physical attack path and a shipped
+      fix, so it is worth tracking for kiosks, OT, and other USB-exposed systems.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f3d3ed17a25b
+    cluster_key: commands-devices-flaw-kernel-lets-linux-malicious-root-run-usb-usb2shell
+    coverage:
+    - title: USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login
+      url: https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
+      source: The Hacker News
+      published: '2026-12-01T07:38:25+00:00'
+    published: '2026-12-01T07:38:25+00:00'
