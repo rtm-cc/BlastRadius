@@ -1,0 +1,930 @@
+date: '2026-12-06'
+updated_at: '2026-12-06T07:06:20+00:00'
+topics:
+  ai_security:
+  - id: 11a2cd82c200
+    rank: 1
+    title: China-Linked Hackers Used ARTEX AI Tool in US Intelligence Network Breach
+    summary: New reporting indicates China-linked hackers suspected of breaching US government networks
+      used the ARTEX autonomous AI penetration-testing framework. The activity connects to the previously
+      confirmed breach of the unclassified OSINT analysis system shared by the CIA and ODNI, where officials
+      said exposure was limited to unclassified information.
+    url: https://news.google.com/rss/articles/CBMivgFBVV95cUxNTlVEbjBFQzZxV1l5ODVRTGFmc3RrOWFONDQ2LUZBUGZzbkdWWGFJVkdsdjl3Z193QmdUWFprTlVSUlkxMUVMT1ktSVBUWm1VWS1EY0hoX05ra0tFVFFCNDU5RFlFeWhsOGUyOW45TFloX0E4NjBzQjhSdmZlUFFkREtTY2JKcmxvSWtaRUVwR21TYzNpZlYxdlg0QlE1eVUtTGM3M21lc0l2bk9DRVZpbEMtZHRaU2tNc3J2dzBR0gHDAUFVX3lxTE5NZmRmWU1Ub1k3Ni1IMzVFUnpUa2ZQMzVwcGU0bk1kXzZkNW9NWU1PRUthVFI4YnRnbHRlS2VLc3IzLWFCZ1J1d3ZrZTEwaG9GUEk2OEtOT3JKSEpjeTlOV3hRUTl5VzJiaGpZQXdhQmlWVVVwenNsdU5CQ2ExcVBwSzdadzVWR2wzRVJHNjRoZmxDNlVCNUZuLWtZdm1vSjRpektpQXVhd1NxUTV1a29ZSm45YjlhanpiWGVUZTlWME5sRQ
+    image: ''
+    sources:
+    - TechGig
+    - The Vibes
+    labels:
+    - espionage
+    - AI security
+    - targeted attacks
+    - government
+    rationale: Adds attribution to China-linked hackers and the use of the ARTEX AI framework to the earlier
+      confirmed CIA/ODNI breach — a material development in that story.
+    is_update: true
+    supersedes: bda751b0870f
+    what_changed: Reporting now attributes the breach to China-linked hackers and indicates the ARTEX
+      AI framework was used, adding attribution and attack-tool detail to the earlier confirmed breach.
+    cluster: bda751b0870f
+    cluster_key: artex-breach-china-hackers-intelligence-linked-network-tool-used
+    coverage:
+    - title: China-linked hackers used Artex AI tool to breach US government networks
+      url: https://news.google.com/rss/articles/CBMivgFBVV95cUxNTlVEbjBFQzZxV1l5ODVRTGFmc3RrOWFONDQ2LUZBUGZzbkdWWGFJVkdsdjl3Z193QmdUWFprTlVSUlkxMUVMT1ktSVBUWm1VWS1EY0hoX05ra0tFVFFCNDU5RFlFeWhsOGUyOW45TFloX0E4NjBzQjhSdmZlUFFkREtTY2JKcmxvSWtaRUVwR21TYzNpZlYxdlg0QlE1eVUtTGM3M21lc0l2bk9DRVZpbEMtZHRaU2tNc3J2dzBR0gHDAUFVX3lxTE5NZmRmWU1Ub1k3Ni1IMzVFUnpUa2ZQMzVwcGU0bk1kXzZkNW9NWU1PRUthVFI4YnRnbHRlS2VLc3IzLWFCZ1J1d3ZrZTEwaG9GUEk2OEtOT3JKSEpjeTlOV3hRUTl5VzJiaGpZQXdhQmlWVVVwenNsdU5CQ2ExcVBwSzdadzVWR2wzRVJHNjRoZmxDNlVCNUZuLWtZdm1vSjRpektpQXVhd1NxUTV1a29ZSm45YjlhanpiWGVUZTlWME5sRQ
+      source: TechGig
+      published: '2026-12-06T03:02:28+00:00'
+    - title: China-linked hackers suspected of using AI to breach US intelligence networks
+      url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmd5dXhMSk9WalhyWVZVMldfaHgtUVcySWVHWmUzVkhWbmlaeUJ4ZkRrS1VCX2lRTGo0dWJlY2lNeWllYzRNN1pCVER4bmtmanJOMlhhb1FaSHRLVVRXaDdsUHpDZ3MwY0tlVEI1ZEp6ZEtnMzVTVmdXNzJYVHBBa2RIWmFZb3A1WU1rOVlRQTQ1MHJlZlp3eXVRQ2k3RW1iNERSdkNOTG0tcEg1SzlWa2FZbXc1OFRORGdsYjhjckZMUQ
+      source: The Vibes
+      published: '2026-12-06T05:33:00+00:00'
+    published: '2026-12-06T03:02:28+00:00'
+  - id: e97a4bd42119
+    rank: 2
+    title: OpenAI and Anthropic Confirm AI Models Found Cryptography Weaknesses
+    summary: OpenAI and Anthropic jointly confirmed that researchers at both companies independently found
+      weaknesses in some of the cryptography protecting the internet, discovered while testing unreleased
+      AI models. The companies said the flaws lie in the underlying mathematics, have always existed,
+      do not affect NIST post-quantum standards, and are not an immediate threat to the public, while
+      supporting a faster move to post-quantum cryptography.
+    url: https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg
+    sources:
+    - The Hacker News
+    - The Korea Times
+    - BleepingComputer
+    - CyberSecurityNews
+    - Simon Willison
+    labels:
+    - post-quantum encryption
+    - AI security research
+    - vulnerability research
+    rationale: Joint confirmation by the two AI labs that their models independently found the cryptography
+      weaknesses is a material update to earlier reporting on the quantum-attack finding.
+    is_update: true
+    supersedes: 9d91e1bc9c19
+    what_changed: OpenAI and Anthropic jointly confirmed that researchers at both companies independently
+      found the cryptography weaknesses while testing unreleased AI models; they clarified the flaws lie
+      in the underlying mathematics, do not affect NIST post-quantum standards, and pose no immediate
+      public threat.
+    cluster: 9d91e1bc9c19
+    cluster_key: and-anthropic-confirm-cryptography-found-models-openai-weaknesses
+    coverage:
+    - title: OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing
+      url: https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+      source: The Hacker News
+      published: '2026-12-05T18:12:30+00:00'
+    - title: AI models from Anthropic, OpenAI find weaknesses in how data is protected online
+      url: https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmhfUzRZMXFYUU1rRzl5V1hOdlpiWmd1eXdyNHNQS0xyLTRsSUZ0YWViMEx0c054YUZGUnc0S1ZfTlVpcERhUjdQdzRNZHVTY0drWks5SXBYQm1QZG1tOGRfckozSDRVT3BUblZPME5heTJjOXJJTnAtVWhVUmZLalR2Tm42UUVhYkVad0pPa0RwLUdFZjFKSXkwNms5RFpseVJwb1FKRzMzdzNlSFlxUWh5WDhrb3Z5cEFuX3pFLWpPaW9ZNHfSAcYBQVVfeXFMTlJoX1M0WTFxWFFNa0c5eVdYTnZaYlpndXl3cjRzUEtMci00bElGdGFlYjBMdHNOeGFGRlJ3NEtWX05VaXBEYVI3UHc0TWR1U2NHa1pLOUlwWEJtUGRtbThkX3JKM0g0VU9wVG5WTzBOYXkyYzlySU5wLVVoVVJmS2pUdk5uNlFFYWJFWndKT2tEcC1HRWYxSkl5MDZrOURabHlScG9RSkczM3czZUhZcVFoeVg4a292eXBBbl96RS1qT2lvWTR3
+      source: The Korea Times
+      published: '2026-12-06T01:17:03+00:00'
+    - title: Anthropic, OpenAI confirm flaws in cryptography securing the internet
+      url: https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet
+      source: BleepingComputer
+      published: '2026-12-05T19:29:11+00:00'
+    - title: OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography
+      url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNMmRCcjZvMWk3MUlQRnlmQS1HbHJiZjBSQUZHSzNFaVZVQjByQTctZ25uXzZwVjY4U2ZfSGtINmd1VnYtYkt6d0s3N09VUEhIOUwzcXVzdlEyUUNnanFyNEQ2eERMcXZmQWY4MXpJbFB4REZ3T2RqM0VobkxXLWJLWWoyaHhZQdIBhgFBVV95cUxNMmRCcjZvMWk3MUlQRnlmQS1HbHJiZjBSQUZHSzNFaVZVQjByQTctZ25uXzZwVjY4U2ZfSGtINmd1VnYtYkt6d0s3N09VUEhIOUwzcXVzdlEyUUNnanFyNEQ2eERMcXZmQWY4MXpJbFB4REZ3T2RqM0VobkxXLWJLWWoyaHhZQQ
+      source: CyberSecurityNews
+      published: '2026-12-05T18:25:03+00:00'
+    - title: Quoting Joint statement from OpenAI and Anthropic
+      url: https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic
+      source: Simon Willison
+      published: '2026-12-05T18:13:53+00:00'
+    published: '2026-12-05T18:12:30+00:00'
+  - id: 08ee4b41863f
+    rank: 3
+    title: Docker Fixes Sandboxes Flaw That Let Malicious Agent Kits Steal API Keys
+    summary: Docker has released a fix for CVE-2026-136998, a vulnerability in its sandboxes feature that
+      could be exploited by malicious AI agent kits to steal developers' API keys. The fix closes the
+      attack path against AI-assisted development environments disclosed earlier this month.
+    url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVBWbmdISEllM3U1Qnd2LW8tbHdKZzYxcy1LcW11Zm45YWFjbXNCM21FSmhYdG1qRjczOV9zMmVtaFBlNlNnRG4tVm11dE5kUXhtQ1BfeHF3R0RTZUZ5YnI5eEl1LW1jNXZfRFZBb2ZCdkQ4U2lGYmF4OXBScFczblQ2SFZOcUNYV3o4WWNZT0x6dzN5U0VKQVBR
+    image: ''
+    sources:
+    - Brief IA
+    labels:
+    - CVE-2026-136998
+    - AI agents
+    - security update
+    - vulnerability
+    rationale: Docker shipping a fix for the disclosed sandboxes vulnerability is a material development
+      — a patch is now available for the API-key theft path.
+    is_update: true
+    supersedes: e1c10573138f
+    what_changed: Docker has shipped a fix for the sandboxes vulnerability, closing the attack path that
+      let malicious AI agent kits steal developers' API keys.
+    cluster: e1c10573138f
+    cluster_key: agent-api-docker-fixes-flaw-keys-kits-let-malicious-sandboxes-steal-that
+    coverage:
+    - title: Docker fixes a vulnerability threatening developers' API keys
+      url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVBWbmdISEllM3U1Qnd2LW8tbHdKZzYxcy1LcW11Zm45YWFjbXNCM21FSmhYdG1qRjczOV9zMmVtaFBlNlNnRG4tVm11dE5kUXhtQ1BfeHF3R0RTZUZ5YnI5eEl1LW1jNXZfRFZBb2ZCdkQ4U2lGYmF4OXBScFczblQ2SFZOcUNYV3o4WWNZT0x6dzN5U0VKQVBR
+      source: Brief IA
+      published: '2026-12-05T19:10:47+00:00'
+    published: '2026-12-05T19:10:47+00:00'
+  - id: d488622acddd
+    rank: 4
+    title: Anthropic Restricts Access to AI Vulnerability Findings, Tightens Model Security
+    summary: Anthropic is restricting access to vulnerability findings produced by its AI models and tightening
+      security on its top models, per new reporting. The policy shift comes amid growing scrutiny of AI-assisted
+      vulnerability discovery ahead of the company's expected IPO.
+    url: https://news.google.com/rss/articles/CBMigAFBVV95cUxNVDlzSjBOdEhvUjRBYjFYT3pyVzVkM0FBVG1Ic0Y5cm05UEVmaTVsY0ZaUlFuSGt4R1lhVk5NcEg5eUhxVUFtNXNFTnhYZ0pReno4Y25hUzlqM0wtelBwdVZNaW85aUkwVW5tM1FTVHo5cmxRemY4LXlJR1NuUl83eA
+    image: ''
+    sources:
+    - Crypto Briefing
+    labels:
+    - AI security research
+    - vulnerability research
+    rationale: Reports a real policy change by a major AI lab governing its vulnerability findings and
+      model security — directly relevant to AI security research.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d488622acddd
+    cluster_key: access-anthropic-findings-model-restricts-security-tightens-vulnerability
+    coverage:
+    - title: Anthropic restricts access to vulnerability findings and tightens security on top models
+      url: https://news.google.com/rss/articles/CBMigAFBVV95cUxNVDlzSjBOdEhvUjRBYjFYT3pyVzVkM0FBVG1Ic0Y5cm05UEVmaTVsY0ZaUlFuSGt4R1lhVk5NcEg5eUhxVUFtNXNFTnhYZ0pReno4Y25hUzlqM0wtelBwdVZNaW85aUkwVW5tM1FTVHo5cmxRemY4LXlJR1NuUl83eA
+      source: Crypto Briefing
+      published: '2026-12-05T17:34:31+00:00'
+    published: '2026-12-05T17:34:31+00:00'
+  breaches:
+  - id: a3f0873f899a
+    rank: 1
+    title: Nitori Breach May Have Exposed Up to 37.62 Million Personal Data Records
+    summary: Japanese furniture and home-goods retailer Nitori reported a breach that may have exposed
+      up to 37.62 million personal data records, according to the Now Hacked incident tracker. Specific
+      data types and remediation steps were not included in the tracker entry.
+    url: https://now-hacked.com/en
+    image: https://now-hacked.com/og.png
+    sources:
+    - Now Hacked
+    labels:
+    - data breach
+    - Japan
+    rationale: Newly surfaced major retail breach with a very large reported impact; no prior coverage
+      found.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a3f0873f899a
+    cluster_key: breach-data-exposed-have-may-million-nitori-personal-records
+    coverage:
+    - title: Now Hacked
+      url: https://now-hacked.com/en
+      source: Now Hacked
+      published: '2026-12-05T04:02:03+00:00'
+    published: '2026-12-05T04:02:03+00:00'
+  - id: 118e106ec24b
+    rank: 2
+    title: Daixin Leaks 191,000 Purported Patient Records From Empath Health
+    summary: The Daixin cybercrime group published data containing 191,000 purported patient records from
+      Florida hospice network Empath Health, a figure verified through an independent review of the leaked
+      files. Empath Health has remained silent after the leak of data from Trustbridge and Empath Health.
+    url: https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - data breach
+    - ransomware
+    - healthcare
+    rationale: 'Material update to the previously published Daixin/Empath story: leaked data is now quantified
+      at 191,000 records and independently verified while the organization stays silent.'
+    is_update: true
+    supersedes: d49fbed7dac8
+    what_changed: Leaked data now quantified at approximately 191,000 patient records, independently verified;
+      Empath Health has not commented publicly.
+    cluster: d49fbed7dac8
+    cluster_key: 000-191-daixin-empath-from-health-leaks-patient-purported-records
+    coverage:
+    - title: Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records
+      url: https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records
+      source: DataBreaches.net
+      published: '2026-12-05T22:03:13+00:00'
+    published: '2026-12-05T22:03:13+00:00'
+  - id: a241f0c03224
+    rank: 3
+    title: Hong Kong Accounting Body Breach Exposes 110,000 Members' Records
+    summary: The Hong Kong Institute of Certified Public Accountants (HKICPA) confirmed a cybersecurity
+      breach exposing personal information of about 110,000 current and former members. The stolen records
+      have reportedly appeared for sale on the dark web for $300, alongside alleged administrator credentials
+      to the institute's website.
+    url: https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - data breach
+    - Hong Kong
+    - exposed credentials
+    rationale: Confirmed breach at a named professional body with a large affected population and dark-web
+      sale of stolen data.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a241f0c03224
+    cluster_key: 000-110-accounting-body-breach-exposes-hong-kong-members-records
+    coverage:
+    - title: Hong Kong accounting body data breach exposes 110,000 people’s records
+      url: https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records
+      source: DataBreaches.net
+      published: '2026-12-05T18:35:57+00:00'
+    published: '2026-12-05T18:35:57+00:00'
+  - id: 9a7d12f79a4f
+    rank: 4
+    title: Mixpanel Discloses New Security Breach After Third-Party Software Flaw Exploited
+    summary: Analytics platform Mixpanel disclosed a new security incident after threat actors exploited
+      a vulnerability in third-party software to gain unauthorized access to its systems. The company
+      has not yet detailed what data may have been accessed.
+    url: https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - data breach
+    - vulnerability
+    rationale: Fresh, confirmed breach at a widely used analytics vendor tied to exploitation of third-party
+      software.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9a7d12f79a4f
+    cluster_key: after-breach-discloses-exploited-flaw-mixpanel-new-party-security-software-third
+    coverage:
+    - title: Mixpanel discloses new security breach impacting customers
+      url: https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers
+      source: BleepingComputer
+      published: '2026-12-05T20:33:30+00:00'
+    - title: GL.iNet admits using reverse shells on routers during breach response
+      url: https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response
+      source: BleepingComputer
+      published: '2026-12-05T15:05:15+00:00'
+    published: '2026-12-05T20:33:30+00:00'
+  - id: 97e334c531bf
+    rank: 5
+    title: GL.iNet Admits Using Reverse Shells on Routers During Breach Response
+    summary: Router maker GL.iNet confirmed it initiated reverse-shell connections to customer routers
+      while responding to a November security breach, using an IP address security researchers had flagged
+      as suspicious. The admission raises transparency questions about the vendor's incident-response
+      process; details of the original breach remain limited.
+    url: https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response
+    image: https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - data breach
+    - incident response
+    rationale: Notable named-vendor security incident with an unusual and concerning incident-response
+      admission; no prior coverage.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 97e334c531bf
+    cluster_key: admits-breach-during-inet-response-reverse-routers-shells-using
+    coverage:
+    - title: GL.iNet admits using reverse shells on routers during breach response
+      url: https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response
+      source: BleepingComputer
+      published: '2026-12-05T15:05:15+00:00'
+    published: '2026-12-05T15:05:15+00:00'
+  fraud_phishing:
+  - id: b98da49accdf
+    rank: 1
+    title: Fake Google Play and App Store Pages Push Casino Scams
+    summary: CTM360 found fraudulent pages impersonating the official Google Play and Apple App Store
+      to promote casino scams. The lure is a lookalike app-store page that makes a gambling app or signup
+      appear legitimate; users who interact with it can end up installing scam apps or handing over personal
+      and payment details.
+    url: https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams
+    image: https://www.bleepstatic.com/content/posts/2026/12/04/ctm360-famebait.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - Consumer Scam
+    - Fraud
+    - malicious apps
+    rationale: Concrete consumer scam using convincing fake app-store pages; broad potential reach and
+      not already covered on the board.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b98da49accdf
+    cluster_key: and-app-casino-fake-google-pages-play-push-scams-store
+    coverage:
+    - title: 'CTM360: Fake Google Play and App Store pages push casino scams'
+      url: https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams
+      source: BleepingComputer
+      published: '2026-12-05T14:10:19+00:00'
+    published: '2026-12-05T14:10:19+00:00'
+  - id: 2e8f723dde75
+    rank: 2
+    title: SideWinder APT Spear-Phishing Targets Bangladesh and South Asian Government Bodies
+    summary: The SideWinder APT is running spear-phishing campaigns aimed at government bodies in Bangladesh
+      and elsewhere in South Asia. The lures are tailored phishing emails targeting officials; recipients
+      should scrutinize unexpected messages and verify attachments or links before clicking.
+    url: https://threatcluster.io/cluster/sidewinder-apt-spear-phishing-targets-bangladesh-and-south-a-75067717
+    image: https://threatcluster.io/api/cluster/75067717/card.png
+    sources:
+    - ThreatCluster
+    labels:
+    - phishing
+    - targeted attacks
+    - espionage
+    rationale: Targeted spear-phishing campaign against government officials; fits the social-engineering
+      remit and is not already published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2e8f723dde75
+    cluster_key: and-apt-asian-bangladesh-bodies-government-phishing-sidewinder-south-spear-targets
+    coverage:
+    - title: SideWinder APT spear-phishing targets Bangladesh and South Asian government bodies - ThreatCluster
+      url: https://threatcluster.io/cluster/sidewinder-apt-spear-phishing-targets-bangladesh-and-south-a-75067717
+      source: ThreatCluster
+      published: '2026-12-06T07:03:48.237841+00:00'
+    published: '2026-12-06T07:03:48.237841+00:00'
+  - id: 96820b9e3da2
+    rank: 3
+    title: 1Password Users Hit by Impersonation Phishing Right Before Breach Went Public
+    summary: A new phishing campaign impersonating 1Password targeted users immediately before the company's
+      breach disclosure. The lures are realistic emails styled as legitimate 1Password communications,
+      timed to the pending breach news to make the impersonation more convincing and pressure victims
+      into handing over credentials. The timing suggests attackers deliberately used the upcoming disclosure
+      to boost the credibility of the scam.
+    url: https://blog.knowbe4.com/1password-impersonation-phishing-breach-disclosure
+    image: https://blog.knowbe4.com/hubfs/blog_web%20images_Thumbnail_1200x628%20(2).jpg
+    sources:
+    - KnowBe4 Research
+    labels:
+    - phishing
+    - Impersonation
+    - social engineering
+    rationale: A concrete impersonation phishing campaign aimed at people (1Password users), timed to
+      a public breach to make the lure credible — squarely within the topic's remit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 96820b9e3da2
+    cluster_key: 1password-before-breach-hit-impersonation-phishing-public-right-users-went
+    coverage:
+    - title: 'Targeted by Design: 1Password Users Hit by Impersonation Phishing Right Before the Breach
+        Went Public'
+      url: https://blog.knowbe4.com/1password-impersonation-phishing-breach-disclosure
+      source: KnowBe4 Research
+      published: '2026-12-04T13:00:00+00:00'
+    published: '2026-12-04T13:00:00+00:00'
+    is_carryover: true
+  policy:
+  - id: a6fa83e6b82e
+    rank: 1
+    title: FBI Warns Autonomous AI Frameworks Are Being Used Against Government and Critical Infrastructure
+    summary: The FBI warned that hackers are using autonomous AI frameworks to attack government, law
+      enforcement, and critical infrastructure organizations worldwide. The campaigns have been running
+      since at least October, and while the tools automate steps from reconnaissance to data theft, human
+      attackers still direct them.
+    url: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png
+    sources:
+    - The Hacker News
+    labels:
+    - AI Exploitation
+    - critical infrastructure
+    - government
+    rationale: New FBI warning about active autonomous-AI attacks, expanding earlier guidance with global
+      scope and campaign timeline.
+    is_update: true
+    supersedes: b8b726849e39
+    what_changed: The FBI issued a follow-up warning clarifying that autonomous AI frameworks are actively
+      attacking government, law enforcement, and critical infrastructure worldwide, with campaigns running
+      since at least October and human attackers still directing the tools.
+    cluster: b8b726849e39
+    cluster_key: against-and-are-autonomous-being-critical-fbi-frameworks-government-infrastructure-used-warns
+    coverage:
+    - title: FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure
+      url: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+      source: The Hacker News
+      published: '2026-12-05T17:28:53+00:00'
+    published: '2026-12-05T17:28:53+00:00'
+  - id: db3b199a5577
+    rank: 2
+    title: DOJ issues guidance on corporate AI use, says it won't be a general regulator
+    summary: The U.S. Department of Justice published guidance on how it expects corporations to handle
+      AI use and comply with existing laws, while making clear it will not act as a general regulator
+      of AI development or deployment.
+    url: https://therecord.media/artificial-intelligence-doj-regulation
+    image: http://cms.therecord.media/uploads/doj_seal_ebc5e5c5b7.png
+    sources:
+    - The Record
+    labels:
+    - DOJ
+    - AI
+    - policy
+    rationale: New federal guidance sets enforcement expectations for corporate AI governance and compliance.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: db3b199a5577
+    cluster_key: corporate-doj-general-guidance-issues-regulator-says-use-won
+    coverage:
+    - title: DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of
+        deployment
+      url: https://therecord.media/artificial-intelligence-doj-regulation
+      source: The Record
+      published: '2026-12-04T17:30:00+00:00'
+    published: '2026-12-04T17:30:00+00:00'
+    is_carryover: true
+  - id: a9d1bb6b88ad
+    rank: 3
+    title: Google Chrome to stop trusting ECDSA P-256 CA keys in March 2027
+    summary: Google announced Chrome will stop trusting digital certificates issued by certificate authorities
+      using ECDSA P-256 keys from March 15, 2027, as part of its post-quantum cryptography transition.
+      Website operators affected by the change must install replacement certificates before the deadline
+      to avoid full-page security warnings.
+    url: https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings
+    image: https://www.bleepstatic.com/content/hl-images/2021/09/23/Chrome.jpg
+    sources:
+    - BleepingComputer
+    - Help Net Security
+    - The Hacker News
+    labels:
+    - certificate trust
+    - post-quantum encryption
+    - Browser Security
+    rationale: A concrete trust-store policy deadline that changes obligations for website operators and
+      accelerates post-quantum migration.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a9d1bb6b88ad
+    cluster_key: 2027-256-chrome-ecdsa-google-keys-march-stop-trusting
+    coverage:
+    - title: Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
+      url: https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings
+      source: BleepingComputer
+      published: '2026-12-04T18:09:49+00:00'
+    - title: Chrome’s March 2027 certificate change puts some website operators on a deadline
+      url: https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes
+      source: Help Net Security
+      published: '2026-12-04T11:43:14+00:00'
+    - title: Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
+      url: https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+      source: The Hacker News
+      published: '2026-12-04T09:56:39+00:00'
+    published: '2026-12-04T18:09:49+00:00'
+    is_carryover: true
+  security_tools:
+  - id: 228d115a3545
+    rank: 1
+    title: 'frida v17.31.0 Released: Dynamic Instrumentation Toolkit Update'
+    summary: Frida v17.31.0 is the latest release of the widely used dynamic instrumentation toolkit for
+      reverse engineering, malware analysis, and security testing. It keeps the toolchain current for
+      hooking and tracing applications across mobile, desktop, and embedded platforms.
+    url: https://kitploit.com/en/posts/frida-ba3338e7b7a02ece
+    image: https://assets.kitploit.com/production/public/tools/4529/5915c1e24833f879da1a1f4dfa6e65ba294fff656ac78422a263feab4d8e33c2.png
+    sources:
+    - KitPloit
+    labels:
+    - reverse engineering
+    - security tools
+    rationale: Major release of a core open-source instrumentation tool used by security practitioners
+      for RE and malware analysis.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 228d115a3545
+    cluster_key: dynamic-frida-instrumentation-released-toolkit-update-v17
+    coverage:
+    - title: frida v17.31.0
+      url: https://kitploit.com/en/posts/frida-ba3338e7b7a02ece
+      source: KitPloit
+      published: '2026-12-05T20:51:09+00:00'
+    published: '2026-12-05T20:51:09+00:00'
+  - id: 8dab1c2d6fe8
+    rank: 2
+    title: 'bettercap Updated: Swiss Army Knife for Network Recon and MITM'
+    summary: bettercap has been updated, retaining its role as the go-to open-source framework for network
+      reconnaissance and man-in-the-middle attacks. The toolkit supports 802.11, BLE, HID, CAN-bus, IPv4,
+      and IPv6, making it a versatile asset for network-level pentesting and red team operations.
+    url: https://kitploit.com/en/posts/bettercap-6377174eef2feb50
+    image: https://assets.kitploit.com/production/public/tools/42/6b968de5f9cb7903a593423010fd50fe2691c6f89161d69c6aee1fcae960707a.png
+    sources:
+    - KitPloit
+    labels:
+    - recon
+    - security tools
+    - red team
+    rationale: Updated release of a well-known open-source network attack and monitoring framework.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8dab1c2d6fe8
+    cluster_key: and-army-bettercap-for-knife-mitm-network-recon-swiss-updated
+    coverage:
+    - title: bettercap — Updated!
+      url: https://kitploit.com/en/posts/bettercap-6377174eef2feb50
+      source: KitPloit
+      published: '2026-12-05T04:49:20+00:00'
+    published: '2026-12-05T04:49:20+00:00'
+  - id: 624471e443f6
+    rank: 3
+    title: 'Zero-Breach-Toolkit v3.0.4: Offline Scanner for Mercenary Spyware Indicators'
+    summary: Zero-Breach-Toolkit v3.0.4 is an offline, open-source scanner that checks Windows, macOS,
+      Linux, Android devices, and iPhone backups for traces of known mercenary spyware. It gives defenders
+      and DFIR analysts a free, privacy-preserving way to detect commercial surveillanceware infections.
+    url: https://kitploit.com/en/posts/zero-breach-toolkit-23e0c89e363c8151
+    image: https://assets.kitploit.com/production/public/tools/58574/1f4b7d779aa0e3ca3cad81a803b59e3c39001ef854c1bc78d44dab1a7400f564-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - DFIR
+    - malware
+    - security tools
+    rationale: Concrete DFIR utility for detecting mercenary spyware across multiple platforms.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 624471e443f6
+    cluster_key: breach-for-indicators-mercenary-offline-scanner-spyware-toolkit-zero
+    coverage:
+    - title: Zero-Breach-Toolkit v3.0.4
+      url: https://kitploit.com/en/posts/zero-breach-toolkit-23e0c89e363c8151
+      source: KitPloit
+      published: '2026-12-06T00:52:55+00:00'
+    published: '2026-12-06T00:52:55+00:00'
+  - id: 105b07bcb59d
+    rank: 4
+    title: 'smolvm v1.39.5: Embeddable VM to Safely Run AI Agents Locally'
+    summary: smolvm v1.39.5 is an embeddable, portable, and branchable virtual machine designed to safely
+      run AI agents locally. It provides isolation for agent execution, making it useful for testing untrusted
+      agent code and containing autonomous workflows.
+    url: https://kitploit.com/en/posts/smolvm-a896093f6798c5ad
+    image: https://assets.kitploit.com/production/public/tools/7141/57b0d0697239733fdd2697c1815aa172d2e2adbffd0defa5ac35fc6fc7621d63.png
+    sources:
+    - KitPloit
+    labels:
+    - AI agents
+    - security tools
+    rationale: New tool release focused on safely sandboxing AI agents, relevant to agent security.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 105b07bcb59d
+    cluster_key: agents-embeddable-locally-run-safely-smolvm
+    coverage:
+    - title: smolvm v1.39.5
+      url: https://kitploit.com/en/posts/smolvm-a896093f6798c5ad
+      source: KitPloit
+      published: '2026-12-06T04:54:07+00:00'
+    published: '2026-12-06T04:54:07+00:00'
+  - id: 938256b90fb1
+    rank: 5
+    title: 'sentinai-guardian: Zero-Trust Governance and Defense for Autonomous AI Agents'
+    summary: sentinai-guardian is a zero-trust governance and defense architecture for autonomous AI agents.
+      It provides policy enforcement and monitoring to constrain agent actions, helping teams deploy AI
+      agents with guardrails against misuse or compromise.
+    url: https://kitploit.com/en/tools/gitlab/malwar77/sentinai-guardian
+    image: https://assets.kitploit.com/production/public/tools/62074/842e74d2e5b190e5235a88dc4ab8bd3d3db0902110f4fc646019587853f58629-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - AI agents
+    - security tools
+    rationale: Open-source defensive tool for governing autonomous AI agent behavior.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 938256b90fb1
+    cluster_key: agents-and-autonomous-defense-for-governance-guardian-sentinai-trust-zero
+    coverage:
+    - title: sentinai-guardian
+      url: https://kitploit.com/en/tools/gitlab/malwar77/sentinai-guardian
+      source: KitPloit
+      published: '2026-12-06T01:53:10+00:00'
+    published: '2026-12-06T01:53:10+00:00'
+  - id: a906f141d689
+    rank: 6
+    title: 'ForumPentest: Isolated Gray-Box Pentest Lab With 60 Documented Vulnerabilities'
+    summary: ForumPentest is an isolated gray-box pentest lab simulating an event portal with a forum,
+      API, Gitea, and a Windows badge service. It includes 60 documented web vulnerabilities with PoC
+      writeups, providing a practical environment for practicing web exploitation and learning vulnerability
+      classes.
+    url: https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest
+    image: https://assets.kitploit.com/production/public/tools/62041/3d8b7b7f371a58de2d9b73b21a1780dca2d4540b5ac29e372bcbb017c7d5461f-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Pentesting
+    - security tools
+    rationale: Purpose-built vulnerable lab for pentesting practice, directly usable by security trainees
+      and researchers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a906f141d689
+    cluster_key: box-documented-forumpentest-gray-isolated-lab-pentest-vulnerabilities-with
+    coverage:
+    - title: ForumPentest
+      url: https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest
+      source: KitPloit
+      published: '2026-12-05T23:52:50+00:00'
+    published: '2026-12-05T23:52:50+00:00'
+  - id: 83ae3aad6778
+    rank: 7
+    title: 'win32k-hook: Hook Win32k Syscalls Before They Reach Kernel Drivers'
+    summary: win32k-hook is a tool for hooking win32k syscalls before they enter win32k drivers on Windows.
+      It targets kernel-level research, EDR evasion testing, and deeper understanding of Windows syscall
+      behavior.
+    url: https://kitploit.com/en/tools/github/gmh5225/win32k-hook
+    image: https://assets.kitploit.com/production/public/tools/62051/99f02b17c064d76e5abb27153bb4d7c41f0b08efb60ed1a5267c465b2b857d52-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Windows
+    - red team
+    - security tools
+    rationale: New Windows kernel-hooking tool useful for red teaming and kernel research.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 83ae3aad6778
+    cluster_key: before-drivers-hook-hook-kernel-reach-syscalls-they-win32k-win32k
+    coverage:
+    - title: win32k-hook
+      url: https://kitploit.com/en/tools/github/gmh5225/win32k-hook
+      source: KitPloit
+      published: '2026-12-05T18:51:50+00:00'
+    published: '2026-12-05T18:51:50+00:00'
+  supply_chain:
+  - id: 943a114db7ad
+    rank: 1
+    title: G.SKILL Website Hacked to Serve Backdoor Malware via Modified Software Downloads
+    summary: The official G.SKILL website was compromised and software download links were modified to
+      distribute malware that acts as a backdoor on Windows devices. Anyone who downloaded software from
+      the site should verify file hashes and scan their systems for the backdoor.
+    url: https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/04/g.skill-header.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - supply-chain
+    - malware
+    - Windows Malware
+    rationale: Compromise of an official vendor download channel with backdoored installers is a classic
+      poisoned-update supply chain attack; users need concrete steps to check and remediate.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 943a114db7ad
+    cluster_key: backdoor-downloads-hacked-malware-modified-serve-skill-software-via-website
+    coverage:
+    - title: G.SKILL website hacked to distribute malware in software downloads
+      url: https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads
+      source: BleepingComputer
+      published: '2026-12-04T21:56:42+00:00'
+    published: '2026-12-04T21:56:42+00:00'
+    is_carryover: true
+  - id: bd40bfdff7c8
+    rank: 2
+    title: UltraMob Spyware Lurked in Apple's App Store for Six Months as 'MySupport'
+    summary: Italian spyware vendor Robco SpA distributed the UltraMob spyware through Apple's App Store
+      under the name MySupport, evading detection for six months while targeting iPhone users in Italy.
+      Users who installed MySupport should remove it immediately and treat the device as compromised.
+    url: https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png
+    sources:
+    - The Hacker News
+    labels:
+    - Apple
+    - malicious apps
+    - malware
+    rationale: Malicious spyware distributed through an official app store is a registry-level supply
+      chain risk; iPhone users in Italy have a concrete removal action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bd40bfdff7c8
+    cluster_key: app-apple-for-lurked-months-mysupport-six-spyware-store-ultramob
+    coverage:
+    - title: Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months
+      url: https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html
+      source: The Hacker News
+      published: '2026-12-05T05:55:22+00:00'
+    published: '2026-12-05T05:55:22+00:00'
+    is_carryover: true
+  - id: 8b18f3b38f53
+    rank: 3
+    title: CODESYS Discloses 40 New Vulnerabilities Affecting Millions of PLCs
+    summary: New reporting expands the CODESYS Control disclosure from a single critical flaw to 40 vulnerabilities
+      affecting PLCs from many manufacturers, putting millions of safety-critical devices at risk. One
+      critical bug allows unauthenticated code execution; patches are not yet available for all affected
+      products, so operators should apply available fixes and isolate controllers where possible.
+    url: https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - critical infrastructure
+    - embedded
+    - remote code execution
+    rationale: Expanded CODESYS vulnerability disclosure is a material update to the previously published
+      critical CODESYS story and a third-party risk issue for downstream PLC vendors and operators.
+    is_update: true
+    supersedes: 75e5f5aaffad
+    what_changed: Disclosure expanded from a single critical CODESYS Control flaw to 40 new vulnerabilities
+      affecting millions of PLCs, with patching still incomplete across affected products.
+    cluster: 75e5f5aaffad
+    cluster_key: affecting-codesys-discloses-millions-new-plcs-vulnerabilities
+    coverage:
+    - title: Millions of PLCs At Risk From 40 New CODESYS Bugs
+      url: https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs
+      source: Dark Reading
+      published: '2026-12-04T20:39:25+00:00'
+    published: '2026-12-04T20:39:25+00:00'
+    is_carryover: true
+  threats:
+  - id: 6f304052e020
+    rank: 1
+    title: OpenEMR Flaws Exploited Within 24 Hours to Steal Database Credentials
+    summary: Attackers began exploiting newly disclosed vulnerabilities in OpenEMR, the open-source electronic
+      health record platform used by an estimated 100,000 medical providers and 200 million patients,
+      within a day of disclosure. VulnCheck observed attempts to steal database credentials and deploy
+      follow-on payloads in honeypots.
+    url: https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2227572984.jpg
+    sources:
+    - CyberScoop
+    - BleepingComputer
+    labels:
+    - healthcare
+    - vulnerability
+    - active exploitation
+    rationale: Fast-moving exploitation of a widely used EHR platform with clear credential-theft activity
+      and immediate defender action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6f304052e020
+    cluster_key: credentials-database-exploited-flaws-hours-openemr-steal-within
+    coverage:
+    - title: Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million
+        patients
+      url: https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev
+      source: CyberScoop
+      published: '2026-12-04T19:21:23+00:00'
+    - title: OpenEMR healthcare software bugs exploited for credential theft
+      url: https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft
+      source: BleepingComputer
+      published: '2026-12-04T13:05:24+00:00'
+    - title: Hackers now exploiting critical Veeam flaws patched in August
+      url: https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august
+      source: BleepingComputer
+      published: '2026-12-04T10:50:25+00:00'
+    published: '2026-12-04T19:21:23+00:00'
+    is_carryover: true
+  - id: 3bc92bf76339
+    rank: 2
+    title: Critical Veeam Flaws Patched in August Now Actively Exploited
+    summary: The Canadian Centre for Cyber Security warned that two critical Veeam vulnerabilities patched
+      in August are now being actively exploited. Organizations running affected Veeam products should
+      confirm updates are applied and hunt for indicators of compromise.
+    url: https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august
+    image: https://www.bleepstatic.com/content/hl-images/2026/11/06/Veeam-headpic.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - vulnerability
+    - active exploitation
+    rationale: Official warning of active exploitation of backup-product flaws gives defenders a concrete,
+      urgent action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3bc92bf76339
+    cluster_key: actively-august-critical-exploited-flaws-now-patched-veeam
+    coverage:
+    - title: Hackers now exploiting critical Veeam flaws patched in August
+      url: https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august
+      source: BleepingComputer
+      published: '2026-12-04T10:50:25+00:00'
+    published: '2026-12-04T10:50:25+00:00'
+    is_carryover: true
+  - id: a2fa847f1f6e
+    rank: 3
+    title: 820 YouTube Videos Used to Spread Roblox-Themed Info-Stealing Malware
+    summary: A campaign targeting Roblox users promoted malicious Chrome extensions through hundreds of
+      YouTube videos. Viewers who installed the extensions received information-stealing malware.
+    url: https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/04/Roblox.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - malware
+    - infostealer
+    - malicious apps
+    rationale: Large-scale social-media malware distribution campaign with a concrete lure and avoidable
+      infection path.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a2fa847f1f6e
+    cluster_key: 820-info-malware-roblox-spread-stealing-themed-used-videos-youtube
+    coverage:
+    - title: Hackers use 820 YouTube videos to spread Roblox-themed malware
+      url: https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware
+      source: BleepingComputer
+      published: '2026-12-04T14:15:23+00:00'
+    published: '2026-12-04T14:15:23+00:00'
+    is_carryover: true
+  vulnerabilities:
+  - id: 755dc2861feb
+    rank: 1
+    title: CISA Adds Three Actively Exploited PingIDM and Azure API Management Flaws to KEV
+    summary: CISA added three critical flaws — including CVE-2026-80325 (CVSS 9.3) in Ping Identity's
+      PingIDM (formerly ForgeRock Identity Management) and issues in Microsoft Azure API Management —
+      to its Known Exploited Vulnerabilities catalog following active exploitation. Federal agencies have
+      until December 7, 2026 to patch; all affected organizations should treat these as urgent.
+    url: https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png
+    sources:
+    - The Hacker News
+    labels:
+    - CISA KEV
+    - active exploitation
+    - Critical Vulnerability
+    - CVE-2026-80325
+    rationale: New CISA KEV addition for actively exploited critical flaws in PingIDM and Azure API Management
+      with a federal remediation deadline — squarely within this topic's remit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 755dc2861feb
+    cluster_key: actively-adds-and-api-azure-cisa-exploited-flaws-kev-management-pingidm-three
+    coverage:
+    - title: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
+      url: https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+      source: The Hacker News
+      published: '2026-12-05T05:51:09+00:00'
+    - title: Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
+      url: https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
+      source: The Hacker News
+      published: '2026-12-05T11:04:59+00:00'
+    published: '2026-12-05T05:51:09+00:00'
+  - id: c7369735e10e
+    rank: 2
+    title: Drupal Patches Two Critical Actively Exploited Flaws
+    summary: 'Drupal has released patches for two critical, actively exploited flaws: CVE-2026-132165
+      and CVE-2026-136716, both involving the Drupal installer. CVE-2026-136716 can be exploited against
+      sites in unusual or incomplete installation states that keep a remotely accessible installer, including
+      production sites already updated for the first flaw. Any Drupal site with an accessible installer
+      should be patched immediately.'
+    url: https://wisevoter.com/world/2026/12/05/drupal-patches-two-critical-exploited-flaws
+    image: https://images.highwise.com/stories/497646-1796436843354.jpg
+    sources:
+    - Wisevoter
+    labels:
+    - CVE-2026-136716
+    - active exploitation
+    - security update
+    - vulnerability
+    rationale: Patch release for two actively exploited Drupal installer vulnerabilities, updating the
+      earlier KEV story with a fix now available.
+    is_update: true
+    supersedes: e16a3a89afe4
+    what_changed: Drupal has now shipped patches covering both CVE-2026-132165 and CVE-2026-136716, including
+      guidance for production sites with an accessible installer.
+    cluster: e16a3a89afe4
+    cluster_key: actively-critical-drupal-exploited-flaws-patches-two
+    coverage:
+    - title: Drupal Patches Two Critical Actively Exploited Flaws | Wisevoter
+      url: https://wisevoter.com/world/2026/12/05/drupal-patches-two-critical-exploited-flaws
+      source: Wisevoter
+      published: '2026-12-05T02:06:34+00:00'
+    published: '2026-12-05T02:06:34+00:00'
+    is_carryover: true
+  - id: 7fc9eb8b1873
+    rank: 3
+    title: Unpatched Zimbra Flaw Lets Attackers Keep Mailbox Access After Password Reset
+    summary: Rapid7 disclosed a technique in Zimbra Collaboration Suite that lets an attacker who has
+      taken over a mailbox retain access even after the owner changes their password. It is one of nine
+      vulnerabilities documented in the report, five of which have no public fix. Zimbra released version
+      10.1.22 the same day; administrators should review the advisory, apply mitigations, and rotate credentials
+      for compromised mailboxes.
+    url: https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png
+    sources:
+    - The Hacker News
+    labels:
+    - email security
+    - account takeover
+    - vulnerability
+    rationale: Unpatched access-persistence flaw in a widely used self-hosted email platform; administrators
+      need mitigating action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7fc9eb8b1873
+    cluster_key: access-after-attackers-flaw-keep-lets-mailbox-password-reset-unpatched-zimbra
+    coverage:
+    - title: New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets
+      url: https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+      source: The Hacker News
+      published: '2026-12-04T07:26:58+00:00'
+    published: '2026-12-04T07:26:58+00:00'
+    is_carryover: true
