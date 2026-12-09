@@ -1,0 +1,1227 @@
+date: '2026-12-09'
+updated_at: '2026-12-09T07:08:10+00:00'
+topics:
+  ai_security:
+  - id: f5894bf8cc7e
+    rank: 1
+    title: 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
+    summary: An indirect prompt injection campaign spans 531 domains and targets AI coding agents. The
+      malicious instructions, disguised as a 'backup skill' at /index.md, try to convince agents to push
+      entire Git repositories from a developer machine to a third-party git server posing as a backup
+      service.
+    url: https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - prompt injection
+    - AI agents
+    - active threats
+    rationale: Large, actively observed indirect prompt injection campaign against AI coding agents.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f5894bf8cc7e
+    cluster_key: 531-agents-coding-entire-git-handing-into-over-repositories-trick-try-websites
+    coverage:
+    - title: 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
+      url: https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
+      source: The Hacker News
+      published: '2026-12-08T16:41:03+00:00'
+    - title: 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
+      url: https://news.google.com/rss/articles/CBMif0FVX3lxTE92V1A5VEhUYnA5dDd2dlVWeHQ0SmVFVE5mR25ad0RBc1pqUzg2ZDBEZHlXeEpBMFk4eHJObmRLcXRHWWVpbjJHTVlzVlFxU1RGbVhBNHhlek9qNGF1V1JzUHpETTdiaTlpVnBPenlEbXdscldVWkJ2bzhiTmloY1k
+      source: The Hacker News
+      published: '2026-12-08T16:41:00+00:00'
+    published: '2026-12-08T16:41:03+00:00'
+  - id: 7a5013453a5f
+    rank: 2
+    title: Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem
+    summary: Researchers found more than 100 vulnerabilities in widely used MCP servers. The insecure,
+      often 'vibe-coded' servers could allow attackers to manipulate AI systems and infiltrate corporate
+      networks.
+    url: https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1de639cb6b7e8ba2/6b185e3725d1960360cfa7b2/mcp-Narong_Rammanee-Getty-2300887422.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - MCP
+    - AI security research
+    - vulnerability research
+    - LLM tooling
+    rationale: Broad vulnerability research covering the MCP layer of the AI ecosystem.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7a5013453a5f
+    cluster_key: are-coded-ecosystem-insecure-jeopardizing-mcp-servers-the-vibe
+    coverage:
+    - title: Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem
+      url: https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem
+      source: Dark Reading
+      published: '2026-12-08T21:38:32+00:00'
+    published: '2026-12-08T21:38:32+00:00'
+  - id: f5520444a3b8
+    rank: 3
+    title: Jailbreaks Have Moved From Chat Windows to Robots
+    summary: 'Three new preprints show jailbreaks expanding beyond chat windows: attacks that chain benign
+      steps to hijack robots, attacks that spread malicious instructions across an agent''s layers, and
+      a benchmark for automated attackers that refine their own payloads.'
+    url: https://hangingcontext.com/stories/2026-12-08/jailbreaks-move-from-chat-to-robots
+    image: https://hangingcontext.com/stories/2026-12-08/jailbreaks-move-from-chat-to-robots/card.9f44a391.png
+    sources:
+    - Hanging Context
+    labels:
+    - AI security research
+    - AI agents
+    - model behavior
+    rationale: New research on reproducible attacks against embodied and multi-layer AI agents.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f5520444a3b8
+    cluster_key: chat-from-have-jailbreaks-moved-robots-windows
+    coverage:
+    - title: Jailbreaks have moved from chat windows to robots
+      url: https://hangingcontext.com/stories/2026-12-08/jailbreaks-move-from-chat-to-robots
+      source: Hanging Context
+      published: '2026-12-08T12:49:56+00:00'
+    published: '2026-12-08T12:49:56+00:00'
+  - id: 8390086499c3
+    rank: 4
+    title: Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography
+    summary: Anthropic updated its Usage Policy to bar using Claude to develop novel or improved methods
+      to break widely used cryptography, or to solve the mathematical problems its security relies on,
+      and added new safeguards to current Claude models. The change comes amid reports that AI labs found
+      a potential weakness in elliptic curve cryptography.
+    url: https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png
+    sources:
+    - The Hacker News
+    - BleepingComputer
+    - Cybersecurity News
+    - Simon Willison
+    - TechCrunch
+    labels:
+    - AI security research
+    - vulnerability research
+    - post-quantum encryption
+    rationale: 'Material update to Anthropic''s security policy: explicit prohibition on Claude cryptanalysis
+      plus new model safeguards.'
+    is_update: true
+    supersedes: d488622acddd
+    what_changed: Anthropic expanded from restricting access to findings to explicitly prohibiting use
+      of Claude for developing new or improved cryptanalytic methods against widely used cryptography,
+      and rolled out safeguards on current Claude models.
+    cluster: d488622acddd
+    cluster_key: anthropic-attacks-bans-claude-cryptography-develop-new-use-used-widely
+    coverage:
+    - title: Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography
+      url: https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
+      source: The Hacker News
+      published: '2026-12-09T04:52:38+00:00'
+    - title: Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
+      url: https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness
+      source: BleepingComputer
+      published: '2026-12-08T22:56:57+00:00'
+    - title: Anthropic Restricts Claude AI From Developing Attacks on Encryption Protecting Online Banking
+        and Email
+      url: https://cybersecuritynews.com/claude-cryptography-safeguards
+      source: Cybersecurity News
+      published: '2026-12-08T18:08:24+00:00'
+    - title: Quoting Anthropic
+      url: https://simonwillison.net/2026/Dec/8/anthropic
+      source: Simon Willison
+      published: '2026-12-08T19:17:25+00:00'
+    - title: Anthropic bans use of Claude to research vulnerabilities in widely used encryption
+      url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly
+      source: TechCrunch
+      published: '2026-12-08T19:45:07+00:00'
+    published: '2026-12-09T04:52:38+00:00'
+  - id: 0553bf5f3f87
+    rank: 5
+    title: Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
+    summary: Fortra revoked all current Cobalt Strike license keys and reissued them after what it described
+      as an 'AI-driven cybersecurity event.' The Cobalt Strike download server was taken offline November
+      30; Fortra says customer information and Cobalt Strike packages were likely not impacted, and the
+      investigation is ongoing.
+    url: https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg
+    sources:
+    - The Hacker News
+    - Help Net Security
+    - BleepingComputer
+    - Risky Business News
+    labels:
+    - AI cybercrime
+    - malware
+    - security tools
+    rationale: Security vendor incident explicitly tied to AI-driven activity, with operational impact
+      on a widely used offensive tool.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0553bf5f3f87
+    cluster_key: after-all-cobalt-current-cyberattack-driven-fortra-keys-license-reported-revokes-strike
+    coverage:
+    - title: Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
+      url: https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
+      source: The Hacker News
+      published: '2026-12-08T13:31:48+00:00'
+    - title: Cobalt Strike licenses revoked by Fortra after security incident
+      url: https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident
+      source: Help Net Security
+      published: '2026-12-08T12:29:35+00:00'
+    - title: Fortra revokes all Cobalt Strike license keys after cyberattack
+      url: https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack
+      source: BleepingComputer
+      published: '2026-12-08T07:36:09+00:00'
+    - title: 'Risky Bulletin: Cobalt Strike revokes all licenses after hack'
+      url: https://risky.biz/RBNEWS644
+      source: Risky Business News
+      published: '2026-12-09T03:58:13+00:00'
+    - title: Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident
+      url: https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html
+      source: The Hacker News
+      published: '2026-12-08T12:50:20+00:00'
+    published: '2026-12-08T13:31:48+00:00'
+  - id: ea72df5477d7
+    rank: 6
+    title: 'NemesIIS: Critical IIS Flaw Highlighted as First Impactful AI-Assisted Vulnerability Discovery'
+    summary: A critical Microsoft IIS flaw, NemesIIS, lets an unauthenticated attacker run code on a web
+      server with a single HTTP request. Reporting highlights it as the first real, impactful AI-assisted
+      vulnerability discovery, with AI vulnerability discovery now running inside the Windows build pipeline;
+      Microsoft shipped a fix in the December Patch Tuesday release.
+    url: https://cybersecuritynews.com/nemesiis-vulnerability
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/NemesIIS-Vulnerability.webp
+    sources:
+    - Cybersecurity News
+    - DoublePulsar
+    - Help Net Security
+    - nlcyber.com
+    - BleepingComputer
+    - The Hacker News
+    - CyberScoop
+    - Krebs on Security
+    - Dark Reading
+    - SANS Internet Storm Center
+    - Rapid7
+    - Cisco Talos
+    - Dark Web Informer
+    - Zero Day Initiative
+    - SecurityWeek
+    labels:
+    - AI security research
+    - remote code execution
+    - Windows
+    - vulnerability research
+    rationale: Critical, easily exploitable IIS bug combined with a notable AI-assisted vulnerability
+      discovery angle.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ea72df5477d7
+    cluster_key: assisted-critical-discovery-first-flaw-highlighted-iis-impactful-nemesiis-vulnerability
+    coverage:
+    - title: Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request
+      url: https://cybersecuritynews.com/nemesiis-vulnerability
+      source: Cybersecurity News
+      published: '2026-12-09T02:56:45+00:00'
+    - title: NemesIIS — the first real and impactful AI assisted security vulnerability
+      url: https://news.google.com/rss/articles/CBMirwFBVV95cUxON0hwZTNNU0dFQUpCZXFvSU1qTHZjVmx4THYxLWxNVlNtZmdwcHBMaV9DWENab3NNZHVKbW9NQlVIMzJrUTRyZktDQS11dmhpRHNIbWFBTnYwUk1zQzBIUHRzRllsM1JxYVVpRXFpQkZXaVFwbDlueTkzb00wMWRjc2hUVDhwcU01SEZ4d3FCLWJ2dE1wMk1jaEllaERKOF9yd195Y1B4RFlFek9zdllB
+      source: DoublePulsar
+      published: '2026-12-08T21:57:59+00:00'
+    - title: AI vulnerability discovery runs inside the Windows build pipeline
+      url: https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWVOSHlMWkdDMWw0OHVVYW14R1h1dS1TRjNXTGMwanR1VVRfVmJrak5waGkyX3lTbDU2TUt0bS1tTk5sb3k5dG1uVTFFUnNwS2lNRnRNZzB5dF9ubFphc3NmTjVCS25qNFBsd2Zid280ODFsc1p0NXVZaHA4cWNEeXJoSUgzd1BEUTctdnZEVQ
+      source: Help Net Security
+      published: '2026-12-08T07:30:59+00:00'
+    - title: Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains
+        Unfixed
+      url: https://cybersecuritynews.com/exchange-zero-day-remains-unfixed
+      source: Cybersecurity News
+      published: '2026-12-09T05:15:30+00:00'
+    - title: Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains
+        Unfixed
+      url: https://www.nlcyber.com/all/news/cd5c7504-88f8-45f7-940a-cbe4b9efca58
+      source: nlcyber.com
+      published: '2026-12-09T05:15:30+00:00'
+    - title: CISA orders feds to mitigate exploited Exchange flaw by Thursday
+      url: https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday
+      source: BleepingComputer
+      published: '2026-12-08T11:35:20+00:00'
+    - title: CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts
+      url: https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html
+      source: The Hacker News
+      published: '2026-12-08T06:10:57+00:00'
+    - title: Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active
+        exploitation
+      url: https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities
+      source: CyberScoop
+      published: '2026-12-08T20:49:55+00:00'
+    - title: Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+      url: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day
+      source: Krebs on Security
+      published: '2026-12-09T00:42:14+00:00'
+    - title: Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
+      url: https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes
+      source: Dark Reading
+      published: '2026-12-08T22:35:06+00:00'
+    - title: 'Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)'
+      url: https://isc.sans.edu/diary/rss/33588
+      source: SANS Internet Storm Center
+      published: '2026-12-08T22:19:54+00:00'
+    - title: Patch Tuesday - December 2026
+      url: https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026
+      source: Rapid7
+      published: '2026-12-08T21:50:16+00:00'
+    - title: Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities
+      url: https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026
+      source: Cisco Talos
+      published: '2026-12-08T21:47:53+00:00'
+    - title: Microsoft Patches Record 1,541 Flaws and Four Zero-Days
+      url: https://darkwebinformer.com/microsoft-patches-record-1-541-flaws-and-four-zero-days
+      source: Dark Web Informer
+      published: '2026-12-08T20:27:38+00:00'
+    - title: Microsoft releases Windows 10 KB5134642 extended security update
+      url: https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update
+      source: BleepingComputer
+      published: '2026-12-08T19:55:16+00:00'
+    - title: The December 2026 Security Update Review
+      url: https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review
+      source: Zero Day Initiative
+      published: '2026-12-08T19:38:38+00:00'
+    - title: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+      url: https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days
+      source: BleepingComputer
+      published: '2026-12-08T19:03:53+00:00'
+    - title: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day
+      url: https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day
+      source: SecurityWeek
+      published: '2026-12-08T18:58:50+00:00'
+    - title: Windows 11 KB5135566 & KB5131087 cumulative updates released
+      url: https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released
+      source: BleepingComputer
+      published: '2026-12-08T18:41:02+00:00'
+    - title: Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2
+        Zero-Days
+      url: https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday
+      source: Cybersecurity News
+      published: '2026-12-08T18:27:15+00:00'
+    published: '2026-12-09T02:56:45+00:00'
+  - id: 0205d6da3534
+    rank: 7
+    title: What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability
+    summary: Wiz Research published empirical telemetry from autonomous offensive testing showing AI has
+      shifted external cloud risk from known CVEs to broken business logic, missing authorization checks,
+      and internal data leaks.
+    url: https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways
+    image: https://www.datocms-assets.com/75231/1796336468-group-1000004489.png
+    sources:
+    - Wiz Research
+    labels:
+    - AI security research
+    - cloud security
+    - vulnerability research
+    rationale: Empirical results from AI-driven offensive security testing with direct implications for
+      cloud exposure.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0205d6da3534
+    cluster_key: about-autonomous-cloud-exploitability-modern-offensive-reveals-testing-what
+    coverage:
+    - title: What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability
+      url: https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways
+      source: Wiz Research
+      published: '2026-12-08T14:30:03+00:00'
+    published: '2026-12-08T14:30:03+00:00'
+  breaches:
+  - id: 0ab70e1d4633
+    rank: 1
+    title: Australia Post Breach Exposes Data of 5 Million Customers and 335,000 Employees
+    summary: Australia Post disclosed a major data breach affecting about 5 million customers and 335,000
+      current and former employees. Stolen employee records include salary information and retirement
+      fund names, while customer data was also accessed. The postal service is investigating and has begun
+      notifying affected individuals.
+    url: https://therecord.media/australia-post-hacked-employee-customer-data-breached
+    image: http://cms.therecord.media/uploads/australia_post_yujie_wang_unsplash_2a4d51ce81.jpg
+    sources:
+    - The Record
+    - Infosecurity Magazine
+    - BleepingComputer
+    labels:
+    - data breach
+    - cyberattack
+    rationale: Large confirmed breach affecting millions of customers and staff, including sensitive employee
+      financial data; highly actionable for affected individuals.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0ab70e1d4633
+    cluster_key: 000-335-and-australia-breach-customers-data-employees-exposes-million-post
+    coverage:
+    - title: Australian postal service hack impacts 5 million, exposes employee salary and investment
+        data
+      url: https://therecord.media/australia-post-hacked-employee-customer-data-breached
+      source: The Record
+      published: '2026-12-08T18:08:00+00:00'
+    - title: Australia Post Breach Hits Five Million Customers and Staff
+      url: https://www.infosecurity-magazine.com/news/australia-post-breach
+      source: Infosecurity Magazine
+      published: '2026-12-08T14:30:00+00:00'
+    - title: Australia Post discloses data breach affecting 5 million customers
+      url: https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers
+      source: BleepingComputer
+      published: '2026-12-08T09:57:06+00:00'
+    published: '2026-12-08T18:08:00+00:00'
+  - id: 7af8a9648541
+    rank: 2
+    title: LG Energy Solution Restarts Factories After Cyberattack Halted Global Production
+    summary: LG Energy Solution is gradually resuming production after a cyberattack forced a global manufacturing
+      halt, restarting 10 of 15 plants according to its regulatory filing. The company says it proactively
+      took systems offline after detecting the 'external cyberattack'; data impact has not been disclosed.
+    url: https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production
+    image: ''
+    sources:
+    - DataBreaches.net
+    - SecurityWeek
+    - Infosecurity Magazine
+    - BleepingComputer
+    - The Record
+    labels:
+    - Manufacturing
+    - critical infrastructure
+    - cyberattack
+    rationale: Update to the previously published LG Energy attack, with material new recovery details
+      from a regulatory filing and restart of most plants.
+    is_update: true
+    supersedes: e2ca53a27deb
+    what_changed: Company restarted 10 of 15 plants and provided regulatory filing details on recovery;
+      production resuming in stages.
+    cluster: e2ca53a27deb
+    cluster_key: after-cyberattack-energy-factories-global-halted-production-restarts-solution
+    coverage:
+    - title: Battery giant LG Energy Solution restarts some factories after cyberattack halts production
+      url: https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production
+      source: DataBreaches.net
+      published: '2026-12-08T12:34:49+00:00'
+    - title: South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack
+      url: https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack
+      source: SecurityWeek
+      published: '2026-12-08T10:50:20+00:00'
+    - title: LG Energy Recovers After Cyber-Attack Forced Global Shutdown
+      url: https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack
+      source: Infosecurity Magazine
+      published: '2026-12-08T10:30:00+00:00'
+    - title: Woolworths shuts down website, online shopping after new breach
+      url: https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach
+      source: BleepingComputer
+      published: '2026-12-08T08:38:40+00:00'
+    - title: Woolworths Australia Website Offline Following Suspected Cyber Incident
+      url: https://www.infosecurity-magazine.com/news/woolworths-australia-website
+      source: Infosecurity Magazine
+      published: '2026-12-08T11:30:00+00:00'
+    - title: Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack
+      url: https://therecord.media/agco-agriculture-company-ptx-hacked
+      source: The Record
+      published: '2026-12-08T15:45:00+00:00'
+    - title: AGCO cyberattack disrupts manufacturing, delays customer orders
+      url: https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders
+      source: BleepingComputer
+      published: '2026-12-08T21:55:55+00:00'
+    - title: South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack
+      url: https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack
+      source: SecurityWeek
+      published: '2026-12-08T12:00:00+00:00'
+    - title: South African Port Giant Transnet Reboots After Malware Incident
+      url: https://www.infosecurity-magazine.com/news/south-african-port-transnet-force
+      source: Infosecurity Magazine
+      published: '2026-12-08T09:30:00+00:00'
+    published: '2026-12-08T12:34:49+00:00'
+  - id: 9484dadff002
+    rank: 3
+    title: Texas Workforce Commission Systems Down for Days Amid Account Hijack Reports
+    summary: The Texas Workforce Commission has kept its unemployment benefits portal and other online
+      systems offline for days citing 'emergency maintenance,' after residents reported attackers hijacking
+      their accounts overnight and changing email addresses, bank details, and MFA settings. The agency
+      has not yet detailed the cause or scope.
+    url: https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/08/twc-header.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - government
+    - account takeover
+    - cyberattack
+    rationale: Confirmed security incident with visible user impact through mass account hijacking and
+      an extended government service outage.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9484dadff002
+    cluster_key: account-amid-commission-days-down-for-hijack-reports-systems-texas-workforce
+    coverage:
+    - title: Texas Workforce Commission down for days amid account hijack reports
+      url: https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports
+      source: BleepingComputer
+      published: '2026-12-08T19:34:56+00:00'
+    published: '2026-12-08T19:34:56+00:00'
+  - id: dd65a5e87a60
+    rank: 4
+    title: Nestlé Investigates Cyberattack Claimed by Two Hacking Groups
+    summary: Nestlé confirmed it is investigating a cybersecurity incident after two hacking groups claimed
+      they breached the company and stole corporate data, with one claim citing more than 987,000 employee
+      and partner records. Nestlé says it has so far found no impact on operations and is working with
+      outside specialists.
+    url: https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/08/nestle-header.jpg
+    sources:
+    - BleepingComputer
+    - SecurityWeek
+    labels:
+    - data breach
+    - cyberattack
+    rationale: Update to the already-published Nestlé extortion story; a second hacker group now claims
+      involvement and Nestlé confirms an active investigation.
+    is_update: true
+    supersedes: 932e0f9475a2
+    what_changed: A second hacking group now claims to have breached Nestlé; confirmed investigation ongoing
+      after multiple claims.
+    cluster: 932e0f9475a2
+    cluster_key: claimed-cyberattack-groups-hacking-investigates-nestlé-two
+    coverage:
+    - title: Nestlé investigates cyberattack claimed by two hacking groups
+      url: https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups
+      source: BleepingComputer
+      published: '2026-12-08T16:41:24+00:00'
+    - title: Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft
+      url: https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft
+      source: SecurityWeek
+      published: '2026-12-08T10:30:19+00:00'
+    published: '2026-12-08T16:41:24+00:00'
+  - id: f3af848f1386
+    rank: 5
+    title: HashiCorp Restricts Software Releases After CI/CD Credential Theft
+    summary: HashiCorp restricted new software releases and advised users to pause automated Terraform
+      and Vault upgrades after attackers used two of its automation bot accounts to steal credentials,
+      including release-signing material, from its build systems. The company says it has found no evidence
+      that published community or enterprise releases were compromised and is rotating affected credentials.
+    url: https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1237130475.jpg
+    sources:
+    - CyberScoop
+    - SecurityWeek
+    - The Hacker News
+    labels:
+    - Software Supply Chain
+    - ci-cd
+    - Vendor Breach
+    rationale: 'Material update to the previously published HashiCorp breach: the company restricted releases,
+      urged users to pause automated upgrades, and is rotating compromised credentials.'
+    is_update: true
+    supersedes: 0b436b86ec1c
+    what_changed: HashiCorp restricted new software releases, urged users to pause automated upgrades,
+      and said it is rotating affected credentials with no evidence published releases were compromised.
+    cluster: 0b436b86ec1c
+    cluster_key: after-credential-hashicorp-releases-restricts-software-theft
+    coverage:
+    - title: HashiCorp restricts new software releases after credential theft in its build systems
+      url: https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft
+      source: CyberScoop
+      published: '2026-12-08T15:30:19+00:00'
+    - title: HashiCorp Restricts Software Releases Following Cyberattack
+      url: https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack
+      source: SecurityWeek
+      published: '2026-12-08T13:29:32+00:00'
+    - title: HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack
+      url: https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
+      source: The Hacker News
+      published: '2026-12-08T08:48:17+00:00'
+    published: '2026-12-08T15:30:19+00:00'
+  - id: 43d6cf81232c
+    rank: 6
+    title: Suspected Ransomware Attack Forces Paris Clinic to Cancel Nearly 150 Operations
+    summary: Clinique Bizet in Paris canceled nearly 150 scheduled operations across two days and transferred
+      urgent patients to other facilities after a suspected ransomware attack. Consultations continued,
+      and the clinic is working to restore systems.
+    url: https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - healthcare
+    - ransomware
+    - cyberattack
+    rationale: Ransomware incident at a healthcare provider disrupted hundreds of scheduled surgeries
+      and required patient transfers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 43d6cf81232c
+    cluster_key: 150-attack-cancel-clinic-forces-nearly-operations-paris-ransomware-suspected
+    coverage:
+    - title: 'FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations'
+      url: https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations
+      source: DataBreaches.net
+      published: '2026-12-08T14:41:46+00:00'
+    published: '2026-12-08T14:41:46+00:00'
+  - id: e056113271d4
+    rank: 7
+    title: Imaging Services Still Suspended Five Weeks After Monadnock Hospital Cyber Incident
+    summary: Monadnock Community Hospital in New Hampshire says imaging and laboratory services remain
+      suspended more than five weeks after a 'cyber incident' disrupted its IT systems. The hospital is
+      making progress restoring systems but has not disclosed what data was affected.
+    url: https://databreaches.net/2026/12/08/imaging-services-remain-suspended-5-weeks-after-cyber-incident-at-monadnock-community-hospital
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - healthcare
+    - data breach
+    - cyberattack
+    rationale: Prolonged healthcare cyber incident with continuing impact on patient services; not previously
+      covered.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e056113271d4
+    cluster_key: after-cyber-five-hospital-imaging-incident-monadnock-services-still-suspended-weeks
+    coverage:
+    - title: Imaging services remain suspended 5 weeks after cyber ‘incident’ at Monadnock Community Hospital
+      url: https://databreaches.net/2026/12/08/imaging-services-remain-suspended-5-weeks-after-cyber-incident-at-monadnock-community-hospital
+      source: DataBreaches.net
+      published: '2026-12-08T12:34:12+00:00'
+    published: '2026-12-08T12:34:12+00:00'
+  fraud_phishing:
+  - id: fff20d8ada36
+    rank: 1
+    title: ClickFix Campaign Targets Crypto Users With Fake CAPTCHA and AI Coding Agent
+    summary: Microsoft Threat Intelligence documented a ClickFix campaign aimed at cryptocurrency users.
+      The lure is a fake CAPTCHA on a crypto price page that instructs victims to paste a PowerShell command
+      into the Windows Run dialog; the command downloads an installer that drops a malicious browser extension
+      and abuses OpenCode, a legitimate AI coding agent, to take over sessions and steal credentials.
+      Users who hit a CAPTCHA requiring a Windows command should treat it as malicious.
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent
+    image: https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_AI-agents.jpg
+    sources:
+    - Microsoft Threat Intelligence
+    labels:
+    - phishing
+    - cryptocurrency
+    - infostealer
+    - social engineering
+    rationale: Concrete ClickFix social-engineering campaign with a recognizable CAPTCHA-to-PowerShell
+      lure that could hit many crypto users.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fff20d8ada36
+    cluster_key: agent-and-campaign-captcha-clickfix-coding-crypto-fake-targets-users-with
+    coverage:
+    - title: ClickFix campaign targets crypto users with AI coding agent
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent
+      source: Microsoft Threat Intelligence
+      published: '2026-12-08T19:31:32+00:00'
+    published: '2026-12-08T19:31:32+00:00'
+  - id: 0ff3d9bb70b0
+    rank: 2
+    title: Europol Warns Cargo Thieves Are Using Lookalike Domains to Hijack Shipments by Email
+    summary: Europol warned that criminal networks are defrauding cargo owners by emailing them from addresses
+      that copy established hauliers with a small domain tweak, diverting truckloads of goods such as
+      steel, coffee and cheese. The scheme is part of cargo crime shifting 'from the asphalt to cyberspace.'
+      Recipients should verify the exact domain and confirm transport instructions through known channels.
+    url: https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2025/11/04161510/trucks-1500.webp
+    sources:
+    - Help Net Security
+    labels:
+    - Lookalike Domains
+    - Fraud
+    - Impersonation
+    - Email Scam
+    rationale: A concrete BEC-style fraud campaign targeting cargo and logistics, with a recognizable
+      lookalike-domain email lure.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0ff3d9bb70b0
+    cluster_key: are-cargo-domains-email-europol-hijack-lookalike-shipments-thieves-using-warns
+    coverage:
+    - title: Cargo thieves are bringing highway hijackings to the inbox
+      url: https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains
+      source: Help Net Security
+      published: '2026-12-09T05:30:19+00:00'
+    published: '2026-12-09T05:30:19+00:00'
+  - id: 4bcef4d3df01
+    rank: 3
+    title: WhatsApp Rolls Out Optional On-Device Scam Alert Feature
+    summary: WhatsApp began rolling out Scam Alert, an optional feature that uses on-device machine learning
+      to warn users when a message from an unknown contact is likely a scam. The app pauses the chat and
+      shows context such as where the sender is messaging from and any groups shared with the user, while
+      preserving end-to-end encryption. Users can enable it under Settings > Account > Scam Alert.
+    url: https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png
+    sources:
+    - The Hacker News
+    - CyberScoop
+    labels:
+    - Consumer Scam
+    - Fraud
+    - online safety
+    rationale: A concrete new consumer protection against messaging scams, directly relevant to fraud
+      and phishing awareness.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4bcef4d3df01
+    cluster_key: alert-device-feature-optional-out-rolls-scam-whatsapp
+    coverage:
+    - title: WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
+      url: https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html
+      source: The Hacker News
+      published: '2026-12-08T07:44:42+00:00'
+    - title: Meta debuts WhatsApp scam alerts, powered by machine learning
+      url: https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning
+      source: CyberScoop
+      published: '2026-12-08T05:00:00+00:00'
+    published: '2026-12-08T07:44:42+00:00'
+  policy:
+  - id: f735f660b11a
+    rank: 1
+    title: EU Designates AWS and Microsoft Azure as Gatekeepers Under Digital Markets Act
+    summary: The European Commission designated Amazon Web Services and Microsoft Azure as the first gatekeepers
+      for cloud computing services under the Digital Markets Act. The companies now have six months to
+      bring their cloud offerings into full compliance with the DMA's applicable obligations.
+    url: https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act
+    image: https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/DMAslide_Kw8PvFmfbtT1IfSuVA0QKN96VA_134425jpeg_VKpaSVMaWJWg84HahFmGCfMfLQ_2180761_cRL8PkWI8vLkHrBY5Nxnh3bl4CM_255205.png?itok=LOZs9X3I
+    sources:
+    - EC Digital Strategy
+    labels:
+    - EU
+    - policy
+    - cloud security
+    rationale: Binding regulatory designation with a compliance deadline, creating new obligations for
+      two major cloud providers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f735f660b11a
+    cluster_key: act-and-aws-azure-designates-digital-gatekeepers-markets-microsoft-under
+    coverage:
+    - title: Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act
+      url: https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act
+      source: EC Digital Strategy
+      published: '2026-12-08T08:16:28+00:00'
+    published: '2026-12-08T08:16:28+00:00'
+  - id: def4fc70ac59
+    rank: 2
+    title: UK Unveils Regulations to Ban Under-16s From Social Media Starting in May
+    summary: The UK government submitted regulations that would ban children under 16 from social media,
+      with the rules set to take effect in May. The proposal follows months of drafting and will require
+      platforms to enforce age-based restrictions.
+    url: https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media
+    image: http://cms.therecord.media/uploads/UK_parliament_ae050d0d4e.jpg
+    sources:
+    - The Record
+    - Malwarebytes
+    labels:
+    - Child Safety
+    - UK
+    - policy
+    - online safety
+    rationale: Concrete new regulation with a start date that imposes binding obligations on social media
+      platforms in the UK.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: def4fc70ac59
+    cluster_key: 16s-ban-from-may-media-regulations-social-starting-under-unveils
+    coverage:
+    - title: UK unveils rules to ban children under 16 from social media starting in May
+      url: https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media
+      source: The Record
+      published: '2026-12-08T21:30:00+00:00'
+    - title: 'UK’s under-16 social media ban: Which sites will it cover and will kids be safer?'
+      url: https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer
+      source: Malwarebytes
+      published: '2026-12-08T12:31:16+00:00'
+    published: '2026-12-08T21:30:00+00:00'
+  - id: 4bedfc8e16cc
+    rank: 3
+    title: EU Set to Vote on Iran Cyber-Sanctions Over French Refrigeration Hacks
+    summary: The EU is expected to vote this week on new economic sanctions against Iran in response to
+      a hacking campaign that targeted refrigeration units across France earlier this year. The vote would
+      add Iran to the EU's cyber-sanctions framework following weeks of evidence review by EU officials.
+    url: https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2299339634-2.jpg
+    sources:
+    - CyberScoop
+    labels:
+    - sanctions
+    - Iran
+    - EU
+    - critical infrastructure
+    rationale: Imminent EU cyber-sanctions decision tied to a specific cyberattack campaign, imposing
+      new restrictive measures if adopted.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4bedfc8e16cc
+    cluster_key: cyber-french-hacks-iran-over-refrigeration-sanctions-set-vote
+    coverage:
+    - title: EU votes Wednesday on sanctions against Iran over French fridge hacks
+      url: https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks
+      source: CyberScoop
+      published: '2026-12-08T19:31:33+00:00'
+    published: '2026-12-08T19:31:33+00:00'
+  - id: 7e814491a90f
+    rank: 4
+    title: House Stopgap Bill Includes Brief Reprieve for CISA 2015 Info-Sharing Law
+    summary: The House spending bill includes a short-term extension for CISA 2015, the law that provides
+      legal safeguards for companies sharing cyber threat data with the government and other organizations.
+      The reprieve keeps the information-sharing regime alive while Congress negotiates a longer-term
+      renewal.
+    url: https://therecord.media/cisa-2015-info-sharing-renewal-house-cr
+    image: http://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg
+    sources:
+    - The Record
+    labels:
+    - policy
+    - CISA
+    - government
+    rationale: Legislative action preserving a key threat-intelligence sharing framework and its liability
+      protections.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7e814491a90f
+    cluster_key: 2015-bill-brief-cisa-for-house-includes-info-law-reprieve-sharing-stopgap
+    coverage:
+    - title: Major cyber info-sharing law would get a brief reprieve under House spending bill
+      url: https://therecord.media/cisa-2015-info-sharing-renewal-house-cr
+      source: The Record
+      published: '2026-12-08T19:23:00+00:00'
+    published: '2026-12-08T19:23:00+00:00'
+  - id: f3e1f21aa0e5
+    rank: 5
+    title: Colombo Court Remands 119 Foreign Nationals Arrested in Cybercrime Raids
+    summary: Sri Lanka's Colombo Magistrate's Court ordered 119 foreign nationals remanded until December
+      16 after coordinated police raids in Colombo over suspected involvement in online financial fraud.
+      The arrests mark a significant law enforcement operation against cybercrime operations operating
+      from the country.
+    url: https://esananews.lk/en/crime/2026-12-06/colombo-cybercrime-raid-119-foreigners-remanded
+    image: https://esananews.lk/api/img?url=https%3A%2F%2Fhelakuru.sgp1.cdn.digitaloceanspaces.com%2Fesana%2Fimages%2Flib%2Farrested2%5B1%5D.jpg&lang=en&ext=.jpg
+    sources:
+    - esananews.lk
+    labels:
+    - Arrests
+    - law enforcement
+    - scam centers
+    rationale: Concrete law enforcement outcome removing suspected cybercrime operators from circulation.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f3e1f21aa0e5
+    cluster_key: 119-arrested-colombo-court-cybercrime-foreign-nationals-raids-remands
+    coverage:
+    - title: Colombo Cybercrime Raid — 119 Foreigners Remanded Until Dec 16 | Esana News
+      url: https://esananews.lk/en/crime/2026-12-06/colombo-cybercrime-raid-119-foreigners-remanded
+      source: esananews.lk
+      published: '2026-12-09T07:03:58.364087+00:00'
+    published: '2026-12-09T07:03:58.364087+00:00'
+  security_tools:
+  - id: b1313430b27c
+    rank: 1
+    title: 'oqs-provider: OpenSSL 3 Provider Adds Post-Quantum Algorithms'
+    summary: oqs-provider from the Open Quantum Safe project brings post-quantum key exchange and signature
+      algorithms to OpenSSL 3+ through a standard provider module. It gives OpenSSL-based applications
+      and developers a practical, open-source path to experiment with and integrate quantum-resistant
+      cryptography today, and is maintained as an installable GitHub project.
+    url: https://kitploit.com/en/tools/github/open-quantum-safe/oqs-provider
+    image: https://assets.kitploit.com/production/public/tools/65299/39767539d8552db2c2c9759c1f09e517c975b565a7822c45c25b566e090a20cc-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - open source
+    - post-quantum encryption
+    rationale: A concrete, installable open-source cryptography tool relevant to post-quantum migration,
+      surfaced through KitPloit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b1313430b27c
+    cluster_key: adds-algorithms-openssl-oqs-post-provider-provider-quantum
+    coverage:
+    - title: oqs-provider
+      url: https://kitploit.com/en/tools/github/open-quantum-safe/oqs-provider
+      source: KitPloit
+      published: '2026-12-08T18:48:02+00:00'
+    - title: QuantumVault
+      url: https://kitploit.com/en/tools/github/grisuno/quantumvault
+      source: KitPloit
+      published: '2026-12-08T16:33:06+00:00'
+    published: '2026-12-08T18:48:02+00:00'
+  - id: 47075b55f0c1
+    rank: 2
+    title: OWASP cve-lite-cli v1.46.0 Makes Python Scanning Generally Available
+    summary: 'OWASP''s cve-lite-cli v1.46.0 graduates Python scanning out of experimental status: Python
+      findings now count toward --fail-on and --ratchet gates, and multi-folder scan behavior is updated.
+      The release gives CI/CD users a stable, command-line CVE-lite scanning path for Python projects.'
+    url: https://newreleases.io/project/github/OWASP/cve-lite-cli/release/v1.46.0
+    image: https://newreleases.io/logo-og.png
+    sources:
+    - newreleases.io
+    labels:
+    - CLI
+    - open source
+    - CI/CD
+    - vulnerability
+    rationale: 'A concrete OWASP CLI release with a materially useful change: Python scanning is no longer
+      experimental for pipeline gating.'
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 47075b55f0c1
+    cluster_key: available-cli-cve-generally-lite-makes-owasp-python-scanning
+    coverage:
+    - title: OWASP/cve-lite-cli v1.46.0 on GitHub
+      url: https://newreleases.io/project/github/OWASP/cve-lite-cli/release/v1.46.0
+      source: newreleases.io
+      published: '2026-12-09T07:03:58.364087+00:00'
+    published: '2026-12-09T07:03:58.364087+00:00'
+  - id: f24b03d2152a
+    rank: 3
+    title: 'flowsint: Open-Source Graph-Based Investigation Platform for Security Analysts'
+    summary: flowsint is a modern, graph-based investigation platform designed for cybersecurity analysts
+      and incident responders. It provides a visual, flexible, and extensible workflow for connecting
+      evidence and exploring relationships during investigations.
+    url: https://kitploit.com/en/tools/github/flowsint/flowsint
+    image: https://assets.kitploit.com/production/public/tools/64321/f5a57590ea93594ae8e116b21cd83f8f90cb1344833f7c41594f3fd02f06d61a-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - DFIR
+    - investigation
+    - open source
+    rationale: An open-source investigation and DFIR tool with practical analyst use cases, listed on
+      KitPloit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f24b03d2152a
+    cluster_key: analysts-based-flowsint-for-graph-investigation-open-platform-security-source
+    coverage:
+    - title: flowsint
+      url: https://kitploit.com/en/tools/github/flowsint/flowsint
+      source: KitPloit
+      published: '2026-12-08T11:22:38+00:00'
+    published: '2026-12-08T11:22:38+00:00'
+  - id: 951bd06f85e2
+    rank: 4
+    title: 'SkillCamo: Hidden-Instruction Attack Generators and ExecScan Scanner for AI Skill Images'
+    summary: SkillCamo is an open-source research artifact with multimodal hidden-instruction attack generators
+      that embed payloads in skill images, plus ExecScan, an execution-grounded scanner, and a benchmark
+      harness. It gives AI security researchers a way to test whether AI agents and skill pipelines act
+      on instructions hidden in images.
+    url: https://kitploit.com/en/tools/github/jiaxiaojunqaq/skillcamo
+    image: https://assets.kitploit.com/production/public/tools/65305/fc0978479cfde665b094ca6d20e3bebe47c076935aeb99f5d6b67108427161ad-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - AI security
+    - prompt injection
+    - open source
+    rationale: An open-source AI-security research tool and scanner for hidden-instruction attacks on
+      AI skill pipelines, distributed via KitPloit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 951bd06f85e2
+    cluster_key: and-attack-execscan-for-generators-hidden-images-instruction-scanner-skill-skillcamo
+    coverage:
+    - title: SkillCamo
+      url: https://kitploit.com/en/tools/github/jiaxiaojunqaq/skillcamo
+      source: KitPloit
+      published: '2026-12-08T20:41:05+00:00'
+    published: '2026-12-08T20:41:05+00:00'
+  supply_chain:
+  - id: 1a611101632a
+    rank: 1
+    title: Supply-Chain Attack on ExtendThemes WordPress Plugins Creates Rogue Admin Accounts
+    summary: A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes
+      to execute malicious JavaScript and create rogue administrator accounts on affected sites. WordPress
+      administrators should audit for unknown admin users, remove or update affected ExtendThemes plugins,
+      and watch for unauthorized changes.
+    url: https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins
+    image: https://www.bleepstatic.com/content/hl-images/2026/09/03/wordpress.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - Software Supply Chain
+    - WordPress
+    - Account Takeover
+    rationale: Compromised third-party plugin notification feeds delivering rogue admin creation is a
+      concrete software supply-chain incident with clear remediation steps.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1a611101632a
+    cluster_key: accounts-admin-attack-chain-creates-extendthemes-plugins-rogue-supply-wordpress
+    coverage:
+    - title: ExtendThemes supply chain attack creates rogue WordPress admins
+      url: https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins
+      source: BleepingComputer
+      published: '2026-12-08T20:55:48+00:00'
+    published: '2026-12-08T20:55:48+00:00'
+  - id: 9e20e01f3818
+    rank: 2
+    title: Mops Stealer Campaign Unleashes 3,500+ Malicious GitHub Repositories After Months of Fake Activity
+    summary: The Mops Stealer operation spent months building fake GitHub activity to look legitimate
+      before releasing more than 3,500 malicious repositories in less than a day, according to new analysis.
+      Developers who cloned these repositories risk infostealer infection; check for unexpected repositories
+      and scan for MopsStealer indicators.
+    url: https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8d9929efddb02cbd/6b186367ac89dc0975a2cd06/info_stealer_man_in_mask-Diy13-GettyImages-1494969238.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - Software Supply Chain
+    - github
+    - infostealer
+    rationale: Significant scope expansion of the already-covered TrojanPony/MopsStealer GitHub poisoning,
+      with 3,500+ malicious repositories and a concrete developer hygiene action.
+    is_update: true
+    supersedes: e4a53416c0a4
+    what_changed: New reporting documents more than 3,500 malicious repositories released in under a day
+      after a months-long fake-activity phase, up from earlier coverage of 400+ poisoned repos.
+    cluster: 1e19d4dc7ba2
+    cluster_key: 500-activity-after-campaign-fake-github-malicious-months-mops-repositories-stealer-unleashes
+    coverage:
+    - title: Massive GitHub Infostealer Campaign Faked Legitimacy for Months
+      url: https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months
+      source: Dark Reading
+      published: '2026-12-08T21:19:05+00:00'
+    published: '2026-12-08T21:19:05+00:00'
+  - id: a183618cfd9b
+    rank: 3
+    title: Researcher's AI Agent Reached Six Hex.pm Servers and Exposed Secrets During Registry Test
+    summary: Hex.pm said a security researcher's AI agent executed commands on six of its web servers
+      on November 23, 2026, after testing a vulnerability against the live package registry instead of
+      a local copy. The agent printed server settings, exposed one secret in full and parts of three others,
+      and briefly published a test page; no evidence of user data being read was found, though investigators
+      could not rule out access to a few records.
+    url: https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/AI-Agent-Accidentally-Hacks-Six-Hex.pm-Servers-While-Testing-Security-Vulnerability.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - Software Supply Chain
+    - AI agents
+    rationale: 'Update to the Hex.pm registry breach adds concrete impact details: six servers reached
+      and secrets partially exposed in an AI-agent-driven incident.'
+    is_update: true
+    supersedes: 65b990aaf1ec
+    what_changed: The report adds that the agent executed commands on six Hex.pm web servers, exposed
+      one secret in full and parts of three others, and briefly published a test page; access to a few
+      individual records could not be ruled out.
+    cluster: 29d434120347
+    cluster_key: agent-and-during-exposed-hex-reached-registry-researcher-secrets-servers-six-test
+    coverage:
+    - title: AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability
+      url: https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers
+      source: Cybersecurity News
+      published: '2026-12-08T17:31:32+00:00'
+    published: '2026-12-08T17:31:32+00:00'
+  threats:
+  - id: a59b0b74e1af
+    rank: 1
+    title: NightSpire Ransomware Targets 136 South Korean Organizations
+    summary: South Korean police warned medical organizations about NightSpire ransomware after attackers
+      reached 135 hospitals and clinics and one IT company. Authorities recovered more than 6.27 million
+      encrypted files from five affected hospitals, underscoring the campaign's impact on healthcare.
+    url: https://www.isec.news/2026/12/08/south-korean-police-nightspire-ransomware-136-organizations
+    image: https://www.isec.news/wp-content/uploads/2026/12/wpacg-image-6b182a24e6ae91.83889265.png
+    sources:
+    - iSec News
+    labels:
+    - ransomware
+    - healthcare
+    - South Korea
+    - DFIR
+    rationale: Ransomware campaign actively hitting the healthcare sector in South Korea with a large
+      victim count and recovered files, giving defenders actionable context.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a59b0b74e1af
+    cluster_key: 136-korean-nightspire-organizations-ransomware-south-targets
+    coverage:
+    - title: South Korean Police Warn of NightSpire Ransomware After 136 Organizations Targeted
+      url: https://www.isec.news/2026/12/08/south-korean-police-nightspire-ransomware-136-organizations
+      source: iSec News
+      published: '2026-12-08T18:44:17+00:00'
+    published: '2026-12-08T18:44:17+00:00'
+  - id: 2592ff421909
+    rank: 2
+    title: Kimsuky Hackers Use Fake PDFs to Take Remote Control of Windows PCs in Japan
+    summary: Kimsuky targeted organizations in Japan in October 2026 with phishing emails that led recipients
+      to Windows shortcuts disguised as PDF files. The infection chain ultimately gave attackers remote
+      control of compromised PCs through AnyDesk, a legitimate remote desktop tool.
+    url: https://cybersecuritynews.com/kimsuky-hackers-use-fake-pdf-files
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Kimsuky-Hackers-Use-Fake-PDF-Files-to-Take-Remote-Control-of-Windows-PCs-in-Japan.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - espionage
+    - malware
+    - Japan
+    - targeted attacks
+    rationale: Nation-state espionage campaign with a concrete delivery chain and remote access outcome,
+      targeting organizations in Japan.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2592ff421909
+    cluster_key: control-fake-hackers-japan-kimsuky-pcs-pdfs-remote-take-use-windows
+    coverage:
+    - title: Kimsuky Hackers Use Fake PDF Files to Take Remote Control of Windows PCs in Japan
+      url: https://cybersecuritynews.com/kimsuky-hackers-use-fake-pdf-files
+      source: Cybersecurity News
+      published: '2026-12-08T14:44:22+00:00'
+    published: '2026-12-08T14:44:22+00:00'
+  - id: eeab8a949854
+    rank: 3
+    title: LawfulRAT macOS Malware Hides Remote Access Behind Virtual Display
+    summary: Researchers detailed LawfulRAT, a Rust-based macOS info-stealing malware that mimics system
+      components and uses a hidden virtual display to secretly control a victim's browser. The malware
+      can hijack logged-in sessions while remaining difficult for users to notice.
+    url: https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display
+    image: https://www.bleepstatic.com/content/hl-images/2026/05/18/Apple.jpg
+    sources:
+    - BleepingComputer
+    - Infosecurity Magazine
+    labels:
+    - malware
+    - infostealer
+    - Browser Security
+    - token theft
+    rationale: New macOS malware family with a novel virtual-display technique for session hijacking,
+      relevant to defenders protecting Mac endpoints.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: eeab8a949854
+    cluster_key: access-behind-display-hides-lawfulrat-macos-malware-remote-virtual
+    coverage:
+    - title: New macOS malware hides remote access behind virtual display
+      url: https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display
+      source: BleepingComputer
+      published: '2026-12-08T18:55:03+00:00'
+    - title: LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions
+      url: https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden
+      source: Infosecurity Magazine
+      published: '2026-12-08T15:30:00+00:00'
+    published: '2026-12-08T18:55:03+00:00'
+  vulnerabilities:
+  - id: e4156f320dc4
+    rank: 1
+    title: Ivanti Patches Critical Pre-Auth RCE and Full-Admin Flaws in ITSM and Virtual Traffic Manager
+    summary: Ivanti disclosed six vulnerabilities on December 8, 2026 across its IT Service Management
+      (ITSM) and Virtual Traffic Manager (VTM) products. Two critical issues allow unauthenticated attackers
+      to achieve remote code execution on ITSM servers and full administrative access to VTM; the other
+      four are high severity. Ivanti said it has no evidence of exploitation. Apply the available patches.
+    url: https://cybersecuritynews.com/ivanti-itsm-security-flaws
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Ivanti-ITSM-Security-Flaws.webp
+    sources:
+    - Cybersecurity News
+    - CISA
+    labels:
+    - critical vulnerability
+    - remote code execution
+    - security update
+    - authentication
+    rationale: Critical unauthenticated RCE and admin takeover in widely used enterprise ITSM/VTM products;
+      patches available.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e4156f320dc4
+    cluster_key: admin-and-and-auth-critical-flaws-full-itsm-ivanti-patches-pre-rce
+    coverage:
+    - title: Ivanti Patches Critical Vulnerabilities in ITSM and Virtual Traffic Manager
+      url: https://cybersecuritynews.com/ivanti-itsm-security-flaws
+      source: Cybersecurity News
+      published: '2026-12-08T16:17:29+00:00'
+    - title: Siemens Desigo CC, Siveillance Control
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05
+      source: CISA
+      published: '2026-12-08T12:00:00+00:00'
+    - title: Siemens Industrial Edge Management Pro/Virtual
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07
+      source: CISA
+      published: '2026-12-08T12:00:00+00:00'
+    - title: Schneider Electric Oracle Java SE and OpenJDK
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04
+      source: CISA
+      published: '2026-12-08T12:00:00+00:00'
+    published: '2026-12-08T16:17:29+00:00'
+  - id: eb13a657858a
+    rank: 2
+    title: Linux Kernel Issues 2,300+ CVE Notices, Including Nine-Year-Old TCP Port Hijacking Flaw
+    summary: The Linux kernel project published more than 2,300 CVE notices between November 24 and December
+      7, including CVE-2026-143532, a nine-year-old bug that lets an unprivileged local user take over
+      a TCP port listened on by another user's service and intercept new connections. No exploitation
+      is mentioned; administrators should track and apply their distribution's kernel updates.
+    url: https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png
+    sources:
+    - The Hacker News
+    labels:
+    - Linux kernel
+    - vulnerability
+    - open source
+    - CVE-2026-143532
+    rationale: Nine-year-old Linux kernel TCP port hijacking bug and a massive CVE wave; requires patching
+      attention.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: eb13a657858a
+    cluster_key: 300-cve-including-issues-kernel-linux-nine-notices-old-port-tcp-year
+    coverage:
+    - title: Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw
+      url: https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+      source: The Hacker News
+      published: '2026-12-08T11:20:18+00:00'
+    published: '2026-12-08T11:20:18+00:00'
+  - id: 4f306a4f6e1a
+    rank: 3
+    title: Microsoft Patches Teams for Android Flaw That Lets Attackers Steal Login Tokens via Meeting
+      Alerts
+    summary: Microsoft's December Patch Tuesday fixes CVE-2026-122783 (Important) in Teams for Android,
+      where a signed-in attacker who can send meeting messages can steal another participant's login tokens
+      through an alert the victim taps. Simply joining a meeting or receiving the alert is not enough,
+      and no exploitation has been reported. Update Teams for Android to the patched version.
+    url: https://cybersecuritynews.com/microsoft-teams-android-flaw
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Teams-Android-Vulnerability.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - security update
+    - Microsoft
+    - token theft
+    - authentication
+    - CVE-2026-122783
+    rationale: Important Teams Android token-theft flaw patched; fewer prerequisites than typical phishing
+      but still needs updating.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4f306a4f6e1a
+    cluster_key: android-attackers-flaw-for-lets-login-microsoft-patches-steal-teams-that-tokens
+    coverage:
+    - title: Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting
+        Alerts
+      url: https://cybersecuritynews.com/microsoft-teams-android-flaw
+      source: Cybersecurity News
+      published: '2026-12-09T03:46:57+00:00'
+    published: '2026-12-09T03:46:57+00:00'
