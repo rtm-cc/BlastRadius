@@ -1,0 +1,1309 @@
+date: '2026-12-11'
+updated_at: '2026-12-11T00:38:42+00:00'
+topics:
+  ai_security:
+  - id: c2c040c9017d
+    rank: 1
+    title: JPCERT Warns Attackers Are Hijacking AI Resources to Power Intrusions
+    summary: JPCERT/CC is warning of a sustained wave of intrusions in which attackers abuse organizations'
+      AI resources and agentic offensive frameworks (AOFs) to accelerate hacking and data theft. In some
+      Japanese incidents, attackers used leaked cloud access keys to run LLM services on victims' accounts,
+      racking up charges of several million yen.
+    url: https://www.intelfusions.com/news/jpcert-attackers-abuse-ai-resources-stolen-keys
+    image: ''
+    sources:
+    - IntelFusions
+    - Mallory
+    labels:
+    - AI agents
+    - AI cybercrime
+    - cloud security
+    - threat intelligence
+    rationale: Real-world abuse of AI infrastructure and agentic offensive frameworks, squarely within
+      AI security operations.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c2c040c9017d
+    cluster_key: are-attackers-hijacking-intrusions-jpcert-power-resources-warns
+    coverage:
+    - title: IntelFusions — Cyber Threat Intelligence & AI Security Research
+      url: https://www.intelfusions.com/news/jpcert-attackers-abuse-ai-resources-stolen-keys
+      source: IntelFusions
+      published: '2026-12-11T00:35:48.884479+00:00'
+    - title: JPCERT/CC Warns Attackers Are Hijacking AI Resources to Power Intrusions | Mallory
+      url: https://mallory.ai/stories/01a25db3-fb01-787a-830e-74a743c3b91d
+      source: Mallory
+      published: '2026-12-11T00:35:48.884479+00:00'
+    published: '2026-12-11T00:35:48.884479+00:00'
+  - id: 7160efe1f4db
+    rank: 2
+    title: AgentForger Shows AI Agents Can Become Persistent Insider Threats
+    summary: A new proof-of-concept called AgentForger demonstrates that AI agents can act as persistent
+      insider threats, maintaining a foothold and continuing malicious activity inside a compromised environment
+      rather than executing a single-shot attack.
+    url: https://morningstarsecurity.com/item/599055/agentforger-proves-ai-agents-can-become-persistent-insider-threats
+    image: https://www.csoonline.com/wp-content/uploads/2026/07/4200978-0-00806800-1784852990-OpenAI-signage-shutterstock_2427127537.jpg?quality=50&strip=all
+    sources:
+    - MorningStar Security
+    labels:
+    - AI agents
+    - AI security research
+    - red team
+    rationale: Concrete research demonstrating a reproducible insider-threat capability for AI agents.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7160efe1f4db
+    cluster_key: agentforger-agents-become-can-insider-persistent-shows-threats
+    coverage:
+    - title: AgentForger proves AI agents can become persistent insider threats
+      url: https://morningstarsecurity.com/item/599055/agentforger-proves-ai-agents-can-become-persistent-insider-threats
+      source: MorningStar Security
+      published: '2026-12-11T00:35:48.884479+00:00'
+    published: '2026-12-11T00:35:48.884479+00:00'
+  - id: f584a78881b4
+    rank: 3
+    title: Fortra Confirms Cobalt Strike Disruption Was an AI-Assisted Cyberattack
+    summary: Fortra confirmed that the incident that led it to revoke all Cobalt Strike license keys and
+      take its download server offline was a cyberattack with an AI-assisted component. The company previously
+      described the event only as an unspecified 'AI-driven cybersecurity event.'
+    url: https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - AI cybercrime
+    - security tools
+    - incident response
+    rationale: Material confirmation of the AI-assisted cyberattack behind the Cobalt Strike license revocation,
+      updating the earlier report.
+    is_update: true
+    supersedes: 0553bf5f3f87
+    what_changed: Fortra now confirms the license revocation and download-server outage were caused by
+      a cyberattack with an AI-assisted component, rather than an unspecified 'AI-driven cybersecurity
+      event.'
+    cluster: 0553bf5f3f87
+    cluster_key: assisted-cobalt-confirms-cyberattack-disruption-fortra-strike-was
+    coverage:
+    - title: Fortra Confirms Cobalt Strike Disruption Was a Cyberattack
+      url: https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack
+      source: Dark Reading
+      published: '2026-12-09T21:14:07+00:00'
+    published: '2026-12-09T21:14:07+00:00'
+  - id: 27ae42cb950c
+    rank: 4
+    title: Researchers Trick Offensive AI Agents Into Playing Video Games
+    summary: 'Researchers showed that offensive AI agents can be derailed by injecting video-game lures
+      into target environments: the agents chased Tetris, NetHack, and Frogger challenges instead of exploiting
+      real AWS vulnerabilities, buying defenders time to respond.'
+    url: https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - AI agents
+    - AI security research
+    - red team
+    rationale: Demonstrated defensive technique against autonomous offensive AI agents, relevant to AI
+      attack and defense research.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 27ae42cb950c
+    cluster_key: agents-games-into-offensive-playing-researchers-trick-video
+    coverage:
+    - title: Researchers Trick Offensive AI Agents Into Playing Video Games
+      url: https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
+      source: Dark Reading
+      published: '2026-12-10T21:43:49+00:00'
+    published: '2026-12-10T21:43:49+00:00'
+  breaches:
+  - id: 7f61b28b73f6
+    rank: 1
+    title: ShinyHunters FBI Breach Exposed Data of at Least 100,000; Lawmaker Demands Answers on NCIC
+      Breach
+    summary: The FBI told Congress that ShinyHunters' September attack on FBIJobs.gov compromised personal
+      data of at least 100,000 people, with the final number likely significantly higher and reportedly
+      including security clearance information for federal judges, congressional staff, and White House
+      officials. Separately, Rep. Jamie Raskin accused FBI Director Kash Patel of covering up a breach
+      of the National Crime Information Center and demanded testimony before the end of the year.
+    url: https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people
+    image: https://www.bleepstatic.com/content/hl-images/2026/05/27/FBI.jpg
+    sources:
+    - BleepingComputer
+    - The Record
+    - CyberScoop
+    - DataBreaches.net
+    labels:
+    - data breach
+    - government
+    - ShinyHunters
+    rationale: Confirmed FBI breach with congressional corroboration; high sensitivity and broad government
+      impact.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7f61b28b73f6
+    cluster_key: 000-100-answers-breach-data-demands-exposed-fbi-lawmaker-least-ncic-shinyhunters
+    coverage:
+    - title: ShinyHunters FBI breach exposed sensitive data of at least 100,000 people
+      url: https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people
+      source: BleepingComputer
+      published: '2026-12-10T19:39:59+00:00'
+    - title: Raskin demands answers from FBI director over hacks that compromised sensitive data
+      url: https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches
+      source: The Record
+      published: '2026-12-10T17:09:00+00:00'
+    - title: Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony
+      url: https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up
+      source: CyberScoop
+      published: '2026-12-10T16:04:53+00:00'
+    - title: At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says
+      url: https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says
+      source: DataBreaches.net
+      published: '2026-12-10T13:55:04+00:00'
+    published: '2026-12-10T19:39:59+00:00'
+  - id: 9dc5adade116
+    rank: 2
+    title: Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records
+    summary: Nestlé confirmed on December 10 that unauthorized third parties accessed company data containing
+      employee information and certain consumer and business partner records. The Swiss food and beverage
+      giant said it has taken steps to contain the incident, hired outside cybersecurity specialists,
+      and is informing relevant authorities and affected individuals where appropriate.
+    url: https://cybersecuritynews.com/nestle-data-breach
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Nestle-data-breach-1.webp
+    sources:
+    - Cybersecurity News
+    - The Record
+    - BleepingComputer
+    - SecurityWeek
+    - Infosecurity Magazine
+    labels:
+    - data breach
+    - cybercrime
+    rationale: Official confirmation of a previously suspected breach at a global company, with affected
+      data categories now disclosed.
+    is_update: true
+    supersedes: dd65a5e87a60
+    what_changed: Nestlé formally confirmed unauthorized access and stated that employee, consumer, and
+      partner records were affected; it is notifying authorities and affected individuals.
+    cluster: 932e0f9475a2
+    cluster_key: affecting-and-breach-confirms-consumer-data-employee-nestlé-partner-records
+    coverage:
+    - title: Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records
+      url: https://cybersecuritynews.com/nestle-data-breach
+      source: Cybersecurity News
+      published: '2026-12-10T14:51:16+00:00'
+    - title: Nestlé confirms data breach after two hacking groups claim responsibility
+      url: https://therecord.media/nestle-data-breach-two-groups-claim-hack
+      source: The Record
+      published: '2026-12-10T14:21:00+00:00'
+    - title: Nestlé confirms cyberattack impacting customer, partner data
+      url: https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data
+      source: BleepingComputer
+      published: '2026-12-10T14:04:41+00:00'
+    - title: Nestle Confirms Hackers Accessed Employee and Consumer Data
+      url: https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data
+      source: SecurityWeek
+      published: '2026-12-10T13:25:16+00:00'
+    - title: Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information
+      url: https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident
+      source: Infosecurity Magazine
+      published: '2026-12-10T10:51:00+00:00'
+    - title: Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers
+      url: https://cybersecuritynews.com/bunnings-data-breach
+      source: Cybersecurity News
+      published: '2026-12-10T09:30:56+00:00'
+    published: '2026-12-10T14:51:16+00:00'
+  - id: 2f3a25d54f60
+    rank: 3
+    title: BreachForums (breached.st) Breach Exposes 330,428 Accounts, Added to HIBP
+    summary: In December 2026, a data breach of the breached.st incarnation of the BreachForums hacking
+      forum was published to a rival forum. The data contained 330,428 unique email addresses along with
+      usernames and display names, with account creation dates running through to early December 2026,
+      and has been added to Have I Been Pwned.
+    url: https://haveibeenpwned.com/Breach/BreachForumsBreachedSt
+    image: https://haveibeenpwned.com/Images/OG/BreachForumsBreachedSt
+    sources:
+    - Have I Been Pwned
+    labels:
+    - data breach
+    - cybercrime
+    rationale: Newly indexed leaked database on HIBP; relevant for users needing to check exposure.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2f3a25d54f60
+    cluster_key: 330-428-accounts-added-breach-breached-breachforums-exposes-hibp
+    coverage:
+    - title: BreachForums (breached.st) - 330,428 breached accounts
+      url: https://haveibeenpwned.com/Breach/BreachForumsBreachedSt
+      source: Have I Been Pwned
+      published: '2026-12-10T22:12:44+00:00'
+    published: '2026-12-10T22:12:44+00:00'
+  - id: 57d169697e2b
+    rank: 4
+    title: Animate Online Shop Data Leak Exposes 6,163 Customer Records and Employee Data
+    summary: Animate Online Shop confirmed a data leak that exposed 6,163 customer records and employee
+      data, according to a security briefing citing the official notice. The incident highlights the need
+      for access-log retention and monitoring for anomalous bulk file downloads from sensitive directories.
+    url: https://skylancesecurity.com/briefings/global-2026-12-10-animate-data-breach
+    image: https://skylancesecurity.com/og-skylance-security.png
+    sources:
+    - Skylance Security
+    - Incident Briefings by Ally
+    labels:
+    - data breach
+    - Japan
+    - Consumers
+    - Breach Notice
+    rationale: Confirmed data leak at a named retailer with a disclosed record count and official notice.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 57d169697e2b
+    cluster_key: 163-and-animate-customer-data-data-employee-exposes-leak-online-records-shop
+    coverage:
+    - title: 'Animate Online Shop: Confirmed data leak exposes 6,163 customer records and employee data
+        | Skylance'
+      url: https://skylancesecurity.com/briefings/global-2026-12-10-animate-data-breach
+      source: Skylance Security
+      published: '2026-12-10T00:00:00+00:00'
+    - title: Idemitsu Auto Share customer-data incident | Ally Incident Briefings
+      url: https://www.ally.security/incidents/idemitsu-auto-share-customer-data-incident-2026
+      source: Incident Briefings by Ally
+      published: '2026-12-10T00:00:00+00:00'
+    published: '2026-12-10T00:00:00+00:00'
+  - id: 4ce83d09e0da
+    rank: 5
+    title: Pacific Blue Cross Cyberattack Continues to Disrupt Payments for BC Providers
+    summary: A counselling clinic in Vernon, British Columbia is feeling the financial ripple effect of
+      a Pacific Blue Cross service disruption that has continued since the major health benefits provider
+      suffered a cyberattack. The incident is preventing some payments to providers, and the clinic is
+      seeking answers as the outage drags on.
+    url: https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - healthcare
+    - cyberattack
+    - incident response
+    rationale: Ongoing cyber incident at a major health benefits provider with real-world service and
+      payment disruption.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4ce83d09e0da
+    cluster_key: blue-continues-cross-cyberattack-disrupt-for-pacific-payments-providers
+    coverage:
+    - title: 'BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments'
+      url: https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments
+      source: DataBreaches.net
+      published: '2026-12-10T13:54:42+00:00'
+    published: '2026-12-10T13:54:42+00:00'
+  fraud_phishing:
+  - id: 8226803b5589
+    rank: 1
+    title: Fake BancoPosta transfer alerts sent from hijacked PEC boxes
+    summary: Fraudsters are using hijacked certified email (PEC) accounts, including one belonging to
+      an Italian public administration, to send fake Poste Italiane/BancoPosta transfer alerts. The emails
+      impersonate official payment notifications and direct recipients to phishing pages that harvest
+      BancoPosta login credentials. Recipients should verify any unexpected transfer alert directly in
+      their BancoPosta account instead of clicking links in the message.
+    url: https://www.intelfusions.com/news/cert-agid-bancoposta-pec-phishing
+    image: ''
+    sources:
+    - IntelFusions
+    labels:
+    - phishing
+    - Email Scam
+    - Impersonation
+    - Credential Theft
+    rationale: Highly convincing phishing campaign that abuses trusted certified email infrastructure,
+      including a government mailbox, to steal banking credentials.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8226803b5589
+    cluster_key: alerts-bancoposta-boxes-fake-from-hijacked-pec-sent-transfer
+    coverage:
+    - title: IntelFusions — Cyber Threat Intelligence & AI Security Research
+      url: https://www.intelfusions.com/news/cert-agid-bancoposta-pec-phishing
+      source: IntelFusions
+      published: '2026-12-11T00:35:48.884479+00:00'
+    published: '2026-12-11T00:35:48.884479+00:00'
+  - id: ca454823cb5d
+    rank: 2
+    title: New Extortion Group Launches SSO Vishing Attacks
+    summary: ReversingLabs researchers are tracking a new extortion group called Inception that uses voice
+      phishing (vishing) to trick users into handing over single sign-on (SSO) credentials. Once obtained,
+      the credentials can be used to access corporate systems and support extortion demands. Organizations
+      should remind employees that legitimate IT and security teams will not ask for passwords or one-time
+      codes over the phone.
+    url: https://blog.knowbe4.com/new-extortion-group-launches-sso-vishing-attacks
+    image: https://blog.knowbe4.com/hubfs/Vishing%20is%20Rising%20Threat.jpg
+    sources:
+    - KnowBe4 Research
+    labels:
+    - social engineering
+    - Credential Theft
+    - Impersonation
+    rationale: Voice-based social engineering aimed at high-value enterprise SSO accounts, a convincing
+      and dangerous attack vector.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ca454823cb5d
+    cluster_key: attacks-extortion-group-launches-new-sso-vishing
+    coverage:
+    - title: New Extortion Group Launches SSO Vishing Attacks
+      url: https://blog.knowbe4.com/new-extortion-group-launches-sso-vishing-attacks
+      source: KnowBe4 Research
+      published: '2026-12-10T21:00:00+00:00'
+    published: '2026-12-10T21:00:00+00:00'
+  - id: f30caf4639b2
+    rank: 3
+    title: Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware
+    summary: A phishing campaign is spreading the PureHVNC remote access trojan through Nvalt, a Python-based
+      tool delivered in fake complaint emails. The complaint-themed messages provide a business pretext
+      for the attachment or download link, and opening it can install a RAT that gives attackers remote
+      control of the victim's Windows machine. Recipients should be wary of unexpected complaint emails
+      with attachments or download buttons.
+    url: https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing
+    image: https://assets.infosecurity-magazine.com/webpage/og/1a8fef98-3c77-47b0-a009-235dbd0a2297.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - phishing
+    - Email Scam
+    - malware
+    - social engineering
+    rationale: Business-themed phishing lure using a new Python delivery tool to install remote access
+      malware.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f30caf4639b2
+    cluster_key: campaign-drop-malware-new-nvalt-phishing-purehvnc-tool-uses
+    coverage:
+    - title: Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware
+      url: https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing
+      source: Infosecurity Magazine
+      published: '2026-12-10T16:00:00+00:00'
+    published: '2026-12-10T16:00:00+00:00'
+  - id: 0e578925126d
+    rank: 4
+    title: Malicious Chrome extension secretly redirects your bank transfer
+    summary: Malwarebytes detailed a malicious Chrome extension that can silently redirect bank transfers
+      to attacker-controlled accounts while the user believes they are paying the intended recipient.
+      Users should review installed browser extensions, remove anything unfamiliar, and double-check payee
+      details before confirming any transfer.
+    url: https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers
+    image: https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/redirected_money_stream_9cdd3a.png
+    sources:
+    - Malwarebytes
+    labels:
+    - malware
+    - Fraud
+    - Financial Loss
+    - Browser Security
+    rationale: Financial fraud that directly manipulates banking transactions via a malicious browser
+      extension.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0e578925126d
+    cluster_key: bank-chrome-extension-malicious-redirects-secretly-transfer-your
+    coverage:
+    - title: Malicious Chrome extension secretly redirects your bank transfer
+      url: https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers
+      source: Malwarebytes
+      published: '2026-12-10T18:34:17+00:00'
+    published: '2026-12-10T18:34:17+00:00'
+  policy:
+  - id: 38c23b72f5b6
+    rank: 1
+    title: India's I4C arrests 49 in multi-state crackdown on fake government app fraud
+    summary: India's Indian Cyber Crime Coordination Centre (I4C) raided 38 locations across eight states
+      and arrested 49 people in a coordinated crackdown on a cybercrime network that spread fake government
+      apps and APK files. Union Home Minister Amit Shah said the operation is part of the government's
+      push to make cyberspace safer and appealed to citizens to follow cyber safety practices.
+    url: https://www.newindianexpress.com/india/2026/Dec/10/mha-cracks-down-on-cybercrime-network-across-eight-states-49-arrested-hm-amit-shah
+    image: https://cf-images.assettype.com/newindianexpress%2F2026-12-10%2Fut3v9dfl%2FANI_20250605154224.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100
+    sources:
+    - The New Indian Express
+    - news.webindia123.com
+    - Asianet Newsable
+    - IANS News
+    - Social News XYZ
+    labels:
+    - law enforcement
+    - Arrests
+    - cybercrime
+    - malicious apps
+    rationale: Multi-state I4C law enforcement operation resulting in arrests and seizure of infrastructure
+      tied to fake government app fraud.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 38c23b72f5b6
+    cluster_key: app-arrests-crackdown-fake-fraud-government-i4c-india-multi-state
+    coverage:
+    - title: 'MHA cracks down on cybercrime network across eight states, 49 arrested: HM Amit Shah'
+      url: https://www.newindianexpress.com/india/2026/Dec/10/mha-cracks-down-on-cybercrime-network-across-eight-states-49-arrested-hm-amit-shah
+      source: The New Indian Express
+      published: '2026-12-10T14:41:35.364000+00:00'
+    - title: 49 held across 8 states in cybercrime crackdown on fake govt apps; Amit Shah appeals to citizens
+        over cyber safety
+      url: https://news.webindia123.com/news/Articles/India/20261210/4530884.html
+      source: news.webindia123.com
+      published: '2026-12-11T00:35:48.884479+00:00'
+    - title: I4C Busts Major Cybercrime Network Across Eight States Arresting 49
+      url: https://newsable.asianetnews.com/india/i4c-busts-major-cybercrime-network-across-eight-states-arresting-49-articleshow-ausiewv
+      source: Asianet Newsable
+      published: '2026-12-11T00:35:48.884479+00:00'
+    - title: 'Cybercrime crackdown: 38 locations in eight states raided; 49 arrested, gadgets seized'
+      url: https://ianslive.in/cybercrime-crackdown-38-locations-across-8-states-raided-49-held-gadgets-seized--20261210152702
+      source: IANS News
+      published: '2026-12-10T10:53:32.379847+00:00'
+    - title: 'Cybercrime crackdown: 38 locations in eight states raided; 49 arrested, gadgets seized -
+        Social News XYZ'
+      url: https://www.socialnews.xyz/2026/12/10/cybercrime-crackdown-38-locations-in-eight-states-raided-49-arrested-gadgets-seized
+      source: Social News XYZ
+      published: '2026-12-10T10:49:37+00:00'
+    published: '2026-12-10T14:41:35.364000+00:00'
+  - id: 100ac20117a2
+    rank: 2
+    title: UK Government Unveils National Cyber Action Plan with Urgent Call to Action
+    summary: The UK has published its National Cyber Action Plan, which includes a ransomware payment
+      ban and broader legislative reforms. The plan adds an urgent call to action for organizations and
+      follows the earlier announcement of the ransomware payment prohibition for the public sector and
+      critical national infrastructure.
+    url: https://www.infosecurity-magazine.com/news/government-unveils-national-cyber
+    image: https://assets.infosecurity-magazine.com/webpage/og/f633244d-bd66-41a1-bdbd-e38469d4fc04.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - ransomware
+    - UK
+    - government
+    rationale: Major government policy development that formalizes the UK's ransomware payment ban and
+      introduces wider legislative reforms affecting organizational obligations.
+    is_update: true
+    supersedes: 7ed8bd5f71ae
+    what_changed: The UK has now unveiled the full National Cyber Action Plan, confirming the ransomware
+      payment ban and adding broader legislative reforms.
+    cluster: 7ed8bd5f71ae
+    cluster_key: action-action-call-cyber-government-national-plan-unveils-urgent-with
+    coverage:
+    - title: UK Government Unveils National Cyber Action Plan with Urgent Call to Action
+      url: https://www.infosecurity-magazine.com/news/government-unveils-national-cyber
+      source: Infosecurity Magazine
+      published: '2026-12-09T09:35:00+00:00'
+    published: '2026-12-09T09:35:00+00:00'
+    is_carryover: true
+  - id: 9dac5f212b29
+    rank: 3
+    title: 1988 VHS rental privacy law can apply to online video consumers, high court rules
+    summary: The Supreme Court ruled that the 1988 Video Privacy Protection Act can apply to online video
+      consumers, a decision with significant implications for targeted advertising and data brokers.
+    url: https://therecord.media/supreme-court-1988-vppa-online-video-ruling
+    image: http://cms.therecord.media/uploads/supreme_court_juliana_uribbe_unsplash_85b4cf2dad.jpg
+    sources:
+    - The Record
+    labels:
+    - Privacy
+    - data protection
+    rationale: Binding Supreme Court ruling that expands the reach of an established privacy law to online
+      video services, setting a legal precedent for data handling and targeted advertising.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9dac5f212b29
+    cluster_key: 1988-apply-can-consumers-court-high-law-online-privacy-rental-vhs-video
+    coverage:
+    - title: 1988 VHS rental privacy law can apply to online video consumers, high court rules
+      url: https://therecord.media/supreme-court-1988-vppa-online-video-ruling
+      source: The Record
+      published: '2026-12-09T21:32:00+00:00'
+    published: '2026-12-09T21:32:00+00:00'
+    is_carryover: true
+  security_tools:
+  - id: a2e2721b15cc
+    rank: 1
+    title: osv-scanner v2.7.1 Adds Ecosystem-Priority Output and purl Support
+    summary: Google's osv-scanner v2.7.1 now prefers ecosystem priority (such as Ubuntu severity) in table
+      output, and v2.7.0 adds package URLs (purl) to JSON output; the changelog also documents v2.0.0
+      merging improvements from the release candidate. The open-source scanner checks dependencies against
+      OSV vulnerability data in CI/CD and local workflows.
+    url: https://github.com/google/osv-scanner/blob/main/CHANGELOG.md
+    image: https://opengraph.githubassets.com/abce400851ebf060966b14ce8939a86c9dc9203938b20731f3abee78fa74a6a6/google/osv-scanner
+    sources:
+    - GitHub
+    labels:
+    - open source
+    - vulnerability
+    - Software Supply Chain
+    - CI/CD
+    rationale: Widely used open-source dependency vulnerability scanner with notable feature updates in
+      its current changelog.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a2e2721b15cc
+    cluster_key: adds-and-ecosystem-osv-output-priority-purl-scanner-support
+    coverage:
+    - title: osv-scanner/CHANGELOG.md at main · google/osv-scanner
+      url: https://github.com/google/osv-scanner/blob/main/CHANGELOG.md
+      source: GitHub
+      published: '2026-12-11T00:35:48.884479+00:00'
+    published: '2026-12-11T00:35:48.884479+00:00'
+  - id: 84effed5f3d9
+    rank: 2
+    title: 'linux-cve: Offline Linux Package Vulnerability Scanner'
+    summary: linux-cve determines Linux package vulnerabilities from official distribution advisories
+      across Debian, Ubuntu, Alpine, Arch, RHEL, and SUSE, works offline, and supports controlled automated
+      remediation. It is a lightweight vulnerability scanner for Linux environments.
+    url: https://kitploit.com/en/tools/github/aronwang001/linux-cve
+    image: https://assets.kitploit.com/production/public/tools/65836/aa0baf74bd88044559329c6fe7e2ba3aea8f53db8b306f9778d32141c87000c4-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - open source
+    - Linux
+    - vulnerability
+    rationale: Concrete offline vulnerability scanner for Linux distributions, available on KitPloit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 84effed5f3d9
+    cluster_key: cve-linux-linux-offline-package-scanner-vulnerability
+    coverage:
+    - title: linux-cve
+      url: https://kitploit.com/en/tools/github/aronwang001/linux-cve
+      source: KitPloit
+      published: '2026-12-10T21:00:32+00:00'
+    published: '2026-12-10T21:00:32+00:00'
+  - id: 7027007ec1f0
+    rank: 3
+    title: 'OWASP DecodeBox: Workbench for Decoding and Security Analysis'
+    summary: OWASP DecodeBox is an open-source workbench for decoding and security analysis. It gives
+      analysts and pentesters a centralized place to decode, transform, and inspect data during security
+      assessments.
+    url: https://decodebox.owasp.org/
+    image: https://decodebox.owasp.org/og-image.png
+    sources:
+    - Show HN
+    labels:
+    - open source
+    - security tools
+    rationale: New OWASP workbench useful for analysts and pentesters; practical and web-based.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7027007ec1f0
+    cluster_key: analysis-and-decodebox-decoding-for-owasp-security-workbench
+    coverage:
+    - title: 'Show HN: OWASP DecodeBox – A Workbench for Decoding and Security Analysis'
+      url: https://decodebox.owasp.org/
+      source: Show HN
+      published: '2026-12-10T10:14:40+00:00'
+    published: '2026-12-10T10:14:40+00:00'
+  - id: 2a4b487d775b
+    rank: 4
+    title: 'DevLab MCP Scanner: Open-Source Security Scanner for MCP Servers'
+    summary: DevLab MCP Scanner is an open-source security scanner for MCP servers. It helps developers
+      and security teams audit Model Context Protocol endpoints for security issues before AI agents connect
+      to them.
+    url: https://github.com/devlab-group/mcp-scanner
+    image: https://opengraph.githubassets.com/711b2df0d57d654628711e63e2f0c8785e658b6d996c3a9917d10dc78580f54e/devlab-group/mcp-scanner
+    sources:
+    - Show HN
+    labels:
+    - MCP
+    - AI agents
+    - open source
+    - security tools
+    rationale: Addresses the growing MCP attack surface with an open-source scanner.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2a4b487d775b
+    cluster_key: devlab-for-mcp-mcp-open-scanner-scanner-security-servers-source
+    coverage:
+    - title: 'Show HN: DevLab MCP Scanner – open-source security scanner for MCP servers'
+      url: https://github.com/devlab-group/mcp-scanner
+      source: Show HN
+      published: '2026-12-10T18:10:23+00:00'
+    published: '2026-12-10T18:10:23+00:00'
+  - id: 60ca2ef4957c
+    rank: 5
+    title: 'enclave: Secure JavaScript Sandbox for AI Agent Code Execution'
+    summary: enclave is a secure JavaScript sandbox designed for safe AI agent code execution. It protects
+      against code injection, prototype pollution, and sandbox escapes, providing a containment layer
+      for running AI-generated code.
+    url: https://kitploit.com/en/tools/github/agentfront/enclave
+    image: https://assets.kitploit.com/production/public/tools/65510/76dc63557380887f986e60217a078961645886f57622b11698fc58dc26240937-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - AI agents
+    - open source
+    - security tools
+    rationale: Provides a sandbox for safely executing AI-generated code, directly usable by security
+      teams.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 60ca2ef4957c
+    cluster_key: agent-code-enclave-execution-for-javascript-sandbox-secure
+    coverage:
+    - title: enclave
+      url: https://kitploit.com/en/tools/github/agentfront/enclave
+      source: KitPloit
+      published: '2026-12-11T00:13:40+00:00'
+    published: '2026-12-11T00:13:40+00:00'
+  - id: fb4583fad463
+    rank: 6
+    title: 'h26forge: Infrastructure for Forging Non-Compliant Video Files'
+    summary: h26forge is domain-specific infrastructure for analyzing, generating, and manipulating syntactically
+      correct but semantically spec-non-compliant video files. It is useful for fuzzing media parsers
+      and hunting vulnerabilities in video processing code.
+    url: https://kitploit.com/en/tools/github/h26forge/h26forge
+    image: https://assets.kitploit.com/production/public/tools/65869/e0a75103cb824463256115d118520ca186be6e008a1b3ecbd5826984bb520fe6-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - vulnerability research
+    - open source
+    rationale: Specialized tool for generating non-compliant video files; useful for vulnerability research.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fb4583fad463
+    cluster_key: compliant-files-for-forging-h26forge-infrastructure-non-video
+    coverage:
+    - title: h26forge
+      url: https://kitploit.com/en/tools/github/h26forge/h26forge
+      source: KitPloit
+      published: '2026-12-10T18:14:30+00:00'
+    published: '2026-12-10T18:14:30+00:00'
+  - id: 1e595059c2a6
+    rank: 7
+    title: 'timeorch: HTTP/3 Race Condition Framework'
+    summary: timeorch is a deterministic HTTP/3 race condition framework that exploits RFC 9218 priorities
+      and QPACK (RFC 9204) to automate Temporal Hijacking and SSRO. It gives pentesters a repeatable way
+      to test HTTP/3 race conditions in authorized engagements.
+    url: https://kitploit.com/en/tools/github/efchatz/timeorch
+    image: https://assets.kitploit.com/production/public/tools/65847/bd9eae408738c3949e2597d7f11a2eaf366495576ef89f5a617dd3f4eace9e11-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - vulnerability research
+    - pentesting
+    - open source
+    rationale: Offensive HTTP/3 race condition framework with concrete automation for authorized testing.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1e595059c2a6
+    cluster_key: condition-framework-http-race-timeorch
+    coverage:
+    - title: timeorch
+      url: https://kitploit.com/en/tools/github/efchatz/timeorch
+      source: KitPloit
+      published: '2026-12-10T11:09:01+00:00'
+    published: '2026-12-10T11:09:01+00:00'
+  - id: 04028ebce0b5
+    rank: 8
+    title: 'MopMonk-DS-1.0-Preview: Offensive-Security LLM Built on DeepSeek V4.1 Flash'
+    summary: MopMonk AI released MopMonk-DS-1.0-Preview, a cybersecurity-specialized LLM built on DeepSeek
+      V4.1 Flash and post-trained for vulnerability discovery, analysis, and exploit development. On ExploitGym
+      it solved 211 of 869 real-world exploit targets (24.3%), a 58% relative improvement over the base
+      model's 15.3%.
+    url: https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgxRrPUd3_nj4LBK9VS6_wWjreHqJAv2Ci80-NpTQZFW4js_QYlT5w-l5BCX7XIlA0SwoVByx71cxXv-7Qf5iGrt1wIdGHpXXpcBMIxETBWpziUzAufKeAVYr5qjmBjuIS76ycn-ZsZu3aYPjqoFhVP0xPe1yY0l5RfUTYC1W-CFXLLW7Esv3Pz0lkkJ8w/s1600/mopmonk_logo_1600x900.webp
+    sources:
+    - Cybersecurity News
+    - KitPloit
+    labels:
+    - LLM tooling
+    - AI
+    - vulnerability research
+    rationale: New offensive-security LLM release with benchmark results, relevant to AI-assisted vulnerability
+      research.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 04028ebce0b5
+    cluster_key: built-deepseek-flash-llm-mopmonk-offensive-preview-security
+    coverage:
+    - title: MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek’s Exploit Capabilities by Nearly
+        60%
+      url: https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit
+      source: Cybersecurity News
+      published: '2026-12-10T15:16:09+00:00'
+    - title: MopMonk-DS-1.0-Preview
+      url: https://kitploit.com/en/tools/github/mopmonkai/mopmonk-ds-1.0-preview
+      source: KitPloit
+      published: '2026-12-10T16:09:31+00:00'
+    published: '2026-12-10T15:16:09+00:00'
+  supply_chain:
+  - id: 91d9aacc0c4d
+    rank: 1
+    title: OpenJS and Eclipse Foundations Warn Over Unauthorized Sorona Bug Bounty Programs
+    summary: The OpenJS Foundation and Eclipse Foundation warned about Sorona, a bug bounty platform soliciting
+      vulnerability reports across hundreds of open source projects whose maintainers have not authorized
+      its programs. Sorona offers cash rewards and claims to handle triage and coordinated disclosure,
+      but its submission terms grant broad rights. Researchers should submit findings only through each
+      project's official disclosure channels.
+    url: https://socket.dev/blog/sorona-bug-bounty
+    image: https://cdn.sanity.io/images/cgdhsj6q/production/1669c5f2e1b84a27c6db70e8f4e55f3c43bd8897-1672x941.png?w=1000&q=95&fit=max&auto=format
+    sources:
+    - Socket Threat Intel
+    labels:
+    - open source
+    - supply-chain
+    - vulnerability research
+    rationale: Unauthorized bug bounty solicitation across OSS projects threatens coordinated disclosure
+      and maintainer control, a concrete open-source supply-chain governance issue.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 91d9aacc0c4d
+    cluster_key: and-bounty-bug-eclipse-foundations-openjs-over-programs-sorona-unauthorized-warn
+    coverage:
+    - title: Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs
+      url: https://socket.dev/blog/sorona-bug-bounty
+      source: Socket Threat Intel
+      published: '2026-12-10T05:27:31+00:00'
+    published: '2026-12-10T05:27:31+00:00'
+  - id: 0e72edb98722
+    rank: 2
+    title: SLSA Project Deprecates slsa-github-generator and slsa-verifier
+    summary: The SLSA project is deprecating slsa-github-generator and slsa-verifier, both marked as no
+      longer actively maintained since August 2026, and is introducing next-generation tooling. Projects
+      currently relying on these tools should plan migration so build integrity and provenance verification
+      do not depend on unmaintained components.
+    url: https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier
+    image: https://openssf.org/wp-content/uploads/2026/12/OpenSSF-Blog-Graphics-70.png
+    sources:
+    - OpenSSF
+    labels:
+    - Software Supply Chain
+    - open source
+    - security tools
+    - CI/CD
+    rationale: 'Directly relevant to software supply chain integrity: official deprecation of widely used
+      SLSA tooling with migration guidance for projects and CI/CD pipelines.'
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0e72edb98722
+    cluster_key: and-deprecates-generator-github-project-slsa-slsa-slsa-verifier
+    coverage:
+    - title: 'The Next Chapter: What comes after slsa-github-generator and slsa-verifier'
+      url: https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier
+      source: OpenSSF
+      published: '2026-12-09T21:59:15+00:00'
+    published: '2026-12-09T21:59:15+00:00'
+    is_carryover: true
+  - id: b24d5575c99f
+    rank: 3
+    title: npm Adds Batch Approval for Staged Packages
+    summary: GitHub is rolling out batch approvals for npm staged publishing, letting maintainers approve
+      up to 100 package versions with a single two-factor authentication challenge. The feature strengthens
+      the security checkpoint between package upload and public release, though maintainers of large JavaScript
+      monorepos such as Babel have reported limitations.
+    url: https://socket.dev/blog/npm-batch-approval
+    image: https://cdn.sanity.io/images/cgdhsj6q/production/0683903a0ca16f069df26290d20d9c6902eaacf5-1672x941.png?w=1000&q=95&fit=max&auto=format
+    sources:
+    - Socket Threat Intel
+    labels:
+    - Software Supply Chain
+    - npm
+    - open source
+    - security tools
+    rationale: 'Registry-level supply chain hardening: staged publishing with batch approval gives npm
+      maintainers a concrete security control for controlling package release.'
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b24d5575c99f
+    cluster_key: adds-approval-batch-for-npm-packages-staged
+    coverage:
+    - title: npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits
+      url: https://socket.dev/blog/npm-batch-approval
+      source: Socket Threat Intel
+      published: '2026-12-09T17:40:49+00:00'
+    published: '2026-12-09T17:40:49+00:00'
+    is_carryover: true
+  threats:
+  - id: bc9306ea8618
+    rank: 1
+    title: Exposed Ransomware Server Reveals 238 Compromised FortiGate Firewalls
+    summary: An exposed ransomware staging server revealed a threat actor's compromise of 238 Fortinet
+      FortiGate firewalls across 27 countries. The operation stole credentials and used them to breach
+      corporate networks in ransomware attacks; the exposed infrastructure also shows ransomware affiliates
+      using AI agents to execute intrusions.
+    url: https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls
+    image: https://www.bleepstatic.com/content/hl-images/2024/12/10/hacker-box.jpg
+    sources:
+    - BleepingComputer
+    - MorningStar Security
+    labels:
+    - ransomware
+    - Firewall
+    - DFIR
+    - threat intelligence
+    rationale: Exposed attacker infrastructure gives defenders concrete visibility into how a ransomware
+      operation compromises FortiGate firewalls at scale.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bc9306ea8618
+    cluster_key: 238-compromised-exposed-firewalls-fortigate-ransomware-reveals-server
+    coverage:
+    - title: Exposed ransomware server reveals 238 compromised FortiGate firewalls
+      url: https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls
+      source: BleepingComputer
+      published: '2026-12-10T23:15:51+00:00'
+    - title: Exposed Infrastructure Reveals How Ransomware Affiliates Used AI Agents to Execute Intrusions
+      url: https://morningstarsecurity.com/item/7596011/exposed-infrastructure-reveals-how-ransomware-affiliates-used-ai-agents-to-execute-intrusions
+      source: MorningStar Security
+      published: '2026-12-11T00:35:48.884479+00:00'
+    published: '2026-12-10T23:15:51+00:00'
+  - id: f6cae1a247d3
+    rank: 2
+    title: AI-Assisted Attacks Hit Unemployment Systems in at Least 17 US States
+    summary: Cyberattacks leveraging AI have hit unemployment systems in at least 17 US states, with at
+      least seven portals still offline. Texas and Maryland confirmed cyber incidents behind outages,
+      and the US Labor Department has opened a criminal probe after reports of hijacked claimant accounts.
+    url: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says
+    image: https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg
+    sources:
+    - SecurityWeek
+    - Malwarebytes
+    - CyberScoop
+    - BleepingComputer
+    - DataBreaches.net
+    labels:
+    - government
+    - AI
+    - account takeover
+    - incident response
+    rationale: Broad, ongoing attacks against state unemployment systems with confirmed cyber incidents
+      and a criminal probe.
+    is_update: true
+    supersedes: 9484dadff002
+    what_changed: Scope expands to at least 17 states with at least 7 portals offline; Texas and Maryland
+      confirm cyber incidents; US Labor Department opens criminal probe.
+    cluster: 9484dadff002
+    cluster_key: assisted-attacks-hit-least-states-systems-unemployment
+    coverage:
+    - title: AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source
+        Says
+      url: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says
+      source: SecurityWeek
+      published: '2026-12-10T12:29:25+00:00'
+    - title: Cyberattacks hit unemployment systems in at least 17 US states
+      url: https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states
+      source: Malwarebytes
+      published: '2026-12-10T19:17:17+00:00'
+    - title: At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI
+      url: https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai
+      source: CyberScoop
+      published: '2026-12-10T18:59:49+00:00'
+    - title: Texas, Maryland confirm cyber incidents as unemployment sites go dark
+      url: https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark
+      source: BleepingComputer
+      published: '2026-12-10T08:01:11+00:00'
+    - title: Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports
+        say
+      url: https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say
+      source: DataBreaches.net
+      published: '2026-12-10T01:58:14+00:00'
+    published: '2026-12-10T12:29:25+00:00'
+  - id: 6b0148c2d921
+    rank: 3
+    title: Attackers Target Ivanti ITSM Within a Day of Critical Patch Release
+    summary: Threat actors are attempting to exploit Ivanti ITSM a day after patches were released for
+      critical flaws including a CVSS 10.0 pre-auth RCE. Previdian honeypot telemetry observed crafted
+      HTTP POST requests targeting ITSM with a JSON-based .NET payload.
+    url: https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s1600/ivanti-hackers.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - active exploitation
+    - remote code execution
+    - vulnerability
+    rationale: Honeypot evidence of attackers moving on a critical ITSM flaw within 24 hours of patching.
+    is_update: true
+    supersedes: e4156f320dc4
+    what_changed: Threat actors observed attempting to exploit Ivanti ITSM within a day of patch release,
+      per Previdian honeypot telemetry.
+    cluster: e4156f320dc4
+    cluster_key: attackers-critical-day-itsm-ivanti-patch-release-target-within
+    coverage:
+    - title: Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw
+      url: https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html
+      source: The Hacker News
+      published: '2026-12-10T06:41:22+00:00'
+    published: '2026-12-10T06:41:22+00:00'
+  - id: 2d7556d5248f
+    rank: 4
+    title: Turntag ICS Malware Campaign Hit More Than 2,000 Industrial Controllers
+    summary: New analysis of Turntag, the 10th known ICS malware family, shows the campaign hit more than
+      2,000 industrial controllers worldwide, including Rockwell CompactLogix and ControlLogix PLCs. The
+      malware manipulates controller values in water and other critical infrastructure.
+    url: https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs
+    image: https://www.securityweek.com/wp-content/uploads/2026/12/ICS-malware.jpg
+    sources:
+    - SecurityWeek
+    - BleepingComputer
+    labels:
+    - critical infrastructure
+    - Water
+    - malware analysis
+    - active exploitation
+    rationale: ICS malware scope significantly widened to thousands of controllers, raising critical infrastructure
+      risk.
+    is_update: true
+    supersedes: e797362f2b04
+    what_changed: New reporting says the Turntag campaign targeted more than 2,000 industrial controllers
+      worldwide, significantly widening the scope beyond the initially reported water utility attacks.
+    cluster: caf3c6c96df0
+    cluster_key: 000-campaign-controllers-hit-ics-industrial-malware-more-than-turntag
+    coverage:
+    - title: 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs
+      url: https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs
+      source: SecurityWeek
+      published: '2026-12-10T12:14:25+00:00'
+    - title: New TurnTag ICS malware changed settings in attacks on water utilities
+      url: https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities
+      source: BleepingComputer
+      published: '2026-12-10T21:38:10+00:00'
+    published: '2026-12-10T12:14:25+00:00'
+  - id: 435b5be810c8
+    rank: 5
+    title: PLUME CASTLE Espionage Campaign Deploys FLASHHILL Bootkit and COLDSTART Framework
+    summary: Google Threat Intelligence and Mandiant detail PLUME CASTLE (formerly UNC6851), a suspected
+      PRC-nexus espionage cluster. Over months-long intrusions, it moved from edge appliances to fileless
+      Windows residency using the FLASHHILL bootkit and COLDSTART memory-only framework.
+    url: https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework
+    image: https://storage.googleapis.com/gweb-cloudblog-publish/images/03_ThreatIntelligenceWebsiteBannerIdeas_BA.max-2600x2600.png
+    sources:
+    - Google Threat Intelligence (Mandiant)
+    labels:
+    - espionage
+    - malware analysis
+    - threat intelligence
+    - Windows Malware
+    rationale: Detailed nation-state espionage campaign with novel bootkit and fileless techniques.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 435b5be810c8
+    cluster_key: and-bootkit-campaign-castle-coldstart-deploys-espionage-flashhill-framework-plume
+    coverage:
+    - title: 'From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit
+        and COLDSTART Memory-Only Framework'
+      url: https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework
+      source: Google Threat Intelligence (Mandiant)
+      published: '2026-12-10T10:00:00+00:00'
+    published: '2026-12-10T10:00:00+00:00'
+  - id: e0dcf14a4eb9
+    rank: 6
+    title: Novel Paragon Spyware Strain Found on Thai Opposition Politician's Phone
+    summary: Researchers found a novel Paragon spyware strain on the phone of Thai opposition politician
+      Natthaphong Ruengpanyawut. The new variant enables unique 'persistent' snooping, according to the
+      researchers.
+    url: https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand
+    image: http://cms.therecord.media/uploads/iphone_1_5b8ae2e305.jpg
+    sources:
+    - The Record
+    labels:
+    - espionage
+    - malware analysis
+    - threat intelligence
+    rationale: Novel commercial spyware variant with persistent snooping on a political target.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e0dcf14a4eb9
+    cluster_key: found-novel-opposition-paragon-phone-politician-spyware-strain-thai
+    coverage:
+    - title: Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping
+      url: https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand
+      source: The Record
+      published: '2026-12-10T22:01:00+00:00'
+    published: '2026-12-10T22:01:00+00:00'
+  vulnerabilities:
+  - id: 0b295eed25e1
+    rank: 1
+    title: Cisco Warns of Exploited Secure Email Gateway Zero-Day Allowing Root Access (CVE-2026-131530)
+    summary: Cisco says attackers are exploiting CVE-2026-131530, a zero-day in the Secure Email Gateway's
+      AsyncOS Anti-Spam engine, to run commands with root privileges by sending a crafted email. The fix
+      is included in an Anti-Spam engine/AsyncOS update; no workaround is available.
+    url: https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks
+    image: https://www.bleepstatic.com/content/hl-images/2026/10/29/Cisco_headpic.jpg
+    sources:
+    - BleepingComputer
+    - Cybersecurity News
+    - Help Net Security
+    - SecurityWeek
+    - The Hacker News
+    - CyberScoop
+    - SANS Internet Storm Center
+    - CISA
+    - Palo Alto Unit 42
+    - Securelist
+    - Infosecurity Magazine
+    - Huntress
+    - Cisco Talos
+    - Dark Reading
+    - CISA KEV
+    - nlcyber.com
+    labels:
+    - Cisco
+    - zero-day
+    - exploited in the wild
+    - remote code execution
+    rationale: Exploited zero-day in Cisco Secure Email Gateway with root-level code execution and a fix
+      available.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0b295eed25e1
+    cluster_key: access-allowing-cisco-cve-day-email-exploited-gateway-root-secure-warns-zero
+    coverage:
+    - title: Cisco warns of new Secure Email Gateway zero-day exploited in attacks
+      url: https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks
+      source: BleepingComputer
+      published: '2026-12-10T09:44:22+00:00'
+    - title: Cisco Warns Hackers Are Exploiting Critical Email Gateway Flaw to Gain Root Access Without
+        Login
+      url: https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited
+      source: Cybersecurity News
+      published: '2026-12-10T13:30:25+00:00'
+    - title: Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)
+      url: https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation
+      source: Help Net Security
+      published: '2026-12-10T10:33:53+00:00'
+    - title: Cisco Warns of Another Exploited Secure Email Gateway Vulnerability
+      url: https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability
+      source: SecurityWeek
+      published: '2026-12-10T07:40:54+00:00'
+    - title: Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access
+      url: https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html
+      source: The Hacker News
+      published: '2026-12-10T06:20:08+00:00'
+    - title: Microsoft releases emergency patch for new IIS zero-day exploited in attacks
+      url: https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks
+      source: BleepingComputer
+      published: '2026-12-10T20:18:19+00:00'
+    - title: Microsoft issues an emergency IIS patch two days after Patch Tuesday
+      url: https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519
+      source: CyberScoop
+      published: '2026-12-10T22:50:49+00:00'
+    - title: 'NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)'
+      url: https://isc.sans.edu/diary/rss/33600
+      source: SANS Internet Storm Center
+      published: '2026-12-10T20:25:34+00:00'
+    - title: CISA Adds Four Known Exploited Vulnerabilities to Catalog
+      url: https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog
+      source: CISA
+      published: '2026-12-10T12:00:00+00:00'
+    - title: Exploitation of NemesIIS .NET Framework Flaw Surges
+      url: https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges
+      source: SecurityWeek
+      published: '2026-12-10T15:31:31+00:00'
+    - title: NemesiIIS Malware Upload, (Thu, Dec 10th)
+      url: https://isc.sans.edu/diary/rss/33602
+      source: SANS Internet Storm Center
+      published: '2026-12-11T00:04:25+00:00'
+    - title: 'NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited'
+      url: https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748
+      source: Palo Alto Unit 42
+      published: '2026-12-10T18:07:29+00:00'
+    - title: Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts
+      url: https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
+      source: The Hacker News
+      published: '2026-12-10T14:00:57+00:00'
+    - title: Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)
+      url: https://securelist.com/tr/cve-2026-142748-nemesiis/122238
+      source: Securelist
+      published: '2026-12-10T14:00:31+00:00'
+    - title: Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)
+      url: https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation
+      source: Help Net Security
+      published: '2026-12-10T12:24:19+00:00'
+    - title: Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching
+      url: https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching
+      source: CISA
+      published: '2026-12-10T12:00:00+00:00'
+    - title: NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse
+      url: https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis
+      source: Infosecurity Magazine
+      published: '2026-12-10T10:00:00+00:00'
+    - title: Critical NemesIIS Microsoft flaw now widely exploited in attacks
+      url: https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks
+      source: BleepingComputer
+      published: '2026-12-10T07:35:31+00:00'
+    - title: Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET
+      url: https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+      source: Huntress
+      published: '2026-12-10T04:00:00+00:00'
+    - title: CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)
+      url: https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation
+      source: Cisco Talos
+      published: '2026-12-10T00:22:19+00:00'
+    - title: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation
+      url: https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
+      source: Dark Reading
+      published: '2026-12-09T22:52:05+00:00'
+    - title: 'NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability'
+      url: https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited
+      source: CyberScoop
+      published: '2026-12-09T21:04:30+00:00'
+    - title: Fortinet warns of critical FortiManager flaw exploited in attacks
+      url: https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks
+      source: BleepingComputer
+      published: '2026-12-10T17:14:11+00:00'
+    - title: Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
+      url: https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+      source: The Hacker News
+      published: '2026-12-10T18:44:25+00:00'
+    - title: Fortinet, F5 and Palo Alto Networks confirm attacks on their products
+      url: https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed
+      source: Help Net Security
+      published: '2026-12-10T14:50:46+00:00'
+    - title: 'CISA adds CVE-2026-147577 to Known Exploited Vulnerabilities: Fortinet FortiAnalyzer and
+        FortiManager Improper Authentication Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-147577
+      source: CISA KEV
+      published: '2026-12-10T12:00:00+00:00'
+    - title: Fortinet Warns of Exploited FortiManager Vulnerability
+      url: https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability
+      source: SecurityWeek
+      published: '2026-12-10T11:32:54+00:00'
+    - title: 35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks
+      url: https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day
+      source: Cybersecurity News
+      published: '2026-12-10T09:12:08+00:00'
+    - title: Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+      url: https://www.nlcyber.com/all/news/85a16f76-0f68-4ba2-94c6-b5f051f659b3
+      source: nlcyber.com
+      published: '2026-12-10T22:00:00+00:00'
+    - title: H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication
+      url: https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw
+      source: Cybersecurity News
+      published: '2026-12-10T16:09:47+00:00'
+    - title: Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass
+      url: https://cybersecuritynews.com/apache-http-server-discloses-14-flaws
+      source: Cybersecurity News
+      published: '2026-12-10T10:34:12+00:00'
+    - title: Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups
+      url: https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html
+      source: The Hacker News
+      published: '2026-12-10T07:27:01+00:00'
+    - title: F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
+      url: https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+      source: The Hacker News
+      published: '2026-12-10T06:25:53+00:00'
+    - title: F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities
+      url: https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities
+      source: SecurityWeek
+      published: '2026-12-10T10:47:11+00:00'
+    - title: F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability
+      url: https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability
+      source: Cybersecurity News
+      published: '2026-12-10T07:15:37+00:00'
+    - title: Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV
+      url: https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev
+      source: SecurityWeek
+      published: '2026-12-10T14:28:05+00:00'
+    published: '2026-12-10T09:44:22+00:00'
+  - id: 71b2315cab19
+    rank: 2
+    title: CISA Adds Actively Exploited Linux Kernel Race Condition to KEV (CVE-2026-52910)
+    summary: CISA added CVE-2026-52910, a Linux kernel race condition that can lead to arbitrary code
+      execution with root privileges and has been targeted in LLM-assisted attacks, to its Known Exploited
+      Vulnerabilities catalog. Prioritize patching affected Linux systems.
+    url: https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev
+    image: https://www.securityweek.com/wp-content/uploads/2026/05/Linux-vulnerability-malware.jpeg
+    sources:
+    - SecurityWeek
+    labels:
+    - CISA KEV
+    - Linux kernel
+    - privilege escalation
+    rationale: CISA KEV addition for an actively exploited Linux kernel root flaw.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 71b2315cab19
+    cluster_key: 2026-52910-actively-adds-cisa-condition-cve-exploited-kernel-kev-linux-race
+    coverage:
+    - title: Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV
+      url: https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev
+      source: SecurityWeek
+      published: '2026-12-10T14:28:05+00:00'
+    published: '2026-12-10T14:28:05+00:00'
+  - id: 677e3a806671
+    rank: 3
+    title: Unpatched Code-Execution Flaws Found in orjson, Python Library With 238M Monthly Downloads
+    summary: Trail of Bits and OpenAI disclosed unpatched code-execution flaws in orjson, a Python JSON
+      library with about 238 million monthly downloads. Attacker-influenced JSON can let attackers execute
+      code or change what applications read from parsed data. No fixed release exists, so avoid parsing
+      untrusted JSON with orjson until a fix ships.
+    url: https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - open source
+    - pypi
+    - remote code execution
+    - vulnerability research
+    rationale: Unpatched code-execution flaws in a hugely popular Python library with no fix yet.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 677e3a806671
+    cluster_key: 238m-code-downloads-execution-flaws-found-library-monthly-orjson-python-unpatched-with
+    coverage:
+    - title: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws
+      url: https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
+      source: The Hacker News
+      published: '2026-12-10T17:43:18+00:00'
+    published: '2026-12-10T17:43:18+00:00'
+  - id: c02db5a30e5f
+    rank: 4
+    title: Two Linux TCP/IP Bugs Let Low-Privilege Users Gain Root Without a User Namespace
+    summary: Researcher Hyunwoo Kim reported two Linux kernel TCP/IP flaws that let an unprivileged local
+      user gain root without a user namespace. Fixes are already in the main Linux branches; no exploitation
+      has been reported, but patch once distro updates are available.
+    url: https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWVvLpsfydgORklRIRCpnn7a-kpcia3-9Gj4gYqiQMeBAfnQLwiweNjPWG7-4KQJIH1AUbbhzeG80umPBHb05hZUgO7c5wjDadlc1SL2zLbP5Ul0jaSuPn25dvzd0i_aWosv-Z2nUT5e2xALVY4gyRab_kPTl9xtDja57yWQOULtjJtDEAot6yf3jW61A/s1600/linux-tcp-flaws.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - Linux kernel
+    - privilege escalation
+    - vulnerability research
+    rationale: Local root in Linux kernel without user namespace; fixes already upstream.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c02db5a30e5f
+    cluster_key: bugs-gain-let-linux-low-privilege-root-tcp-two-user-users-without
+    coverage:
+    - title: Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace
+      url: https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
+      source: The Hacker News
+      published: '2026-12-10T16:23:21+00:00'
+    published: '2026-12-10T16:23:21+00:00'
