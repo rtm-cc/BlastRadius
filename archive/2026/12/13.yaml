@@ -1,0 +1,922 @@
+date: '2026-12-13'
+updated_at: '2026-12-13T02:04:32+00:00'
+topics:
+  ai_security:
+  - id: 92953a77463d
+    rank: 1
+    title: Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access
+    summary: A new report describes an intrusion in which attackers' AI agents discovered a previously
+      unknown zero-day in medical-imaging software and exploited it to gain root access on affected systems.
+      The case is a concrete, real-world example of AI agents being used end-to-end in offensive operations
+      — from vulnerability discovery to full system compromise.
+    url: https://www.morningstarsecurity.com/item/9651187/attackers-ai-agents-found-a-zero-day-in-medical-imaging-software-and-gained-root-access
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEIG6Wgi3wGQXrsdGKEf4ORPFjHVGpRkoSUPraOJfKhGmB0vYFojLq2mCuOP3a71_XpNZusvn45ZDa1J3a7eQ0WE3XJY0FGunHVWB1yHBluJT5vSDCmzkhaFGiHjeKbnoah6noyZ3mNInS-mjJK1Gfcf7jT3A60ZYR_eknSgt_sEa6MNGM-DA5-aLXMbZ5/s1600/medical-ai.jpg
+    sources:
+    - MorningStar Security
+    labels:
+    - AI agents
+    - zero-day
+    - targeted attacks
+    rationale: Demonstrated real-world use of attackers' AI agents to find and exploit a zero-day in medical-imaging
+      software, with root access achieved. Not previously published; fits AI Security's requirement for
+      real AI attack cases rather than speculation.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 92953a77463d
+    cluster_key: access-agents-and-attackers-day-found-gained-imaging-medical-root-software-zero
+    coverage:
+    - title: Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access
+      url: https://www.morningstarsecurity.com/item/9651187/attackers-ai-agents-found-a-zero-day-in-medical-imaging-software-and-gained-root-access
+      source: MorningStar Security
+      published: '2026-12-13T01:58:28.007998+00:00'
+    published: '2026-12-13T01:58:28.007998+00:00'
+  - id: fff82fa64ed6
+    rank: 2
+    title: Elite Hackers Say Unreleased OpenAI and Anthropic Models Help Them Break Apple and Java Software
+    summary: Elite security researchers say early, unreleased models from OpenAI and Anthropic — shared
+      with vulnerability-research startup Calif — are already helping them find and exploit flaws in widely
+      used software such as Apple platforms and Java. The reporting shows frontier AI models being applied
+      to real vulnerability discovery before their public release.
+    url: https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFV0NHRyMXFGc3l6S1JhNmZYNEJncnl2V190Z2FXeXB0algxQTdyNHllRzlFTWFxT2lzVERUZmlKd1NEY1hQVTR5ck5qNnplN0FiREFYVGVUblVxUzA3X3VsQVYyVVE2ZjVqSG9DQ2pWdHZhMlE0QzhoUzZ4STZKdVdqWjNWbVZvcWtpQlZ1Q1Y
+    image: ''
+    sources:
+    - Business Insider
+    - Startup Fortune
+    - BigGo Finance
+    labels:
+    - AI security research
+    - vulnerability research
+    rationale: New reporting on unreleased frontier AI models being used by elite researchers to break
+      Apple and Java software — concrete AI-assisted vulnerability research with results, distinct from
+      model-release announcements.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fff82fa64ed6
+    cluster_key: and-anthropic-apple-break-elite-hackers-help-models-openai-say-them-unreleased
+    coverage:
+    - title: Elite hackers share how they use unreleased AI models to crack the software you rely on
+      url: https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFV0NHRyMXFGc3l6S1JhNmZYNEJncnl2V190Z2FXeXB0algxQTdyNHllRzlFTWFxT2lzVERUZmlKd1NEY1hQVTR5ck5qNnplN0FiREFYVGVUblVxUzA3X3VsQVYyVVE2ZjVqSG9DQ2pWdHZhMlE0QzhoUzZ4STZKdVdqWjNWbVZvcWtpQlZ1Q1Y
+      source: Business Insider
+      published: '2026-12-12T10:00:00+00:00'
+    - title: Elite hackers say unreleased OpenAI and Anthropic models now help them break Apple and Java
+        software
+      url: https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2ViMlVvQnEwNHJJR2MtdGt3aGFHbjc4clJhUHFDY3B6SFdRZU41UUpuZi1adGswb3JfNXAyWERHMEh2ZUZzM19sNVpyb0x0VmR3WW4yQUNNclJCTUNhbzFLTkl6T0tDZ1Nzd21tWmNvaGRlQWFlWndTT2FUWXhrOGM3czEyRE11QldHVEVuelFMSTl2azVydTdmaThlQkNuUjFsZncxZDJ1a0prd2hYLWhBa2pRemx6ejUwYWtjUnpLQzJ4c3Q4
+      source: Startup Fortune
+      published: '2026-12-12T15:27:29+00:00'
+    - title: OpenAI and Anthropic Hand Early AI Models to Calif, a Startup That Breaks iPhones and Macs
+      url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1RYW9ZeG1nSVozNlgtUEo4SlhoSG5wazE4bllmMWswTkVlVGVZYmVoR2dXQlRUNlYxTWR5emx1b0kzMjN3WWI0eXhJSWUxWGFFVkxQLUdBdk5HaEpxUlJweUR6bllZQk43bGJjZVFHeXpnWVJXZnc
+      source: BigGo Finance
+      published: '2026-12-12T10:55:00+00:00'
+    published: '2026-12-12T10:00:00+00:00'
+  - id: 480f871b1664
+    rank: 3
+    title: AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million
+    summary: GitHub has paid out more than $967,000 in bug bounty rewards since the start of 2026, with
+      AI-assisted vulnerability hunting playing a growing role in the program. The milestone illustrates
+      how AI tools are accelerating vulnerability discovery and reshaping bug bounty economics.
+    url: https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million
+    image: https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg
+    sources:
+    - SecurityWeek
+    - Howl.Link
+    labels:
+    - AI security research
+    - vulnerability research
+    rationale: Concrete signal of AI-assisted vulnerability research producing measurable results in GitHub's
+      bug bounty program. Not previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 480f871b1664
+    cluster_key: assisted-bounty-bug-github-hunting-million-near-payouts-pushes
+    coverage:
+    - title: AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million
+      url: https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million
+      source: SecurityWeek
+      published: '2026-12-12T10:06:50+00:00'
+    - title: AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million
+      url: https://news.google.com/rss/articles/CBMingFBVV95cUxQeTRrVk1IQlh3T2dzRVNsRklreHlCRDd1RFhGdkF6ZU9QZlZJWlpmUkFvaHl6V1VjNVpRUFVGemQ0cWtqaHRPRTdmR1NneTZTWF9EbkYwcHFFYzQ1LWVWMmtQQTliX2g0cDJfbnRNZEhDakxXRUloQlhKd3hRb0t0OFFSbENWOW9XT3RFWEtEQjZqdWYzT0pPQm51QWQ2d9IBowFBVV95cUxPMXgzNkpHUktJaGRXZmlLdmp3MUt3T1Z5WENjOGtvTXlmMFcySDhaSUx2UV9GUGFEbGRNRGhGaklpTzQxb0NQLTdwV0MzNnhZek9xSXJLZ1hJX2ZUQ0hsOW16dTRBWGQzRzZESDBIMWVva04zZ1RSaU4zNHQtZDZHN1k0VXVLbEtSWjNKcEhwbmpaRENHbXNnWktLRm5JdlU5bk5R
+      source: SecurityWeek
+      published: '2026-12-12T10:06:50+00:00'
+    - title: AI Accelerates Bug Discovery As Security Programs Rethink Impact Rewards + Video - Undercode
+        Testing
+      url: https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTYklES25WN2tESnNZVG5HSjRtVGZ2dnhSRVRQSkpaYW5vYUlzcmo3a09DV2ZPV2lGdXlz
+      source: Howl.Link
+      published: '2026-12-12T21:48:00+00:00'
+    published: '2026-12-12T10:06:50+00:00'
+  breaches:
+  - id: 589a46e0fe26
+    rank: 1
+    title: Ryanair Data Breach at Payment Provider APEXX Impacts 500,000 Passengers
+    summary: Ryanair confirmed on December 11 that a breach at third-party payment provider APEXX exposed
+      personal information belonging to about 500,000 passengers, including names, contact details and
+      booking reference numbers. The airline said no payment information was accessed and the breach occurred
+      within APEXX's systems, not Ryanair's own IT environment. Ryanair is notifying affected passengers
+      and taking steps to protect bookings from unauthorized access.
+    url: https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/11/ryanair-header.jpg
+    sources:
+    - BleepingComputer
+    - GazeWire
+    - Cybersecurity News
+    - DataBreaches.net
+    labels:
+    - data breach
+    - Third-Party Breach
+    - Breach Notice
+    rationale: Confirmed breach affecting a major airline's 500,000 passengers via a third-party payment
+      provider; covered by multiple candidates.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 589a46e0fe26
+    cluster_key: 000-500-apexx-breach-data-impacts-passengers-payment-provider-ryanair
+    coverage:
+    - title: Ryanair data breach at payment provider impacts 500,000 passengers
+      url: https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers
+      source: BleepingComputer
+      published: '2026-12-11T20:16:48+00:00'
+    - title: Ryanair, Jet2, Wizz Air Data Breaches Hit 575k+ Passengers — GazeWire
+      url: https://gazewire.com/technology-innovation/cybersecurity/three-european-budget-airlines-disclose-data-breaches-affecting-over-575-000-customers
+      source: GazeWire
+      published: '2026-12-12T12:12:49+00:00'
+    - title: Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers
+      url: https://cybersecuritynews.com/ryanair-confirms-data-breach
+      source: Cybersecurity News
+      published: '2026-12-12T04:32:40+00:00'
+    - title: Data breach impacts 500k customers – Ryanair
+      url: https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair
+      source: DataBreaches.net
+      published: '2026-12-12T02:13:15+00:00'
+    - title: Deloitte Confirms Data Breach Exposing US Employee Payroll Records
+      url: https://cybersecuritynews.com/deloitte-confirms-data-breach
+      source: Cybersecurity News
+      published: '2026-12-12T03:42:18+00:00'
+    published: '2026-12-11T20:16:48+00:00'
+  - id: 21ebe64cc6da
+    rank: 2
+    title: HashiCorp Confirms HCP Terraform Breach Affected Customers; Service Remains Offline
+    summary: HashiCorp confirmed that the HCP Terraform breach affected a 'small subset' of customers
+      and said it has notified them directly. The hosted Terraform service has been offline since Wednesday
+      after unauthorized access was detected, and the incident page still listed a full outage with no
+      restoration date.
+    url: https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - data breach
+    - cloud security
+    - incident response
+    rationale: 'Material update to the previously reported HCP Terraform breach: HashiCorp now confirms
+      customer impact and says the service remains offline.'
+    is_update: true
+    supersedes: 9f97dbfbf1d6
+    what_changed: HashiCorp now confirms the breach impacted customers, says a 'small subset' was affected
+      and has notified them directly; HCP Terraform remains offline with no restoration date.
+    cluster: 0b436b86ec1c
+    cluster_key: affected-breach-confirms-customers-hashicorp-hcp-offline-remains-service-terraform
+    coverage:
+    - title: HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+      url: https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+      source: The Hacker News
+      published: '2026-12-12T10:53:27+00:00'
+    published: '2026-12-12T10:53:27+00:00'
+  - id: 86880a64c741
+    rank: 3
+    title: Fnatic Data Breach Exposes 269,727 Accounts, Added to Have I Been Pwned
+    summary: Have I Been Pwned added a December 2026 breach of esports organization Fnatic exposing about
+      269,727 unique email addresses. The stolen data also includes usernames, countries, dates of birth,
+      linked social media profiles, membership purchases and, for some accounts, hashed passwords. Fnatic
+      confirmed the exposure and attributed the breach to a 'sophisticated, AI-assisted cyber attack'.
+    url: https://haveibeenpwned.com/Breach/Fnatic
+    image: https://haveibeenpwned.com/Images/OG/Fnatic
+    sources:
+    - Have I Been Pwned
+    labels:
+    - data breach
+    - AI cybercrime
+    - Credential Theft
+    rationale: New breach of an esports organization with 270k accounts, added to Have I Been Pwned.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 86880a64c741
+    cluster_key: 269-727-accounts-added-been-breach-data-exposes-fnatic-have-pwned
+    coverage:
+    - title: Fnatic - 269,727 breached accounts
+      url: https://haveibeenpwned.com/Breach/Fnatic
+      source: Have I Been Pwned
+      published: '2026-12-12T15:59:56+00:00'
+    published: '2026-12-12T15:59:56+00:00'
+  - id: bad85f1383bd
+    rank: 4
+    title: EVE Online Developer Discloses Data Breach Linking Players' Characters to Real-World Identities
+    summary: Fenris Creations, the Icelandic studio behind EVE Online, disclosed a data breach affecting
+      players that could allow the threat actor to link in-game characters to real-world identities. The
+      studio is warning players, but has not disclosed how many accounts were affected or the full scope
+      of data exposed.
+    url: https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - data breach
+    - Privacy
+    rationale: Confirmed breach at a major game studio with identity-linkage implications for players.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bad85f1383bd
+    cluster_key: breach-characters-data-developer-discloses-eve-identities-linking-online-players-real-world
+    coverage:
+    - title: EVE Online data breach exposes players' real-world identities
+      url: https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities
+      source: BleepingComputer
+      published: '2026-12-12T17:50:56+00:00'
+    published: '2026-12-12T17:50:56+00:00'
+  - id: 2e45ad5b8e9d
+    rank: 5
+    title: Suspect 'Kazu' Arrested in Morocco Over ManageMyHealth Ransomware Attack
+    summary: Moroccan authorities arrested a person known as 'Kazu' suspected of operating the ransomware
+      group behind last year's ManageMyHealth cyberattack, the UK's largest health data breach. The December
+      2025 attack affected approximately 99,416 current and former patients and involved the alleged theft
+      of sensitive personal information.
+    url: https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - law enforcement
+    - data breach
+    - healthcare
+    - ransomware
+    rationale: Law enforcement development tied to a major confirmed health data breach, with an arrest
+      in the case.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2e45ad5b8e9d
+    cluster_key: arrested-attack-kazu-managemyhealth-morocco-over-ransomware-suspect
+    coverage:
+    - title: “Kazu” arrested in Morocco over ManageMyHealth cyberattack
+      url: https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack
+      source: DataBreaches.net
+      published: '2026-12-12T03:44:54+00:00'
+    published: '2026-12-12T03:44:54+00:00'
+  fraud_phishing:
+  - id: e61bf3dfeb74
+    rank: 1
+    title: DPD Lietuva Smishing Campaign Uses Fake Parcel Delivery Texts to Push Phishing Links
+    summary: A smishing campaign impersonating DPD Lietuva is targeting Lithuanian mobile users with parcel-delivery
+      text messages. The lures claim a package could not be delivered because the house number is missing
+      and urge recipients to open phishing links, according to analysis linking the campaign to broader
+      courier-phishing infrastructure. Recipients should avoid clicking links in unsolicited delivery
+      texts.
+    url: https://mallory.ai/stories/01a257b1-e4e2-7885-b166-7e095a1cd5e2
+    image: https://mallory-core-public-images.s3.us-east-2.amazonaws.com/dpd-lietuva-smishing-campaign-linked-to-broader-courier-phishing-infrastructure.png
+    sources:
+    - Mallory
+    labels:
+    - Smishing
+    - Phishing
+    - social engineering
+    rationale: New smishing campaign impersonating DPD Lietuva with parcel-delivery lures; no matching
+      story in the already published list.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e61bf3dfeb74
+    cluster_key: campaign-delivery-dpd-fake-lietuva-links-parcel-phishing-push-smishing-texts-uses
+    coverage:
+    - title: DPD Lietuva Smishing Campaign Linked to Broader Courier Phishing Infrastructure | Mallory
+      url: https://mallory.ai/stories/01a257b1-e4e2-7885-b166-7e095a1cd5e2
+      source: Mallory
+      published: '2026-12-13T01:58:28.007998+00:00'
+    published: '2026-12-13T01:58:28.007998+00:00'
+  - id: cde7984d8312
+    rank: 2
+    title: Holiday Phishing Targets Palm Beach Businesses With Fake Delivery Notices and Gift Card Requests
+    summary: InfoStream reports a wave of holiday phishing campaigns hitting Palm Beach County inboxes.
+      The lures include fake delivery notices that mimic carriers like UPS or FedEx, claiming a package
+      could not be delivered and prompting users to click a tracking link or open an attachment, and urgent
+      gift card requests that appear to come from an executive or colleague. The messages are timed to
+      the shopping season and are designed to steal credentials, payment data, or trigger fraudulent purchases.
+      Businesses should verify any unexpected delivery or gift card request through a separate channel.
+    url: https://www.infostream.cc/2026/12/holiday-phishing-fake-delivery-notices-and-gift-card-requests
+    image: https://www.infostream.cc/images/blog/infostream-blog-holiday-phishing-fake-delivery-notices-and-gift-card-requests.jpg
+    sources:
+    - InfoStream
+    labels:
+    - phishing
+    - social engineering
+    - Fraud
+    - Email Scam
+    rationale: Concrete campaign with recognizable holiday lures (delivery notices, gift card requests)
+      that could reach many businesses; fits the Fraud & Phishing topic and provides actionable description
+      of the lures.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: cde7984d8312
+    cluster_key: and-beach-businesses-delivery-fake-gift-holiday-notices-palm-phishing-targets-with
+    coverage:
+    - title: Holiday Phishing Scams Hitting Palm Beach Businesses
+      url: https://www.infostream.cc/2026/12/holiday-phishing-fake-delivery-notices-and-gift-card-requests
+      source: InfoStream
+      published: '2026-12-12T00:46:45.422649+00:00'
+    published: '2026-12-12T00:46:45.422649+00:00'
+    is_carryover: true
+  - id: 3bbee37ad806
+    rank: 3
+    title: Phishing Pages in Spanish Pose as Chrome Updates to Push Android Malware
+    summary: DomainTools researchers warn of malicious websites that impersonate Google Chrome update
+      pages, written in Spanish and aimed at users in Latin America. The lure is a pop-up or redirect
+      telling the visitor their Chrome browser is out of date and needs an immediate update; clicking
+      the download button installs Android malware instead of a legitimate update. The pages are designed
+      to look convincing with Chrome branding and a familiar layout. Users should only update Chrome through
+      the official Play Store or Chrome's settings menu, and avoid sideloading APKs from web prompts.
+    url: https://blog.knowbe4.com/alert-phishing-pages-target-spanish-speakers-with-android-malware
+    image: https://blog.knowbe4.com/hubfs/mobile-phone_1200x630_compressed.jpg
+    sources:
+    - KnowBe4 Research
+    labels:
+    - phishing
+    - malware
+    - Android
+    - social engineering
+    rationale: A clear phishing campaign with a convincing fake browser update lure targeting a large
+      Spanish-speaking audience; relevant to personal fraud and social engineering.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3bbee37ad806
+    cluster_key: android-chrome-malware-pages-phishing-pose-push-spanish-updates
+    coverage:
+    - title: 'Alert: Phishing Pages Target Spanish Speakers With Android Malware'
+      url: https://blog.knowbe4.com/alert-phishing-pages-target-spanish-speakers-with-android-malware
+      source: KnowBe4 Research
+      published: '2026-12-11T19:00:00+00:00'
+    published: '2026-12-11T19:00:00+00:00'
+    is_carryover: true
+  policy:
+  - id: dd3cfad7d325
+    rank: 1
+    title: International Police Take Down Chaos Ransomware, Arrest 4
+    summary: German and Ukrainian law enforcement dismantled the Chaos ransomware group's Tor infrastructure
+      and arrested four suspected members, marking the group's second takedown in two years. New reporting
+      adds that authorities seized less money than in the first operation but did arrest members.
+    url: https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    - ThreatCluster
+    labels:
+    - law enforcement
+    - ransomware
+    - takedown
+    - Arrests
+    rationale: Law enforcement takedown and arrests; re-surfaced because reporting adds a detail on the
+      amount seized compared with the first takedown.
+    is_update: true
+    supersedes: fbd2fff136a0
+    what_changed: Reporting adds that authorities seized less money than in the group's first takedown
+      while arresting four members.
+    cluster: fbd2fff136a0
+    cluster_key: arrest-chaos-down-international-police-ransomware-take
+    coverage:
+    - title: International Police Take Down Chaos Ransomware, Arrest 4
+      url: https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4
+      source: Dark Reading
+      published: '2026-12-11T21:13:30+00:00'
+    - title: International Police Take Down Chaos Ransomware, Arrest 4 - ThreatCluster
+      url: https://threatcluster.io/article/international-police-take-down-chaos-ransomware-arrest-4-07997114
+      source: ThreatCluster
+      published: '2026-12-13T01:58:28.007998+00:00'
+    published: '2026-12-11T21:13:30+00:00'
+  - id: 8a8ca8c87822
+    rank: 2
+    title: CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says
+    summary: The DHS Office of Inspector General found that CISA's Continuous Diagnostics and Mitigation
+      program approved and deployed cyber tools to federal agencies without adequate testing. The reporting
+      specifies the program supports 96 federal agencies with asset management, identity management, and
+      network security management tools.
+    url: https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies
+    image: http://cms.therecord.media/uploads/cisa_code_background_cdd6a475aa.jpg
+    sources:
+    - The Record
+    - CyberScoop
+    labels:
+    - CISA
+    - government
+    - Third-Party Risk
+    rationale: Government watchdog finding on federal cyber tooling; re-surfaced because reporting adds
+      the specific agency count and tool categories.
+    is_update: true
+    supersedes: 62f6a688c7eb
+    what_changed: Reporting specifies that the CDM program supports 96 federal agencies and provides asset,
+      identity, and network security management tools.
+    cluster: 62f6a688c7eb
+    cluster_key: 100-agencies-cisa-cyber-deployed-dhs-failed-federal-nearly-test-tools-watchdog
+    coverage:
+    - title: CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says
+      url: https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies
+      source: The Record
+      published: '2026-12-11T21:22:00+00:00'
+    - title: CISA approved cyber tools for agencies without proper testing, watchdog finds
+      url: https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report
+      source: CyberScoop
+      published: '2026-12-11T20:41:17+00:00'
+    published: '2026-12-11T21:22:00+00:00'
+  - id: 93002efa489c
+    rank: 3
+    title: Trump Memo Directs Federal Agencies to Improve Security With AI 'Wherever Possible'
+    summary: President Trump issued a memo directing federal agencies to incorporate AI into security
+      operations 'wherever possible,' reflecting growing pressure to counter AI-enabled threats. The memo
+      is a new policy directive with implications for agency cybersecurity investments.
+    url: https://fedscoop.com/trump-memo-agency-ai-security-threats-si
+    image: https://fedscoop.com/wp-content/uploads/sites/5/2025/10/GettyImages-2225853634.jpg
+    sources:
+    - CyberScoop
+    labels:
+    - AI security
+    - government
+    - policy
+    rationale: New presidential directive that changes how federal agencies must approach security investments.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 93002efa489c
+    cluster_key: agencies-directs-federal-improve-memo-possible-security-trump-wherever-with
+    coverage:
+    - title: Trump memo directs agencies to improve security with AI ‘wherever possible’
+      url: https://fedscoop.com/trump-memo-agency-ai-security-threats-si
+      source: CyberScoop
+      published: '2026-12-11T22:09:35+00:00'
+    published: '2026-12-11T22:09:35+00:00'
+    is_carryover: true
+  security_tools:
+  - id: 14fbc4da6326
+    rank: 1
+    title: ThreatDefence agentic-attack-detections v2.16.0 Adds Detections From Real AWS and Azure Intrusions
+    summary: ThreatDefence released v2.16.0 of its agentic-attack-detections rule set, adding detections
+      derived from real AWS and Azure intrusions, CLPZ coverage, Splunk tuning macros, and OpenSearch
+      decoy support. The open-source rules help defenders spot AI-agent and autonomous offensive framework
+      activity in telemetry.
+    url: https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.16.0
+    image: https://opengraph.githubassets.com/c893bf6ee81c58b7ce66f5ce0ea0dd7d99987018e952c27f56caa32c4fa65b5f/ThreatDefence/agentic-attack-detections/releases/tag/v2.16.0
+    sources:
+    - GitHub
+    - KitPloit
+    labels:
+    - Threat Intel
+    - AI agents
+    - security tools
+    - open source
+    rationale: New open-source detection-engineering release with concrete rule updates; fits Security
+      Tools & Releases and is not a repeat of previously published versions.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 14fbc4da6326
+    cluster_key: adds-agentic-and-attack-aws-azure-detections-detections-from-intrusions-real-threatdefence
+    coverage:
+    - title: 'Release 2.16.0: detections from real AWS and Azure intrusions, CLPZ, Splunk tuning macros,
+        OpenSearch decoys · ThreatDefence/agentic-attack-detections'
+      url: https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.16.0
+      source: GitHub
+      published: '2026-12-13T01:58:28.007998+00:00'
+    - title: egron
+      url: https://kitploit.com/en/tools/github/azzurriii/egron
+      source: KitPloit
+      published: '2026-12-12T15:06:58+00:00'
+    published: '2026-12-13T01:58:28.007998+00:00'
+  - id: fbbdb1d21e76
+    rank: 2
+    title: 'ieye: Self-Hosted AI Agent Platform for Auditing Repository Diffs'
+    summary: ieye is a self-hosted AI agent platform that audits repository diffs for security issues,
+      secrets, and unsafe patterns, and can run code review, issue triage, and repository posture checks
+      using your own LLM key.
+    url: https://kitploit.com/en/tools/gitlab/ieye-oss/ieye
+    image: https://assets.kitploit.com/production/public/tools/66283/cfc1f5b1e67469b4699e8d3877b7d532bc02b2e73dd54d1cffa8887d70e4e2d0-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - AI agents
+    - developer tools
+    - security tools
+    - open source
+    rationale: Installable open-source security tool for AI-assisted code audit; fits the topic and was
+      not previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fbbdb1d21e76
+    cluster_key: agent-auditing-diffs-for-hosted-ieye-platform-repository-self
+    coverage:
+    - title: ieye
+      url: https://kitploit.com/en/tools/gitlab/ieye-oss/ieye
+      source: KitPloit
+      published: '2026-12-12T21:47:54+00:00'
+    - title: stackurity
+      url: https://kitploit.com/en/tools/github/stackurity/stackurity
+      source: KitPloit
+      published: '2026-12-12T01:56:59+00:00'
+    published: '2026-12-12T21:47:54+00:00'
+  - id: d1359245a28d
+    rank: 3
+    title: 'witchcraft_fex: Modular Offensive Security Toolkit and Automation Engine'
+    summary: witchcraft_fex is a modular offensive security toolkit that exposes pentesting, OSINT, forensics,
+      web and vulnerability scanning, payload generation, and rule-based playbooks through a CLI, WebUI,
+      and API.
+    url: https://kitploit.com/en/tools/github/cosmic-zip/witchcraft_fex
+    image: https://assets.kitploit.com/production/public/tools/66106/7781d89c029e152821491df4c6584ad914a7ac50101ee40b542be083607bcdfd-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Pentesting
+    - OSINT
+    - security tools
+    - open source
+    rationale: Concrete open-source offensive and automation toolkit with broad modules; fits Security
+      Tools & Releases.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d1359245a28d
+    cluster_key: and-automation-engine-fex-modular-offensive-security-toolkit-witchcraft
+    coverage:
+    - title: witchcraft_fex
+      url: https://kitploit.com/en/tools/github/cosmic-zip/witchcraft_fex
+      source: KitPloit
+      published: '2026-12-12T02:58:21+00:00'
+    published: '2026-12-12T02:58:21+00:00'
+  - id: 1bb90f3f4955
+    rank: 4
+    title: 'Aizen: Post-Quantum TLS Reverse Proxy, Tunnel, and Scanner in Rust'
+    summary: Aizen is a Rust-based post-quantum TLS reverse proxy, tunnel, and scanner. It provides a
+      practical open-source way to test and deploy quantum-resistant TLS connections.
+    url: https://github.com/aizen-rs/aizen
+    image: https://opengraph.githubassets.com/766c56916ae3b6da7d62247870d6ff53bd347ec40395aaa2f58edc956ad42079/aizen-rs/aizen
+    sources:
+    - Show HN
+    labels:
+    - post-quantum encryption
+    - TLS
+    - Rust
+    - security tools
+    - open source
+    rationale: Open-source security tool targeting post-quantum TLS, directly relevant to practitioners;
+      not previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1bb90f3f4955
+    cluster_key: aizen-and-post-proxy-quantum-reverse-rust-scanner-tls-tunnel
+    coverage:
+    - title: 'Show HN: Aizen – Post-quantum TLS reverse proxy, tunnel, and scanner in Rust'
+      url: https://github.com/aizen-rs/aizen
+      source: Show HN
+      published: '2026-12-12T02:32:14+00:00'
+    published: '2026-12-12T02:32:14+00:00'
+  - id: 24812d96546a
+    rank: 5
+    title: 'wp-cobacoba: WordPress Credential Checker and CVE Exploit Suite'
+    summary: wp-cobacoba is a single-binary WordPress security tool that combines credential checking
+      with CVE exploit modules, reaching 57 targets/s across 11 modules via a numbered terminal menu.
+    url: https://kitploit.com/en/tools/github/luciaxct/wp-cobacoba
+    image: https://assets.kitploit.com/production/public/tools/66274/6aa47bf3b90cba9814e142eab0407b7aa31ff0866c2ecb3e30ac550469403bd8-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - WordPress
+    - security tools
+    - vulnerability research
+    - CLI
+    rationale: Open-source offensive WordPress testing tool; fits Security Tools & Releases and was not
+      previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 24812d96546a
+    cluster_key: and-checker-cobacoba-credential-cve-exploit-suite-wordpress
+    coverage:
+    - title: wp-cobacoba
+      url: https://kitploit.com/en/tools/github/luciaxct/wp-cobacoba
+      source: KitPloit
+      published: '2026-12-12T10:58:39+00:00'
+    published: '2026-12-12T10:58:39+00:00'
+  supply_chain:
+  - id: 0ecbdd2bbad8
+    rank: 1
+    title: Malicious PyPI Package 'aiosignalasync' Flagged by OSV Supply Chain Malware List
+    summary: The PyPI package aiosignalasync is listed as malicious by OSV.dev's malicious PyPI dataset,
+      with every release flagged since August 2026. Installing the package can run code on the machine
+      that installs it. Developers and security teams should check lockfiles and environments for this
+      package and treat any host that installed it as potentially compromised.
+    url: https://ismalicious.com/package/aiosignalasync
+    image: https://ismalicious.com/api/og?kind=page&locale=en&title=aiosignalasync%3A+malicious+PyPI+package+%7C+isMalicious&path=%2Fpackage%2Faiosignalasync&sig=iLWA9eu0C8w-IRt7fIg8Eg
+    sources:
+    - isMalicious
+    labels:
+    - malicious-package
+    - pypi
+    - Software Supply Chain
+    rationale: New malicious PyPI package listing with a concrete package name to check in dependency
+      and lockfile scans.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0ecbdd2bbad8
+    cluster_key: aiosignalasync-chain-flagged-list-malicious-malware-osv-package-pypi-supply
+    coverage:
+    - title: 'aiosignalasync: malicious PyPI package | isMalicious'
+      url: https://ismalicious.com/package/aiosignalasync
+      source: isMalicious
+      published: '2026-12-12T00:00:00+00:00'
+    - title: 'forgyps: malicious PyPI package | isMalicious'
+      url: https://ismalicious.com/package/forgyps
+      source: isMalicious
+      published: '2026-12-12T00:00:00+00:00'
+    - title: 'opsbase-utils: malicious PyPI package | isMalicious'
+      url: https://ismalicious.com/package/opsbase-utils
+      source: isMalicious
+      published: '2026-12-12T00:00:00+00:00'
+    published: '2026-12-12T00:00:00+00:00'
+  - id: bfce1aa503c9
+    rank: 2
+    title: Zotero MCP Server Compromised on PyPI via Hijacked Release Workflow, Ships Malware
+    summary: Malicious code was added to version 0.18.1 of the zotero-mcp-server community package on
+      PyPI after an attacker compromised the maintainer's GitHub repository and release pipeline. The
+      package, downloaded more than 10,000 times per week, connects AI assistants to a user's Zotero research
+      library. The poisoned release shipped concealed Windows and macOS malware. Anyone who installed
+      version 0.18.1 should remove it, treat the machine as compromised, and rotate credentials.
+    url: https://socket.dev/blog/zotero-mcp-compromise
+    image: https://cdn.sanity.io/images/cgdhsj6q/production/352b33d6383c946c2722ab5dab8fafd10b748ffb-1672x941.png?w=1000&q=95&fit=max&auto=format
+    sources:
+    - Socket Threat Intel
+    labels:
+    - malicious-package
+    - pypi
+    - Software Supply Chain
+    - supply chain
+    rationale: A registry package poisoned through a compromised maintainer and release workflow, with
+      a large weekly download base; a classic software supply chain compromise with concrete action for
+      users.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bfce1aa503c9
+    cluster_key: compromised-hijacked-malware-mcp-pypi-release-server-ships-via-workflow-zotero
+    coverage:
+    - title: Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware
+      url: https://socket.dev/blog/zotero-mcp-compromise
+      source: Socket Threat Intel
+      published: '2026-12-11T22:14:47+00:00'
+    published: '2026-12-11T22:14:47+00:00'
+    is_carryover: true
+  - id: 91d9aacc0c4d
+    rank: 3
+    title: OpenJS and Eclipse Foundations Warn Over Unauthorized Sorona Bug Bounty Programs
+    summary: The OpenJS Foundation and Eclipse Foundation warned about Sorona, a bug bounty platform soliciting
+      vulnerability reports across hundreds of open source projects whose maintainers have not authorized
+      its programs. Sorona offers cash rewards and claims to handle triage and coordinated disclosure,
+      but its submission terms grant broad rights. Researchers should submit findings only through each
+      project's official disclosure channels.
+    url: https://socket.dev/blog/sorona-bug-bounty
+    image: https://cdn.sanity.io/images/cgdhsj6q/production/1669c5f2e1b84a27c6db70e8f4e55f3c43bd8897-1672x941.png?w=1000&q=95&fit=max&auto=format
+    sources:
+    - Socket Threat Intel
+    labels:
+    - open source
+    - supply-chain
+    - vulnerability research
+    rationale: Unauthorized bug bounty solicitation across OSS projects threatens coordinated disclosure
+      and maintainer control, a concrete open-source supply-chain governance issue.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 91d9aacc0c4d
+    cluster_key: and-bounty-bug-eclipse-foundations-openjs-over-programs-sorona-unauthorized-warn
+    coverage:
+    - title: Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs
+      url: https://socket.dev/blog/sorona-bug-bounty
+      source: Socket Threat Intel
+      published: '2026-12-10T05:27:31+00:00'
+    published: '2026-12-10T05:27:31+00:00'
+    is_carryover: true
+  threats:
+  - id: dc8b23d74d5d
+    rank: 1
+    title: NemesIIS attackers use ARTEX AI to hunt ASP.NET keys; Microsoft tracks second exploited IIS
+      flaw
+    summary: Microsoft says attackers exploiting the critical NemesIIS ASP.NET flaw (CVE-2026-142748)
+      are using the ARTEX AI framework to search compromised IIS/ASP.NET servers for machine keys, database
+      credentials, and other secrets that could preserve access after patching. On one server the first
+      post-exploitation command arrived about a second after the server compiled the attackers' code,
+      and the hunt ran for 21 minutes. Microsoft is also tracking active exploitation of CVE-2026-105519,
+      a separate critical IIS vulnerability, and urges immediate patching and hardening of ASP.NET/IIS
+      deployments.
+    url: https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg
+    sources:
+    - The Hacker News
+    - Microsoft Threat Intelligence
+    - Crypto Briefing
+    - Microsoft
+    labels:
+    - CVE-2026-142748
+    - CVE-2026-105519
+    - remote code execution
+    - AI agents
+    - active exploitation
+    - threat intelligence
+    rationale: 'Active, evidence-backed update on the NemesIIS campaign: Microsoft reports ARTEX-assisted
+      post-exploitation and a second actively exploited IIS CVE. Supersedes the earlier NemesIIS exploitation
+      story.'
+    is_update: true
+    supersedes: 3930289a3d6b
+    what_changed: Microsoft now reports ARTEX AI being used to hunt for machine keys and database credentials
+      after NemesIIS exploitation, and is also tracking active exploitation of a second IIS vulnerability,
+      CVE-2026-105519.
+    cluster: ea72df5477d7
+    cluster_key: artex-asp-attackers-exploited-hunt-keys-microsoft-nemesiis-net-second-tracks-use
+    coverage:
+    - title: NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
+      url: https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
+      source: The Hacker News
+      published: '2026-12-12T10:10:06+00:00'
+    - title: 'Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance'
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance
+      source: Microsoft Threat Intelligence
+      published: '2026-12-11T21:40:18+00:00'
+    - title: Microsoft says attackers used ARTEX AI framework to exploit NemesIIS flaw
+      url: https://news.google.com/rss/articles/CBMickFVX3lxTE92Y0FrOThmR1F3aUJwel96alV6ck84aGFRVlJLVlc1cVR6WFZQY0I0cEVwdFBTeEFTX1AzRHFuRnl4SXdHdEQ0ZFVpX3RXZkhtZVludUQ1bjEydjZnRVVydWhzR3htN0RrbWZIYjFsVy1xUQ
+      source: Crypto Briefing
+      published: '2026-12-12T10:34:01+00:00'
+    - title: NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
+      url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNa01Oekwta3J1YzduT2Q3dXRFUklDRnc2Nmlacm1veWhhTEtaOGxwREFNMkdnVmE3bUZwLU1Vd2NjQnhEcTNrc0l3a2xNdnczWGZaclAzZ0xKbDRrelpSUDBIdGtGOHFiSFFhcWkwbEpZdHZ0VEF3WUVtUEs1TkMtZGNR
+      source: The Hacker News
+      published: '2026-12-12T10:10:00+00:00'
+    - title: 'Beyond patching: Protecting your business against AI-enabled attacks like ARTEX'
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex
+      source: Microsoft Threat Intelligence
+      published: '2026-12-12T03:20:24+00:00'
+    - title: 'Beyond patching: Protecting your business against AI-enabled attacks like ARTEX'
+      url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0xBSVMtN2NfZzh1MWNnTTVlUkxNLW0tb1c4SXYycWt2YVR0NFk4bzRGSWo1MkRfc3JMSEpnOExaVGNQUmJjUXhNUXRwUlB6bTAxX1lBTHFMd3Z4SFVhemV3YWRpN1d4R041MjNPQVVGQ1c4ZGdhcmlTNXNUMVpoUmxMNmpnanA5ZmtyY2tVeUMtVTFhbXZXNy1BQ25LeE5pRkdodTlOUThiM1pPazQxZVVsdi1sREluY3RKalFBTV9pTmp4eDAtUl9TNnhsc3lxTXc
+      source: Microsoft
+      published: '2026-12-12T03:20:24+00:00'
+    published: '2026-12-12T10:10:06+00:00'
+  - id: fc9ac27439ca
+    rank: 2
+    title: Secret Blizzard's ShadowWraith and FrostyMorph .NET Espionage Arsenal Reverse Engineered
+    summary: Microsoft Threat Intelligence reverse-engineered ShadowWraith, a custom .NET backdoor used
+      by Russian state actor Secret Blizzard, and FrostyMorph, an obfuscation tool. The frameworks feature
+      modular architectures, layered communications, and custom obfuscation to support long-term access
+      for intelligence collection. Defenders are given indicators of compromise and mitigation guidance.
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal
+    image: https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/ShadowWraith-and-FrostyMorph-Secret-Blizzard-featured.png
+    sources:
+    - Microsoft Threat Intelligence
+    labels:
+    - espionage
+    - malware analysis
+    - reverse engineering
+    - threat intelligence
+    rationale: Newly reverse-engineered .NET espionage tools from a Russian state actor provide actionable
+      detection and mitigation guidance for defenders.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fc9ac27439ca
+    cluster_key: and-arsenal-blizzard-engineered-espionage-frostymorph-net-reverse-secret-shadowwraith
+    coverage:
+    - title: 'ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal'
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal
+      source: Microsoft Threat Intelligence
+      published: '2026-12-11T17:00:00+00:00'
+    published: '2026-12-11T17:00:00+00:00'
+    is_carryover: true
+  - id: 55eec3be9351
+    rank: 3
+    title: PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2
+    summary: The PhantomPulse Windows remote access trojan has been updated to execute PowerShell without
+      launching powershell.exe and to use encrypted blockchain-based command-and-control communications,
+      making detection harder. A new sender check also blocks redirection techniques used against earlier
+      versions. Analysts should review updated indicators.
+    url: https://cybersecuritynews.com/phantompulse-rat
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/PhantomPulse-RAT-Adds-In-Process-PowerShell-and-Encrypted-Blockchain-C2-Communications.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - malware analysis
+    - C2
+    - defense evasion
+    - windows malware
+    rationale: PhantomPulse malware has evolved with new evasion and C2 techniques, representing a real
+      defensive challenge.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 55eec3be9351
+    cluster_key: adds-and-blockchain-encrypted-phantompulse-powershell-process-rat
+    coverage:
+    - title: PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications
+      url: https://cybersecuritynews.com/phantompulse-rat
+      source: Cybersecurity News
+      published: '2026-12-11T16:08:55+00:00'
+    published: '2026-12-11T16:08:55+00:00'
+    is_carryover: true
+  vulnerabilities:
+  - id: 6d258ac21426
+    rank: 1
+    title: Ledger Signing Flaw Risks Private Keys in Taproot Accounts and 8 Crypto Apps
+    summary: A flaw in Ledger hardware wallets can let an attacker derive a private key after enough transactions
+      have been signed. It affects Taproot accounts that used a Ledger Bitcoin app older than version
+      2.6.0, plus seven other apps running on the devices. Updates are available; affected users should
+      install them and move funds.
+    url: https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png
+    sources:
+    - The Hacker News
+    labels:
+    - hardware wallet
+    - cryptocurrency
+    - vulnerability
+    rationale: Actionable vulnerability in widely used hardware wallets with a clear fix and urgent user
+      guidance; not yet reported as exploited but directly threatens private keys.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6d258ac21426
+    cluster_key: accounts-and-apps-crypto-flaw-keys-ledger-private-risks-signing-taproot
+    coverage:
+    - title: Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto
+        Apps
+      url: https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+      source: The Hacker News
+      published: '2026-12-12T11:48:35+00:00'
+    published: '2026-12-12T11:48:35+00:00'
+  - id: f7d5f077386f
+    rank: 2
+    title: Citrix Patches Six Critical NetScaler Flaws Including RCE and Auth Bypass
+    summary: Citrix released security updates for six critical vulnerabilities in customer-managed NetScaler
+      ADC and NetScaler Gateway, covering remote code execution and authentication bypass. The updates
+      also note expanded AI-assisted code analysis. Apply patches to affected versions.
+    url: https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    labels:
+    - remote code execution
+    - authentication bypass
+    - Citrix
+    - NetScaler
+    rationale: Multiple critical RCE and auth-bypass flaws in NetScaler products; vendor-provided patches.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f7d5f077386f
+    cluster_key: and-auth-bypass-citrix-critical-flaws-including-netscaler-patches-rce-six
+    coverage:
+    - title: Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass
+      url: https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html
+      source: The Hacker News
+      published: '2026-12-11T07:06:30+00:00'
+    - title: pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution
+        Risks
+      url: https://cybersecuritynews.com/pgadmin-4
+      source: Cybersecurity News
+      published: '2026-12-11T12:49:20+00:00'
+    published: '2026-12-11T07:06:30+00:00'
+    is_carryover: true
+  - id: bec505c81556
+    rank: 3
+    title: FL Studio Asks Users to Update to Fix Code Execution Flaw
+    summary: Image-Line is emailing FL Studio users to install an important security update fixing a code
+      execution flaw affecting every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp
+      project file can run code on a user's computer; no exploits seen yet.
+    url: https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/11/fl-studio-header.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - FL Studio
+    - remote code execution
+    - patch
+    rationale: Vendor-wide version range affected; update urged even without confirmed exploitation.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bec505c81556
+    cluster_key: asks-code-execution-fix-flaw-studio-update-users
+    coverage:
+    - title: FL Studio tells users 'please update' to fix code execution flaw
+      url: https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw
+      source: BleepingComputer
+      published: '2026-12-11T17:30:58+00:00'
+    published: '2026-12-11T17:30:58+00:00'
+    is_carryover: true
