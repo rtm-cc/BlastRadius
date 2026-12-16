@@ -15,10 +15,11 @@ from unittest import mock
 
 import feedparser
 
-from blastradius import cli, config, fetch, googlenews, openrouter, site
+from blastradius import cli, config, fetch, googlenews, opencode, openrouter, site
 from blastradius.archive import Archive
 from blastradius.archive import load as load_yaml
 from blastradius.config import ConfigError, WindowSettings
+from blastradius.env import load as load_env
 from blastradius.models import FetchResult, Source
 from blastradius.state import State
 from blastradius.window import Window, resolve
@@ -71,6 +72,22 @@ class ConfigTest(unittest.TestCase):
         cfg = config.load(self.dir)
         self.assertTrue(cfg.enabled_sources)
         self.assertEqual(sorted(i for c in cfg.columns for i in c), sorted(t.id for t in cfg.enabled_topics))
+
+    def test_legacy_openrouter_model_keys(self):
+        explicit = config.load_settings(self.dir).models
+        path = self.dir / "settings.yaml"
+        path.write_text(path.read_text().replace("  openrouter_", "  "))
+        self.assertEqual(config.load_settings(self.dir).models, explicit)
+
+    def test_legacy_model_key_conflicts_with_explicit_key(self):
+        self.edit("settings.yaml", "  openrouter_curate:", "  curate: old-model\n  openrouter_curate:")
+        with self.assertRaisesRegex(ConfigError, r"remove 'models\.curate' when using 'models\.openrouter_curate'"):
+            config.load_settings(self.dir)
+
+    def test_unknown_curation_provider(self):
+        self.edit("settings.yaml", "curation_provider: openrouter", "curation_provider: auto")
+        with self.assertRaisesRegex(ConfigError, r"models\.curation_provider must be one of: openrouter, opencode"):
+            config.load_settings(self.dir)
 
     def test_unknown_source_type(self):
         self.edit("sources/breaches.yaml", "type: rss", "type: atom")
@@ -438,7 +455,7 @@ class RunTest(unittest.TestCase):
         )
         patches = [
             mock.patch.object(config, "CONFIG_DIR", config_dir),
-            mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "test"}),
+            mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "test", "OPENCODE_API_KEY": ""}),
             mock.patch.object(cli.env, "load", return_value=cli.env.Loaded()),
             mock.patch.object(openrouter, "check_key", return_value=None),
         ]
@@ -617,6 +634,95 @@ class RunTest(unittest.TestCase):
             self.assertEqual(cli.main(["run"]), cli.EXIT_OK)
         self.assertIn("WARNING: OpenRouter key budget is low", buf.getvalue())
 
+    def test_opencode_curation_with_optional_openrouter_search(self):
+        settings_file = self.dir / "config" / "settings.yaml"
+        with settings_file.open("a") as settings:
+            settings.write("models:\n  curation_provider: opencode\n")
+        source_file = self.dir / "config" / "sources" / "tech.yaml"
+        with source_file.open("a") as source:
+            source.write('  - {id: web, type: web_search, name: Web, query: "Technology news"}\n')
+        (self.dir / ".env").write_text("OPENCODE_API_KEY=test-go\n")
+        candidates = {
+            "t": candidate("https://t.example/1", topic="tech"),
+            "s": candidate("https://s.example/1", topic="space"),
+        }
+
+        def fake_fetch(sources, settings, window):
+            return [FetchResult(source=s, candidates=[candidates[s.id]] if s.id in candidates else []) for s in sources]
+
+        def fake_post(url, *, headers, json, timeout):
+            prompt = json["messages"][-1]["content"]
+            if "## Topic: Technology" in prompt:
+                content = answer(pick("https://t.example/1"))
+            elif "## Topic: Space" in prompt:
+                content = answer(pick("https://s.example/1", topic="Space"))
+            else:
+                content = '{"duplicates": []}'
+            response = mock.Mock(ok=True)
+            response.json.return_value = {"choices": [{"message": {"content": content}}], "usage": {"cost": 0.01}}
+            return response
+
+        for search_key in ("", "test-router"):
+            with (
+                self.subTest(search_key=bool(search_key)),
+                mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": search_key}),
+                mock.patch.object(cli.env, "load", side_effect=lambda: load_env(self.dir)),
+                mock.patch.object(cli.fetch, "fetch_all", side_effect=fake_fetch) as fetch_all,
+                mock.patch.object(openrouter, "check_key") as check_key,
+                mock.patch("requests.post", side_effect=fake_post) as post,
+                contextlib.redirect_stdout(io.StringIO()) as output,
+            ):
+                self.assertEqual(cli.main(["run", "--dry-run"]), cli.EXIT_OK)
+                self.assertIn("Cross-topic review", output.getvalue())
+                self.assertIn("API cost $0.0300", output.getvalue())
+                check_key.assert_not_called()
+                sources = fetch_all.call_args.args[0]
+                self.assertEqual(any(s.type == "web_search" for s in sources), bool(search_key))
+                self.assertEqual(post.call_count, 3)
+                sessions = set()
+                for call in post.call_args_list:
+                    self.assertEqual(call.args[0], opencode.URL)
+                    self.assertEqual(call.kwargs["headers"]["Authorization"], "Bearer test-go")
+                    self.assertTrue(call.kwargs["headers"]["User-Agent"].startswith("BlastRadius/"))
+                    self.assertEqual(call.kwargs["json"]["model"], "deepseek-v4.1-flash")
+                    self.assertEqual(call.kwargs["json"]["response_format"], {"type": "json_object"})
+                    sessions.add(call.kwargs["headers"]["x-opencode-session"])
+                self.assertEqual(len(sessions), 3)
+        self.assertFalse((self.dir / "archive" / "state.yaml").exists())
+
+    def test_explicit_openrouter_curation_with_both_keys(self):
+        settings_file = self.dir / "config" / "settings.yaml"
+        with settings_file.open("a") as settings:
+            settings.write("models:\n  curation_provider: openrouter\n")
+        with (
+            mock.patch.dict(os.environ, {"OPENCODE_API_KEY": "test-go"}),
+            mock.patch.object(opencode, "new_chat") as go_chat,
+        ):
+            code = self.run_with(
+                {"Technology": answer(pick("https://t.example/1"))},
+                {"t": [candidate("https://t.example/1", topic="tech")]},
+                args=["--dry-run"],
+            )
+        self.assertEqual(code, cli.EXIT_OK)
+        go_chat.assert_not_called()
+
+    def test_missing_selected_provider_key_fails_before_fetching(self):
+        settings_file = self.dir / "config" / "settings.yaml"
+        for provider, missing_key, other_key in (
+            ("opencode", "OPENCODE_API_KEY", "OPENROUTER_API_KEY"),
+            ("openrouter", "OPENROUTER_API_KEY", "OPENCODE_API_KEY"),
+        ):
+            settings_file.write_text(f"models:\n  curation_provider: {provider}\n")
+            with (
+                self.subTest(provider=provider),
+                mock.patch.dict(os.environ, {missing_key: "", other_key: "test-key"}),
+                mock.patch.object(cli.fetch, "fetch_all") as fetch_all,
+                contextlib.redirect_stdout(io.StringIO()) as output,
+            ):
+                self.assertEqual(cli.main(["run", "--dry-run"]), cli.EXIT_FAILED)
+                self.assertIn(f"Set {missing_key}", output.getvalue())
+                fetch_all.assert_not_called()
+
 
 class OpenRouterTest(unittest.TestCase):
     def setUp(self):
@@ -675,7 +781,7 @@ class OpenRouterTest(unittest.TestCase):
         ok = self._response(200, {"choices": [{"message": {"content": "{}"}}], "usage": {"cost": 0.01}})
         with (
             mock.patch("requests.post", side_effect=[self._response(503, "busy"), ok]) as post,
-            mock.patch("blastradius.openrouter.time.sleep"),
+            mock.patch("blastradius.llm.time.sleep"),
         ):
             data = openrouter._post({"model": "m"}, 10)
         self.assertEqual(post.call_count, 2)

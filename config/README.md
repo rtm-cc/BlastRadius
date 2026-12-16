@@ -116,12 +116,13 @@ Mind the volume: a shared feed is offered to all seven columns, so its cost coun
 
 ### `web_search`
 
-One paid search through OpenRouter per run, about half a cent.
+One paid search through OpenRouter per run. These sources require
+`OPENROUTER_API_KEY`, including when curation runs on OpenCode Go.
 
 | Field | |
 | --- | --- |
 | `query` | Plain language. |
-| `engine` | `native`, `exa`, `firecrawl`, `parallel` or `perplexity`. `native` needs a model with its own search (`models.search` in `settings.yaml`). |
+| `engine` | `native`, `exa`, `firecrawl`, `parallel` or `perplexity`. `native` needs a model with its own search (`models.openrouter_search` in `settings.yaml`). |
 | `max_results` | Default 5. |
 
 Every result is loaded before it becomes a candidate, so a citation that does not open is dropped.

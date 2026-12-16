@@ -63,7 +63,7 @@ All configured sources are fetched concurrently:
 - **Safety**: Downloads are capped at 10 MB per feed to protect the runner from unbounded streams.
 
 ### 3. LLM Curation Engine
-Each column is curated independently through an OpenRouter LLM call:
+Each column is curated independently through an OpenCode Go or OpenRouter LLM call:
 - **Input**: The column brief, all candidates within the time window, the board's recent publication history (up to 300 stories across 14 days), and the existing label vocabulary.
 - **Zero-Hallucination Enforcement**: The model cannot invent stories or links. Every URL in the response must resolve directly back to a known candidate (`blastradius/urlmatch.py`). Any unresolved pick is rejected.
 - **History & Updates**: Candidates matching an already-published story are dropped unless they represent a material development. Significant updates link to the original story and appear in its **Developments** timeline.

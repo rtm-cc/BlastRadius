@@ -33,7 +33,7 @@ Everything runs on GitHub's own runners; there is no server.
 | `.github/workflows/board.yml` | The CI/CD pipeline and deployment jobs. |
 | `pyproject.toml` | Linter (Ruff) and type-checker (Mypy) configurations. |
 | `requirements-dev.txt` | Development and CI dependencies (Ruff, Mypy, pip-audit). |
-| GitHub → Settings → Secrets and variables → Actions | `OPENROUTER_API_KEY`, the only secret. |
+| GitHub → Settings → Secrets and variables → Actions | Add the key for `models.curation_provider`. `OPENROUTER_API_KEY` also enables web search. |
 | GitHub → Settings → Pages | Source must be **GitHub Actions**. |
 | GitHub → Settings → Branches | Branch protection on `main` requiring 1 review approval. |
 
@@ -118,7 +118,8 @@ A source `FAIL` does not fail the run; that feed just contributed nothing. Fix o
 | change a column's size or colour | `max_items`, `min_items`, `color` in `topics.yaml` | Never change its `id`. |
 | change the site title or credit | `site.title`, `site.author`, `site.author_url` in `settings.yaml` | |
 | add a wallpaper | put an image in `config/` and set `site.background` in `settings.yaml` | The columns turn to frosted glass over it. |
-| use a different model | `models.curate` in `settings.yaml` | Any OpenRouter model id. Dry-run first. |
+| choose the curation provider | `models.curation_provider` in `settings.yaml` | Use `openrouter` or `opencode`. Both keys can be present. |
+| use a different model | `models.opencode_curate` or `models.openrouter_curate` in `settings.yaml` | Use a model ID for the active provider. Dry-run first. |
 | change the run time | the `cron:` line in `.github/workflows/board.yml` | UTC only. |
 | run it now | Actions → Board → **Run workflow**, "curate" ticked | Replaces today's board, column by column. |
 | redeploy the site without the model | push anything to `main`, or **Run workflow** with "curate" unticked | |
@@ -134,8 +135,12 @@ All in `config/settings.yaml`; every key is optional.
 | Key | Value | Meaning |
 | --- | --- | --- |
 | `timezone` | `Europe/Lisbon` | "Today" is the run's date here; times on cards use it. The schedule itself is UTC. |
-| `models.curate` | `deepseek/deepseek-v4-flash-0731` | Curates every column and runs the cross-topic review. |
-| `models.search` | `deepseek/deepseek-v4-flash` | Runs the `web_search` sources only. |
+| `models.curation_provider` | `openrouter` | Selects the provider for curation and cross-topic review. Set to `opencode` to use OpenCode Go. |
+| `models.opencode_curate` | `deepseek-v4.1-flash` | OpenCode Go model for curation and cross-topic review. |
+| `models.openrouter_curate` | `~deepseek/deepseek-flash-latest` | Tracks the latest DeepSeek Flash release on OpenRouter for curation and cross-topic review. |
+| `models.openrouter_curate_fallback` | `deepseek/deepseek-v4-flash` | Backup model for OpenRouter curation and review. |
+| `models.openrouter_search` | `deepseek/deepseek-v4-flash` | Runs the `web_search` sources through OpenRouter. |
+| `models.openrouter_search_fallback` | `deepseek/deepseek-v4.1-flash` | Backup model for OpenRouter web searches. |
 | `window.default_hours` | 24 | The very first run. |
 | `window.overlap_minutes` | 30 | Each run starts this long before the previous one read its sources. |
 | `window.min_hours` / `max_hours` | 30 / 96 | Limits on the window: always at least the past 30h (a ~6h overlap with yesterday's run), at most 4 days of catch-up after missed runs. |
@@ -170,13 +175,13 @@ About **$0.08 a day**, so roughly $2.50 a month: seven web searches at about hal
 
 - Each run's cost is the last line of its report, and `last_run_cost_usd` in `archive/state.yaml`.
 - OpenRouter's dashboard shows every call, attributed to "Blast Radius Digest".
-- The levers: fewer `web_search` sources, fewer or lower-volume shared feeds (each counts once per column), a lower `curation.candidate_limit`, a cheaper `models.curate`.
+- The levers: fewer `web_search` sources, fewer or lower-volume shared feeds (each counts once per column), a lower `curation.candidate_limit`, a cheaper `models.openrouter_curate`.
 
 ## When something breaks
 
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
-| `digest` fails: `OPENROUTER_API_KEY is not set` | The secret is missing or misspelt. | Settings → Secrets and variables → Actions. |
+| `digest` asks for `OPENCODE_API_KEY` or `OPENROUTER_API_KEY` | The key for the selected curation provider is missing. | Settings → Secrets and variables → Actions. |
 | `digest` fails: `OpenRouter key limit exceeded` or `HTTP 401` / `402` / `403` | Key revoked, credit ran out, or monthly spend limit on the key was reached. | Raise/remove the key limit at OpenRouter (or use a dedicated key for BlastRadius CI), or top up/replace `OPENROUTER_API_KEY`. |
 | Warning **OpenRouter budget low** | Remaining spend on the OpenRouter key is below \$0.50. | Raise the key limit or rotate `OPENROUTER_API_KEY` before runs start failing. |
 | `digest` fails at "Commit the archive": push rejected | Deploy key secret missing or not in ruleset bypass list. | Ensure `ARCHIVE_DEPLOY_KEY` secret is set and DeployKey is on the Ruleset bypass list. |

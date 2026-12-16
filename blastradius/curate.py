@@ -30,7 +30,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Any
 
-from . import openrouter
+from . import llm, openrouter
 from .models import Candidate, Story, Topic
 from .textutil import cluster_key, is_article_url, short_hash
 from .urlmatch import CandidateIndex, build_index, resolve
@@ -377,9 +377,6 @@ class TopicResult:
     error: str = ""
 
 
-Chat = Callable[[str, str, str, float], openrouter.Reply]
-
-
 def curate_topic(
     topic: Topic,
     candidates: list[Candidate],
@@ -389,7 +386,7 @@ def curate_topic(
     max_attempts: int,
     repair_rounds: int,
     timeout: float,
-    chat: Chat | None = None,
+    chat: llm.Chat | None = None,
     topic_names: dict[str, str] | None = None,
 ) -> TopicResult:
     chat = chat or openrouter.chat_json
@@ -405,7 +402,7 @@ def curate_topic(
             result.calls += 1
             try:
                 reply = chat(model, SYSTEM_PROMPT, message, timeout)
-            except openrouter.OpenRouterError as exc:
+            except llm.LLMError as exc:
                 result.error = str(exc)
                 if not exc.retryable:
                     break

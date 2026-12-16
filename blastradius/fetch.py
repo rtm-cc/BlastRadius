@@ -185,7 +185,7 @@ def _fetch_google_news(source: Source, settings: Settings, window: Window, resul
 
 def _fetch_web_search(source: Source, settings: Settings, window: Window, result: FetchResult) -> None:
     reply = openrouter.web_search(
-        settings.models.search,
+        settings.models.openrouter_search,
         source.query,
         source.engine,
         source.max_results or settings.web_search.max_results,
