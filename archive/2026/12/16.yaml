@@ -1,0 +1,1430 @@
+date: '2026-12-16'
+updated_at: '2026-12-16T02:23:55+00:00'
+topics:
+  ai_security:
+  - id: cc068037645f
+    rank: 1
+    title: Agentic attack hijacks DEUTZ SerDia update infrastructure to push infostealer
+    summary: Attackers used an Artex-like autonomous offensive framework to compromise the hosting service
+      for SerDia, software used to diagnose DEUTZ engines, and delivered credential-stealing malware to
+      hundreds of organizations. The malware was revised and redistributed seven times in under two hours.
+    url: https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg
+    sources:
+    - BleepingComputer
+    - Dark Reading
+    - SecurityWeek
+    labels:
+    - AI Exploitation
+    - autonomous exploitation
+    - supply chain
+    - malware analysis
+    rationale: Shows an AI/agentic offensive framework used end-to-end in a real supply-chain attack with
+      new technical detail.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: cc068037645f
+    cluster_key: agentic-attack-deutz-hijacks-infostealer-infrastructure-push-serdia-update
+    coverage:
+    - title: AI-powered attack hijacked DEUTZ SerDia updates to push infostealer
+      url: https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer
+      source: BleepingComputer
+      published: '2026-12-15T20:00:03+00:00'
+    - title: Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain
+      url: https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain
+      source: Dark Reading
+      published: '2026-12-15T22:06:45+00:00'
+    - title: Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations
+      url: https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations
+      source: SecurityWeek
+      published: '2026-12-15T12:54:33+00:00'
+    published: '2026-12-15T20:00:03+00:00'
+  - id: 5276ba5c7823
+    rank: 2
+    title: Suspected AI agent exploits critical Citrix NetScaler SVM flaw in six-hour attack
+    summary: Defused Cyber observed active exploitation of CVE-2026-141110 (CVSS 9.4), an authentication-bypass
+      flaw in Citrix NetScaler Service Virtual Machine, during a six-hour campaign from three IP addresses.
+      Attackers stole configuration data, and researchers suspect an AI agent was driving the operation.
+    url: https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg
+    sources:
+    - The Hacker News
+    - CyberSecurityNews
+    - Cybersecurity News
+    - BleepingComputer
+    - Dark Reading
+    - Infosecurity Magazine
+    - CISA
+    - CISA KEV
+    labels:
+    - AI Exploitation
+    - autonomous exploitation
+    - active threats
+    - Critical Vulnerability
+    rationale: Concrete observed active exploitation of a critical appliance vulnerability with suspected
+      AI-agent orchestration.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5276ba5c7823
+    cluster_key: agent-attack-citrix-critical-exploits-flaw-hour-netscaler-six-suspected-svm
+    coverage:
+    - title: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+      url: https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+      source: The Hacker News
+      published: '2026-12-15T12:35:00+00:00'
+    - title: Hackers Using AI Agent to Actively Exploit Citrix Netscaler SVM Vulnerability
+      url: https://news.google.com/rss/articles/CBMihAFBVV95cUxOeTNyeFRSVWRjel9QRGFCOFI1Q2hIeThWQWpCOXoycHMyZ2V3OWUzTzM0NUxCMy1pZ2lXckNTaVhZVzNacjBxVzhHVDc1VWVhY3k1YlREZ0lvX1lZZTNfVHNlUXRrWnBzdDJ2VVBHZWszRmNnUnV3VG9FaXZwMkRoVF9IbFPSAYoBQVVfeXFMTTRnVDdPVWRMMXdXNF9sd25yQW5HVk1xU2h6Y3hSWWhhdUJpVTlTVmR0RXNia3dTOTBWX25qUFhRa1FkVTBCWndCSHFzVktVb3NhUjl0MnNvdkNnenIwR1Q4ODdVV0JrODBzYkE0Wkdzc2lKRlN0eGVhcDAtQzRvTjR5SXFtNmkteGV3
+      source: CyberSecurityNews
+      published: '2026-12-15T15:59:35+00:00'
+    - title: Hackers Using AI Agent to Actively Exploit Citrix Netscaler SVM Vulnerability
+      url: https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability
+      source: Cybersecurity News
+      published: '2026-12-15T14:57:56+00:00'
+    - title: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+      url: https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw
+      source: The Hacker News
+      published: '2026-12-15T12:35:00+00:00'
+    - title: Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
+      url: https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+      source: The Hacker News
+      published: '2026-12-15T09:27:30+00:00'
+    - title: Hackers automate NemesIIS exploitation with self-spreading malware
+      url: https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware
+      source: BleepingComputer
+      published: '2026-12-15T08:55:30+00:00'
+    - title: Self-Spreading NemesIIS Worm Targeting Vulnerable Servers
+      url: https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers
+      source: Dark Reading
+      published: '2026-12-15T17:46:26+00:00'
+    - title: NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers
+      url: https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis
+      source: Infosecurity Magazine
+      published: '2026-12-15T15:00:00+00:00'
+    - title: New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild
+      url: https://cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis
+      source: Cybersecurity News
+      published: '2026-12-15T14:36:25+00:00'
+    - title: CISA Adds Two Known Exploited Vulnerabilities to Catalog
+      url: https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-142119 to Known Exploited Vulnerabilities: ONLYOFFICE Workspace Insufficient
+        Verification of Data Authenticity Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-142119
+      source: CISA KEV
+      published: '2026-12-15T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-123903 to Known Exploited Vulnerabilities: Broadcom VMware vCenter Server
+        Improper Authentication Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-123903
+      source: CISA KEV
+      published: '2026-12-15T12:00:00+00:00'
+    published: '2026-12-15T12:35:00+00:00'
+  - id: 0f5014b69a0f
+    rank: 3
+    title: AI-driven NemesIIS campaign hits NASA, Energy Department and dozens of federal agencies
+    summary: New reporting identifies an Artex-powered campaign exploiting CVE-2026-142748 (NemesIIS)
+      as the cause of breaches at NASA, the US Energy Department and dozens of government agencies, with
+      nearly 80 federal systems compromised.
+    url: https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    - TechGig
+    - Diario AS
+    - LinkedIn
+    - Cybernews
+    labels:
+    - AI Exploitation
+    - autonomous exploitation
+    - CVE-2026-142748
+    - government
+    - active exploitation
+    rationale: Materially expands the earlier AI-assisted government breach story with named victims and
+      Artex attribution.
+    is_update: true
+    supersedes: a69c22c4dc75
+    what_changed: 'Attribution and scope expanded: the campaign is now tied to Artex-powered NemesIIS
+      exploitation, with named victims including NASA and the US Energy Department and nearly 80 federal
+      systems compromised.'
+    cluster: a69c22c4dc75
+    cluster_key: agencies-and-campaign-department-dozens-driven-energy-federal-hits-nasa-nemesiis
+    coverage:
+    - title: US Government Agencies Hit by AI-Driven NemesIIS Attacks
+      url: https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks
+      source: Dark Reading
+      published: '2026-12-14T22:32:08+00:00'
+    - title: Hackers exploit Microsoft IIS vulnerability to target U.S. government agencies
+      url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWXNDdThZb3RRTHFZYlRtZ3VERi1UNmZBNkZqREpxYzlKVFJDakZHc0ZRMXpYckt3Uk84WXVmVkxXRW5VYzNZdmhXN1A0RXhSX3JqWXdLZU9rZTNkb0lyRE1XMkVBeVVRS2ZVVERRUXBWWTJFX3BLdzVjQkY4blowRGxzUm9WdnhBSngzRnllM3doUXJOdnU3NmRmTEZEZ0ZMZHotX2xKSXNUalVzd3JqX2JJemVEZWdnTGJwUDhvOTktVzM1MU9IakZvOEY3U2NNSDZlQ2lKb0tyQdIBygFBVV95cUxPb2kwdy1wMVpkX043QTNCOEZ4VTVIb3ZzMHFlSVBta2VWb0djdzJWb2s1bVY3ZVdxaTBnMHBhcml5MS16Z00tNk5mNGdnLTZNVkh1MlR5dDM4aFpPV09Gd1A4Z3p2NVlCUUhJeE1TSmhQWmE1UkxqVVBRT2NjZl9xMjdOcUp6V0pSTGJ6dml5RnJwdEhrVkNrMzJXVllrRWRHVzBsQ1BmQ2d3TmtxSWptb292dC1Qd1FpM1hZYkRwem9hVVZxMmFVeHBR
+      source: TechGig
+      published: '2026-12-15T23:58:03+00:00'
+    - title: 'A Microsoft vulnerability and the help of AI: How hackers managed to attack NASA'
+      url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNckUweU9FZGZRV2Z0R0RieEZIVFVTUWFfbURjc0UtS2swWFp5ZlZyTXk2dlpkWTBhdWVsdVdFYXhnX05GQ2czcnFrd21pTTZhT3VBeDNNQXdlTXRKRFZ0MTBzdllWUmhobkQ5eDBpdzYxZWFiNm9wNTNkWkJwWjhRNm5JUE5JNFFISlFRZXp3T3h0NE5jczBaN2FON0Ytb29LdTZWX0FmXzBCeHZvY0w0NkJpc29MV1Y5OW1kVkU1enZXY1E
+      source: Diario AS
+      published: '2026-12-15T20:59:40+00:00'
+    - title: AI-Powered Hackers Breach NASA, US Energy Department and Dozens of Government Agencies Using
+        Critical Microsoft Vulnerability
+      url: https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlRnTmZJQVRyRGRvMDhJSjdkNjNrQU9DVkFLQWJlblpscFRzNWJYaERneHp0eEJzY0g1QU5xdk9SM01ncXMyZ0NRTl9sRGxMaTFJWFhsZTZDRUNORTdYUlBLVXpseG5YSjVPVUJ5WElJMWJ4bUFlbU5PRnlqOG1UeHFkd3ZZOEZnRGJwaFhtdkUxUQ
+      source: LinkedIn
+      published: '2026-12-15T19:20:31+00:00'
+    - title: AI hackers breach nearly 80 federal systems via Microsoft flaw
+      url: https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDJrQ1czSUw1TnRUeUZUZkVPLV9LRVJTVVEzRVY2Y1B5NTgyRUx5dllmOU9DaHQxMTJvVWZzc3BOZ2JIMW1Ed3pjTjI2SHhLb2JaUTdXSVVXV0w2UWdFSmdhNWNQUV9CaHI1MVEyWlg1NWxlcTZyVFhxU3JYYUx3Um5XSkR3VVk
+      source: Cybernews
+      published: '2026-12-15T11:48:36+00:00'
+    published: '2026-12-14T22:32:08+00:00'
+  - id: c9e9d6a70931
+    rank: 4
+    title: OpenAI shows GPT-6 Cyber adapting an NGINX exploit at runtime
+    summary: OpenAI's security research write-up 'Dynamic Weird Machine Programming' demonstrates GPT-6
+      Cyber adapting an NGINX exploit at runtime, showing frontier models changing exploit behavior in
+      response to live conditions.
+    url: https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ
+    image: ''
+    sources:
+    - OpenAI
+    - Unite.AI
+    labels:
+    - AI security research
+    - autonomous exploitation
+    - vulnerability research
+    - AI agents
+    rationale: Demonstrated AI security research showing a frontier model adapting a real exploit at runtime.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c9e9d6a70931
+    cluster_key: adapting-cyber-exploit-gpt-nginx-openai-runtime-shows
+    coverage:
+    - title: Dynamic Weird Machine Programming
+      url: https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ
+      source: OpenAI
+      published: '2026-12-15T18:13:21+00:00'
+    - title: OpenAI Shows GPT-6 Cyber Adapting an NGINX Exploit at Runtime
+      url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYk0zeTNYT1VmZ25SekFjUW5tNEVQeU8zODF5RURzMElQZ0JwT1ZGUG1GNXN6N28yX2hVRGRrTEQ0WDJDTE5oV2ZGRzE4alU5V1V3eDhtNU9TUFBjVmZ2ZmlaRnh5eXQtcEwzYVNLUE1EeTJla1pLN0RuZFBka3RCam5wZGhpTEE0LUJR
+      source: Unite.AI
+      published: '2026-12-15T18:41:02+00:00'
+    published: '2026-12-15T18:13:21+00:00'
+  - id: 3faed9ece8b8
+    rank: 5
+    title: Exposed 122GB ARTEX backup reveals AI hacking campaign targeting digital assets
+    summary: An exposed directory contained a 122GB backup of a customized ARTEX installation, including
+      task histories, compiled builds and a database that tied the framework to theft of gift card codes
+      and unauthorized access to paid AI models, offering a rare operator-side view of an AI-assisted
+      campaign.
+    url: https://cybersecuritynews.com/exposed-122gb-artex-backup
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Exposed-122GB-ARTEX-Backup-Reveals-Hidden-AI-Hacking-Campaign-Targeting-Digital-Asset.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - AI Exploitation
+    - autonomous exploitation
+    - threat intelligence
+    - malware analysis
+    rationale: Provides unusually detailed evidence of how an ARTEX-style AI hacking framework was actually
+      operated.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3faed9ece8b8
+    cluster_key: 122gb-artex-assets-backup-campaign-digital-exposed-hacking-reveals-targeting
+    coverage:
+    - title: Exposed 122GB ARTEX Backup Reveals Hidden AI Hacking Campaign Targeting Digital Asset
+      url: https://cybersecuritynews.com/exposed-122gb-artex-backup
+      source: Cybersecurity News
+      published: '2026-12-15T18:31:53+00:00'
+    published: '2026-12-15T18:31:53+00:00'
+  - id: 1246512dcb2b
+    rank: 6
+    title: Strike7 reports first $100,000 HackerOne payout for AI-discovered vulnerability
+    summary: Security team Strike7 says it earned HackerOne's first $100,000 bounty for an AI-discovered
+      vulnerability, as autonomous offensive security accelerates vulnerability discovery.
+    url: https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UbzAtTGlSc20xT2x3bUpKWEEySVpWSXRtbmNMeHRZTFM5MEdNSnVPcWhQVWVYMEdOWnpB
+    image: ''
+    sources:
+    - Howl.Link
+    labels:
+    - AI security research
+    - autonomous exploitation
+    - vulnerability research
+    rationale: Concrete milestone showing AI-discovered vulnerabilities producing real bug-bounty results.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1246512dcb2b
+    cluster_key: 000-100-discovered-first-for-hackerone-payout-reports-strike7-vulnerability
+    coverage:
+    - title: Strike7 Claims First ,000 HackerOne Payout for AI-Discovered Vulnerability as Autonomous
+        Offensive Security Accelerates
+      url: https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UbzAtTGlSc20xT2x3bUpKWEEySVpWSXRtbmNMeHRZTFM5MEdNSnVPcWhQVWVYMEdOWnpB
+      source: Howl.Link
+      published: '2026-12-15T16:50:00+00:00'
+    published: '2026-12-15T16:50:00+00:00'
+  - id: 19eb0e1fa203
+    rank: 7
+    title: GitLab drops hidden instructions to AI agents after prompt-injection complaints
+    summary: GitLab removed hidden instructions embedded in work item pages that were visible only to
+      AI agents, after users compared the behavior to prompt injection. The text had directed agents to
+      use GitLab tools and was changeable by the company.
+    url: https://eduvisiongaza.org/story/2285/gitlab-drops-hidden-instructions-to-ai-agents-after-users-compare-them-to-prompt
+    image: https://aii.news/og/story/2285.png
+    sources:
+    - aii.news
+    labels:
+    - prompt injection
+    - AI security research
+    rationale: 'Material development in the earlier GitLab hidden-instructions story: the company has
+      now removed the agent-visible text.'
+    is_update: true
+    supersedes: 260f5b69d455
+    what_changed: GitLab has now dropped the hidden instructions from its work item pages after users
+      compared them to prompt injection.
+    cluster: 260f5b69d455
+    cluster_key: after-agents-complaints-drops-gitlab-hidden-injection-instructions-prompt
+    coverage:
+    - title: GitLab drops hidden instructions to AI agents after users compare them to prompt injection
+      url: https://eduvisiongaza.org/story/2285/gitlab-drops-hidden-instructions-to-ai-agents-after-users-compare-them-to-prompt
+      source: aii.news
+      published: '2026-12-15T05:06:26.615000+00:00'
+    - title: GitLab entfernt versteckte Anweisungen an KI-Agenten, nachdem Nutzer sie mit Prompt Injection
+        verglichen
+      url: https://eduvisiongaza.org/de/story/2285/gitlab-drops-hidden-instructions-to-ai-agents-after-users-compare-them-to-prompt
+      source: aii.news
+      published: '2026-12-15T05:06:26.615000+00:00'
+    published: '2026-12-15T05:06:26.615000+00:00'
+  breaches:
+  - id: 89b16f6029f3
+    rank: 1
+    title: Hackers breach Redsys payment gateway, 500,000 credit cards exposed
+    summary: Spanish payment processor Redsys confirmed it detected and neutralized an intrusion affecting
+      part of its e-commerce payment gateway during Cyber Monday; Spanish media report the incident may
+      have exposed data for around 500,000 payment cards. Redsys has not disclosed the exact types of
+      card data involved or how the attackers got in.
+    url: https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg
+    sources:
+    - BleepingComputer
+    - DataBreaches.net
+    - Cybersecurity News
+    labels:
+    - data breach
+    - banking
+    rationale: Confirmed breach at a major Spanish payment processor with a reported 500,000 cards affected;
+      high urgency for cardholders to watch for fraud.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 89b16f6029f3
+    cluster_key: 000-500-breach-cards-credit-exposed-gateway-hackers-payment-redsys
+    coverage:
+    - title: Hackers breach Redsys payment gateway, 500,000 credit cards exposed
+      url: https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed
+      source: BleepingComputer
+      published: '2026-12-15T20:53:52+00:00'
+    - title: Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards
+      url: https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards
+      source: DataBreaches.net
+      published: '2026-12-15T13:49:17+00:00'
+    - title: Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers
+      url: https://cybersecuritynews.com/trezor-shipping-data-breach
+      source: Cybersecurity News
+      published: '2026-12-15T17:02:46+00:00'
+    - title: Trend Micro discloses data breach after NemesIIS attacks
+      url: https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks
+      source: BleepingComputer
+      published: '2026-12-15T16:00:30+00:00'
+    - title: Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack
+      url: https://cybersecuritynews.com/trend-micro-data-breach
+      source: Cybersecurity News
+      published: '2026-12-15T15:38:40+00:00'
+    published: '2026-12-15T20:53:52+00:00'
+  - id: 42dee68d0e0c
+    rank: 2
+    title: MetLife confirms cyberattack that exposed data on employee benefits portals
+    summary: MetLife told the SEC that a cyber incident last month exposed certain information in its
+      US group benefits portals, forcing it to take some systems offline for several hours. The insurer
+      says the systems are now operational and stable; it has not disclosed the number of affected people
+      or what data was accessed. Related reporting also notes Mutual of Omaha disclosed a breach amid
+      a string of attacks on life insurers.
+    url: https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals
+    image: http://cms.therecord.media/uploads/metlife_building_vinny_weisman_unsplash_3269c3c21a.jpg
+    sources:
+    - The Record
+    - DataBreaches.net
+    labels:
+    - data breach
+    rationale: Named insurance giant confirmed a breach via SEC filing; part of a wave of life insurer
+      incidents and relevant to people using benefits portals.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 42dee68d0e0c
+    cluster_key: benefits-confirms-cyberattack-data-employee-exposed-metlife-portals-that
+    coverage:
+    - title: MetLife confirms cyberattack that exposed data on employee benefits portals
+      url: https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals
+      source: The Record
+      published: '2026-12-15T18:26:00+00:00'
+    - title: Insurance giants MetLife and Mutual of Omaha reveal breaches
+      url: https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches
+      source: DataBreaches.net
+      published: '2026-12-15T13:49:30+00:00'
+    published: '2026-12-15T18:26:00+00:00'
+  - id: 9d277a1be13f
+    rank: 3
+    title: Trend Micro discloses data breach after NemesIIS attacks
+    summary: Trend Micro disclosed that attackers exploited the NemesIIS vulnerability (CVE-2026-142748)
+      on one of its IIS servers and stole partner portal data belonging to some customers, including names,
+      company names, email addresses, usernames, and portal login passwords. The company reset affected
+      passwords and said it is notifying impacted customers.
+    url: https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/15/0_trend-micro-header.jpg
+    sources:
+    - BleepingComputer
+    - Cybersecurity News
+    labels:
+    - data breach
+    - CVE-2026-142748
+    rationale: First major security vendor to disclose a breach tied to the NemesIIS exploit; includes
+      compromised partner portal credentials requiring customer action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9d277a1be13f
+    cluster_key: after-attacks-breach-data-discloses-micro-nemesiis-trend
+    coverage:
+    - title: Trend Micro discloses data breach after NemesIIS attacks
+      url: https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks
+      source: BleepingComputer
+      published: '2026-12-15T16:00:30+00:00'
+    - title: Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack
+      url: https://cybersecuritynews.com/trend-micro-data-breach
+      source: Cybersecurity News
+      published: '2026-12-15T15:38:40+00:00'
+    - title: Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers
+      url: https://cybersecuritynews.com/trezor-shipping-data-breach
+      source: Cybersecurity News
+      published: '2026-12-15T17:02:46+00:00'
+    published: '2026-12-15T16:00:30+00:00'
+  - id: e7bdee80c5c2
+    rank: 4
+    title: Barnes & Noble discloses data breach exposing customer info
+    summary: US bookstore chain Barnes & Noble warned customers that their personal information and order
+      details were exposed after a breach at one of its third-party service providers. The retailer cautioned
+      that customers may receive fraudulent emails or text messages referencing their orders.
+    url: https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/15/BarnesandNoble.jpg
+    sources:
+    - BleepingComputer
+    - DataBreaches.net
+    labels:
+    - data breach
+    - Third-Party Breach
+    - Retail
+    rationale: Retailer confirmed a breach through a third-party provider exposing customer PII and order
+      details, with a direct risk of follow-on phishing.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e7bdee80c5c2
+    cluster_key: barnes-breach-customer-data-discloses-exposing-info-noble
+    coverage:
+    - title: Barnes & Noble discloses data breach exposing customer info
+      url: https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info
+      source: BleepingComputer
+      published: '2026-12-15T07:29:12+00:00'
+    - title: Barnes & Noble warns customers of data breach
+      url: https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach
+      source: DataBreaches.net
+      published: '2026-12-15T01:08:44+00:00'
+    published: '2026-12-15T07:29:12+00:00'
+  - id: 141980d113f4
+    rank: 5
+    title: IT impersonators hack Austin Health and other key Victorian health services
+    summary: Hackers gained unauthorized access to systems at Melbourne's Austin Health after impersonating
+      IT staff and convincing employees to grant access, according to a Department of Health source. The
+      social-engineering intrusions are part of a campaign that has also hit other key Victorian health
+      services; the full scope of data impact is not yet clear.
+    url: https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - data breach
+    - social engineering
+    - healthcare
+    rationale: Confirmed unauthorized access at a major hospital through impersonation of IT staff; healthcare
+      PII is at risk and the incident signals a broader campaign.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 141980d113f4
+    cluster_key: and-austin-hack-health-health-impersonators-key-other-services-victorian
+    coverage:
+    - title: IT impersonators hack Austin Health and other key Victorian health services
+      url: https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services
+      source: DataBreaches.net
+      published: '2026-12-15T13:49:44+00:00'
+    published: '2026-12-15T13:49:44+00:00'
+  - id: f9c32245880a
+    rank: 6
+    title: Woolworths reports $180 million sales loss after cyberattacks
+    summary: Australian retail giant Woolworths reported $180 million in sales losses after cyberattacks
+      forced it to shut down online shopping last week. The figure adds a financial impact estimate to
+      previously disclosed attacks that also exposed a customer database holding roughly 14 million Australian
+      records.
+    url: https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/15/Woolworths.jpg
+    sources:
+    - BleepingComputer
+    - SecurityWeek
+    labels:
+    - data breach
+    - Retail
+    - Financial Loss
+    rationale: 'Material update to the previously published Woolworths cyberattack story: the company
+      quantified $180 million in lost sales.'
+    is_update: true
+    supersedes: '318786749712'
+    what_changed: Woolworths quantified the financial impact at $180 million in lost sales after the cyberattacks
+      forced it to suspend online shopping.
+    cluster: '318786749712'
+    cluster_key: 180-after-cyberattacks-loss-million-reports-sales-woolworths
+    coverage:
+    - title: Woolworths reports $180 million sales loss after cyberattacks
+      url: https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks
+      source: BleepingComputer
+      published: '2026-12-15T11:14:19+00:00'
+    - title: Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery
+        Stores
+      url: https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores
+      source: SecurityWeek
+      published: '2026-12-15T13:24:51+00:00'
+    published: '2026-12-15T11:14:19+00:00'
+  fraud_phishing:
+  - id: 23f06a0cb854
+    rank: 1
+    title: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks
+    summary: A phishing kit called Hostile Harbor has automated over 2,800 Microsoft 365 account takeovers
+      across 265 organizations, completing the takeover in as little as 18 seconds. Huntress warns that
+      the kit establishes persistent access, so resetting the password alone may not be enough to reclaim
+      the account.
+    url: https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds
+    image: ''
+    sources:
+    - BleepingComputer
+    - newsagentdata.com
+    labels:
+    - phishing
+    - account takeover
+    - Credential Theft
+    - automated attacks
+    rationale: Concrete, large-scale automated phishing kit targeting Microsoft 365 accounts; not previously
+      published on the board.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 23f06a0cb854
+    cluster_key: 365-800-accounts-attacks-automated-hijacks-kit-microsoft-phishing
+    coverage:
+    - title: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks
+      url: https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds
+      source: BleepingComputer
+      published: '2026-12-15T16:18:25+00:00'
+    - title: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks
+      url: https://newsagentdata.com/news/a/1391407873-phishing-kit-hijacks-2-800-microsoft-365-accounts-in
+      source: newsagentdata.com
+      published: '2026-12-16T02:16:47.378917+00:00'
+    published: '2026-12-15T16:18:25+00:00'
+  - id: a7c88772b30b
+    rank: 2
+    title: 'Fake AI launches: NVIDIA and OpenAI phishing campaign uses webinar invitations'
+    summary: Cofense discovered a phishing campaign impersonating OpenAI and NVIDIA with webinar invitations
+      offering a 'Frontier Model Early Access' lure. Instead of using fear-based warnings, the attack
+      exploits trust in well-known AI brands to make the fake signup page convincing and harvest credentials.
+    url: https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign
+    image: https://cofense.com/getContentAsset/2ca9b3b6-43d7-45f4-8435-6d0e873086f1/116289b0-4d1b-4ed6-8294-b51f0bb43062/Blog-Thumbnail-V6-(1).png?language=en
+    sources:
+    - Cofense
+    labels:
+    - phishing
+    - AI Phishing
+    - Impersonation
+    rationale: New phishing campaign with a recognizable AI-brand webinar lure aimed at a wide audience.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a7c88772b30b
+    cluster_key: and-campaign-fake-invitations-launches-nvidia-openai-phishing-uses-webinar
+    coverage:
+    - title: 'Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign'
+      url: https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign
+      source: Cofense
+      published: '2026-12-15T06:00:00+00:00'
+    published: '2026-12-15T06:00:00+00:00'
+  - id: 342e580677c1
+    rank: 3
+    title: 171 fake GitHub repositories spread ClickFix password-stealing malware
+    summary: Attackers created 171 fake GitHub repositories advertising game cheats, Roblox scripting
+      tools, cracked software, and portable AI apps. The download links lead to fake release pages hosted
+      on compromised websites, where ClickFix prompts trick visitors into running a command that installs
+      Windows password-stealing malware; 128 of 144 repositories still online served working ClickFix
+      pages.
+    url: https://cybersecuritynews.com/171-fake-github-repositories
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Create-171-Fake-GitHub-Repositories-to-Spread-ClickFix-Password-Stealing-Malware.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - ClickFix
+    - phishing
+    - Credential Theft
+    - GitHub
+    rationale: Expands earlier ClickFix-on-GitHub reporting with concrete new campaign details and scale.
+    is_update: true
+    supersedes: 3762e0cc0fb9
+    what_changed: New reporting puts the campaign at 171 fake repositories, broadens the lure categories
+      to game cheats, Roblox scripting tools, cracked software and portable AI apps, and documents 128
+      of 144 checked repositories still serving working ClickFix pages.
+    cluster: 3762e0cc0fb9
+    cluster_key: 171-clickfix-fake-github-malware-password-repositories-spread-stealing
+    coverage:
+    - title: Hackers Create 171 Fake GitHub Repositories to Spread ClickFix Password-Stealing Malware
+      url: https://cybersecuritynews.com/171-fake-github-repositories
+      source: Cybersecurity News
+      published: '2026-12-15T17:44:42+00:00'
+    published: '2026-12-15T17:44:42+00:00'
+  policy:
+  - id: 6b4da2f6c0d9
+    rank: 1
+    title: DOJ charges Chinese national, Treasury sanctions Myanmar scam-compound enablers
+    summary: U.S. prosecutors charged Wu Huagang for managing Laos Mobile, a company accused of providing
+      internet access and proxy services to scam centers in Myanmar. In a coordinated action, the Treasury
+      Department imposed sanctions on people and companies tied to the scam-compound supply chain. The
+      DOJ's Scam Center Strike Force unsealed the charges as part of ongoing enforcement against operations
+      that defraud Americans.
+    url: https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2293541461.jpg
+    sources:
+    - CyberScoop
+    - The Record
+    labels:
+    - law enforcement
+    - scam centers
+    - sanctions
+    - DOJ
+    rationale: New DOJ charges and Treasury sanctions targeting infrastructure providers for Southeast
+      Asian scam compounds — a concrete enforcement action not previously published on the board.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6b4da2f6c0d9
+    cluster_key: charges-chinese-compound-doj-enablers-myanmar-national-sanctions-scam-treasury
+    coverage:
+    - title: Justice, Treasury strike out at Southeast Asia scam compound abetters
+      url: https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile
+      source: CyberScoop
+      published: '2026-12-15T17:51:08+00:00'
+    - title: Chinese national charged for providing internet services to Myanmar scam compounds
+      url: https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services
+      source: The Record
+      published: '2026-12-15T19:31:00+00:00'
+    published: '2026-12-15T17:51:08+00:00'
+  - id: d4f99048f5db
+    rank: 2
+    title: Ukraine detains dozens in crackdown on deepfake and dating-scam call centers
+    summary: Ukraine's SBU security service detained dozens of people in an operation against two networks
+      of fraudulent call centers that used deepfakes and dating scams to steal money. The action is part
+      of a wider enforcement push that also includes corruption accusations against public officials.
+    url: https://therecord.media/ukraine-sbu-operation-against-scam-centers
+    image: http://cms.therecord.media/uploads/sbu_scam_center_crackdown_2026_61958573d9.jpg
+    sources:
+    - The Record
+    labels:
+    - law enforcement
+    - scam centers
+    - cybercrime
+    - Fraud
+    rationale: Law enforcement takedown of fraudulent call-center networks, squarely within the policy
+      and enforcement mandate.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d4f99048f5db
+    cluster_key: and-call-centers-crackdown-dating-deepfake-detains-dozens-scam-ukraine
+    coverage:
+    - title: Ukraine busts call center networks that used deepfakes, dating scams to steal money
+      url: https://therecord.media/ukraine-sbu-operation-against-scam-centers
+      source: The Record
+      published: '2026-12-15T14:05:00+00:00'
+    published: '2026-12-15T14:05:00+00:00'
+  - id: 34af7251bcbb
+    rank: 3
+    title: G7 cybersecurity working group issues guidance to boost SME resilience
+    summary: The G7 Cybersecurity Working Group published new advice calling for coordinated action to
+      improve the cyber resilience of small and medium-sized enterprises. The guidance gives governments
+      and organizations a framework for addressing SME security gaps.
+    url: https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme
+    image: https://assets.infosecurity-magazine.com/webpage/og/ec10c4e2-305d-4cc8-9a4b-6097cd559e1c.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - policy
+    - government
+    rationale: Government advisory from the G7 that sets expectations for coordinated SME cybersecurity
+      action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 34af7251bcbb
+    cluster_key: boost-cybersecurity-group-guidance-issues-resilience-sme-working
+    coverage:
+    - title: G7 Issues New Advice to Boost SME Cybersecurity
+      url: https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme
+      source: Infosecurity Magazine
+      published: '2026-12-15T10:30:00+00:00'
+    published: '2026-12-15T10:30:00+00:00'
+  - id: 92dd78f492ef
+    rank: 4
+    title: noyb sues Luxembourg and Austrian DPAs over failure to enforce GDPR against Amazon
+    summary: Privacy group noyb is taking Luxembourg's and Austria's data protection authorities to court
+      after years of inaction on a GDPR access-request complaint against Amazon. The DPAs allegedly refused
+      to act despite procedural violations and a November 2026 decision that noyb says shields Amazon
+      from enforcement.
+    url: https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon
+    image: https://noyb.eu/sites/default/files/styles/facebook/public/2026-12/header_lux.jpg?h=7fb184f4&itok=QSIXtVNG
+    sources:
+    - noyb
+    labels:
+    - GDPR
+    - privacy
+    - Enforcement
+    - EU
+    rationale: Legal action challenging data-protection regulator inaction over Amazon; relevant to GDPR
+      enforcement and regulatory accountability.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 92dd78f492ef
+    cluster_key: against-amazon-and-austrian-dpas-enforce-failure-gdpr-luxembourg-noyb-over-sues
+    coverage:
+    - title: noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon
+      url: https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon
+      source: noyb
+      published: '2026-12-15T06:00:00+00:00'
+    published: '2026-12-15T06:00:00+00:00'
+  security_tools:
+  - id: 2996993dd509
+    rank: 1
+    title: 'Vigilo: CERT-EU’s open-source AI agents pentest apps and prove findings'
+    summary: CERT-EU has released Vigilo, an open-source suite that uses AI agents to penetration-test
+      applications and produce evidence for each finding. It gives security teams an agent-driven pentesting
+      option with proof-of-exploit output.
+    url: https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1FWQlZrTzBIcGdsQUpleEllM1VuYmJ2NUxZVGRBSXpQb3E3TGxuQVpLdHBhZ0o1U3JSS2dEQmZINU9iRkdQNmZxUzdhV3RiX3F4aE1rN3NOQWVFUDlkT1lnVmNWbFlSS19hWUJUYVJxbEVfUlFyS19OWGRJMkpELUJlVHJWeXhjSGNzRkdR
+    image: ''
+    sources:
+    - Help Net Security
+    labels:
+    - AI agents
+    - Pentesting
+    - open source
+    rationale: Newly released open-source agentic pentesting tool from CERT-EU that security practitioners
+      can run today.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2996993dd509
+    cluster_key: agents-and-apps-cert-findings-open-pentest-prove-source-vigilo
+    coverage:
+    - title: 'Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find'
+      url: https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1FWQlZrTzBIcGdsQUpleEllM1VuYmJ2NUxZVGRBSXpQb3E3TGxuQVpLdHBhZ0o1U3JSS2dEQmZINU9iRkdQNmZxUzdhV3RiX3F4aE1rN3NOQWVFUDlkT1lnVmNWbFlSS19hWUJUYVJxbEVfUlFyS19OWGRJMkpELUJlVHJWeXhjSGNzRkdR
+      source: Help Net Security
+      published: '2026-12-15T06:30:23+00:00'
+    published: '2026-12-15T06:30:23+00:00'
+  - id: 372ca4fa1fc7
+    rank: 2
+    title: 'Warden: Open-source Linux runtime security and eBPF EDR agent'
+    summary: Warden is an open-source Linux runtime security and EDR agent built with Rust and eBPF, using
+      BPF-LSM and XDP for real-time threat detection, behavioral telemetry, process and network attribution,
+      and kernel-level policy enforcement.
+    url: https://kitploit.com/en/tools/github/sitorch/warden
+    image: https://assets.kitploit.com/production/public/tools/66650/e4665d87f219dfdfbafe7ed5a945ee2e637357bfb6408ee77c8a8e111b59d91b-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Linux
+    - eBPF
+    - open source
+    rationale: Directly usable open-source defensive tooling with inspectable source and kernel-level
+      detection capabilities.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 372ca4fa1fc7
+    cluster_key: agent-and-ebpf-edr-linux-open-runtime-security-source-warden
+    coverage:
+    - title: Warden
+      url: https://kitploit.com/en/tools/github/sitorch/warden
+      source: KitPloit
+      published: '2026-12-16T01:09:05+00:00'
+    published: '2026-12-16T01:09:05+00:00'
+  - id: 97fe758744de
+    rank: 3
+    title: PEASS-ng v20261215-dc785746 updates privilege escalation suite
+    summary: PEASS-ng v20261215-dc785746 is the latest snapshot of the widely used Privilege Escalation
+      Awesome Scripts suite, providing automated enumeration of privilege escalation vectors across Linux,
+      Windows, and macOS.
+    url: https://kitploit.com/en/posts/peass-ng-528ae5c8026e603f
+    image: https://assets.kitploit.com/production/public/tools/6539/38fe61449bd0ad2658a7894d10c7d728b9eff6b1393c47c751fade67424ae1fc.png
+    sources:
+    - KitPloit
+    labels:
+    - Pentesting
+    - red team
+    - open source
+    rationale: Fresh release of a mainstream offensive security tool used by pentesters and red teams.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 97fe758744de
+    cluster_key: dc785746-escalation-peass-privilege-suite-updates-v20261215
+    coverage:
+    - title: PEASS-ng v20261215-dc785746
+      url: https://kitploit.com/en/posts/peass-ng-528ae5c8026e603f
+      source: KitPloit
+      published: '2026-12-15T09:28:02+00:00'
+    published: '2026-12-15T09:28:02+00:00'
+  - id: f4ddc01fe2bf
+    rank: 4
+    title: 'rust-suite: Rust/Tauri intercepting proxy workbench for HTTP, WebSocket and non-HTTP TCP'
+    summary: rust-suite is a native Rust and Tauri v2 intercepting proxy workbench supporting HTTP, WebSocket,
+      and non-HTTP TCP protocols, giving testers a cross-platform toolkit for inspecting and mutating
+      traffic.
+    url: https://kitploit.com/en/tools/github/bobongku/rust-suite
+    image: https://assets.kitploit.com/production/public/tools/66529/b8e8a92e21601a46b64f34597bfa4af5691f4054d2309f2314b760f2e0b9c4e1-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Web Security
+    - traffic inspection
+    - open source
+    rationale: Concrete, installable open-source proxy tool for web and protocol-level security testing.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f4ddc01fe2bf
+    cluster_key: and-for-http-intercepting-non-proxy-rust-rust-suite-tauri-websocket-workbench
+    coverage:
+    - title: rust-suite
+      url: https://kitploit.com/en/tools/github/bobongku/rust-suite
+      source: KitPloit
+      published: '2026-12-15T12:23:32+00:00'
+    published: '2026-12-15T12:23:32+00:00'
+  - id: c61d9b6a45e0
+    rank: 5
+    title: 'OTserver: Self-hosted OT asset inventory with industrial protocol discovery and CISA KEV matching'
+    summary: OTserver is a self-hosted operational technology asset inventory that automatically discovers
+      assets using industrial protocols, enforces site-scoped access and immutable change history, and
+      matches findings against CISA KEV, NVD, and CSAF data. A companion otserver-otter CLI and GUI provides
+      read-only OT discovery.
+    url: https://kitploit.com/en/tools/github/otserverotter/otserver
+    image: https://assets.kitploit.com/production/public/tools/66520/45b70e41989e01bcf4324fee519e75e6f16159283fa4e1af6836fc1c52de2a38-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - critical infrastructure
+    - open source
+    - CISA KEV
+    rationale: Practical open-source tooling for OT asset visibility and vulnerability matching, with
+      a companion discovery interface.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c61d9b6a45e0
+    cluster_key: and-asset-cisa-discovery-hosted-industrial-inventory-kev-otserver-protocol-self-with
+    coverage:
+    - title: OTserver
+      url: https://kitploit.com/en/tools/github/otserverotter/otserver
+      source: KitPloit
+      published: '2026-12-15T02:06:17+00:00'
+    - title: otserver-otter
+      url: https://kitploit.com/en/tools/github/otserverotter/otserver-otter
+      source: KitPloit
+      published: '2026-12-15T03:07:06+00:00'
+    published: '2026-12-15T02:06:17+00:00'
+  - id: a1f42d3e72dc
+    rank: 6
+    title: 'osinttoys: Cross-platform OSINT toolkit querying 46 sources for profiles and relationships'
+    summary: osinttoys is a cross-platform OSINT toolkit that queries 46 sources in parallel for emails,
+      usernames, phone numbers, and crypto wallets, building unified profiles and relationship graphs.
+    url: https://kitploit.com/en/tools/github/osintcommunity/osinttoys
+    image: https://assets.kitploit.com/production/public/tools/66646/f0ccc11b25fd5fbd1c8781c8be7ac79574c1a440e5275aea5d687e9ee0f7f662-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - OSINT
+    - open source
+    rationale: Ready-to-run open-source OSINT framework with broad source coverage for investigations.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a1f42d3e72dc
+    cluster_key: and-cross-for-osint-osinttoys-platform-profiles-querying-relationships-sources-toolkit
+    coverage:
+    - title: osinttoys
+      url: https://kitploit.com/en/tools/github/osintcommunity/osinttoys
+      source: KitPloit
+      published: '2026-12-16T02:09:37+00:00'
+    published: '2026-12-16T02:09:37+00:00'
+  - id: '893957878277'
+    rank: 7
+    title: 'Aliens_eye: AI-powered OSINT engine maps 7,700+ social media identities'
+    summary: Aliens_eye is an AI-powered OSINT engine for discovering and mapping more than 7,700 social
+      media identities across the web, automating user enumeration for investigations.
+    url: https://kitploit.com/en/posts/aliens_eye-8b11935e05d32951
+    image: https://assets.kitploit.com/production/public/tools/57021/48d726dc89a269d9e594f20f4c4ca8f6b8e895ccecccc69198ee998f0af10a88-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - OSINT
+    - AI
+    - open source
+    rationale: Open-source OSINT tool combining AI with social identity discovery, distinct from other
+      OSINT picks.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: '893957878277'
+    cluster_key: 700-aliens-engine-eye-identities-maps-media-osint-powered-social
+    coverage:
+    - title: Aliens_eye — Updated!
+      url: https://kitploit.com/en/posts/aliens_eye-8b11935e05d32951
+      source: KitPloit
+      published: '2026-12-15T13:29:09+00:00'
+    published: '2026-12-15T13:29:09+00:00'
+  - id: afb5ba9b6c22
+    rank: 8
+    title: 'OpenCTI v7.260811.0-lts.3: Open-source cyber threat intelligence platform update'
+    summary: OpenCTI v7.260811.0-lts.3 is the latest LTS release of the open-source cyber threat intelligence
+      platform, providing analysts with a central source of truth for managing CTI data, relationships,
+      and workflows.
+    url: https://kitploit.com/en/posts/opencti-ec1d1d202a3f49bb
+    image: https://assets.kitploit.com/production/public/tools/352/cbb54d84d8ab10ea2ff1f19f4f9470d0be3ec6f5ee1ad3afce5a4b501de52f32.png
+    sources:
+    - KitPloit
+    labels:
+    - Threat Intel
+    - open source
+    - OSINT
+    rationale: New LTS release of a widely used open-source CTI platform relevant to SOCs and threat analysts.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: afb5ba9b6c22
+    cluster_key: 260811-cyber-intelligence-lts-open-opencti-platform-source-threat-update
+    coverage:
+    - title: opencti v7.260811.0-lts.3
+      url: https://kitploit.com/en/posts/opencti-ec1d1d202a3f49bb
+      source: KitPloit
+      published: '2026-12-14T21:26:10+00:00'
+    published: '2026-12-14T21:26:10+00:00'
+  supply_chain:
+  - id: aa8bd9451722
+    rank: 1
+    title: Bex supply chain attack exfiltrates cloud and Kubernetes credentials via public GitHub Actions
+      logs
+    summary: Seven malicious commits were pushed to the main branch of bex-co/bex, an open-source self-hosted
+      deployment platform, planting credential-harvesting hooks in four CI scripts and patching the repository's
+      log redactor so stolen data flowed into public GitHub Actions build logs. This creates an exfiltration
+      channel that needs no outbound network connection. Anyone running bex or relying on the repository
+      should rotate cloud and Kubernetes credentials and audit CI logs for exposed secrets.
+    url: https://socket.dev/blog/bex-compromise
+    image: https://cdn.sanity.io/images/cgdhsj6q/production/c6aa598971eea12d6bce80b6acbdd0609d435b96-1462x804.png?w=1000&q=95&fit=max&auto=format
+    sources:
+    - Socket Threat Intel
+    - The Hacker News
+    labels:
+    - Software Supply Chain
+    - CI/CD
+    - cloud security
+    - exposed credentials
+    rationale: Direct compromise of a build pipeline and open-source project with credential exfiltration
+      through public logs; clear mitigation steps.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: aa8bd9451722
+    cluster_key: and-attack-bex-chain-cloud-credentials-exfiltrates-github-kubernetes-public-supply-via
+    coverage:
+    - title: Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub
+        Actions Logs
+      url: https://socket.dev/blog/bex-compromise
+      source: Socket Threat Intel
+      published: '2026-12-15T13:10:28+00:00'
+    - title: Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
+      url: https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
+      source: The Hacker News
+      published: '2026-12-15T16:22:43+00:00'
+    published: '2026-12-15T13:10:28+00:00'
+  - id: 539bc12f643a
+    rank: 2
+    title: 16 malicious Open VSX Solidity extensions use Ethereum smart contracts as C2
+    summary: Researchers at Unit 42 analyzed 16 malicious Solidity extensions published to the Open VSX
+      registry. The extensions use Ethereum smart contracts for command-and-control and load JPEG-embedded
+      Trojans directly into memory. Developers who installed any of these extensions should remove them
+      immediately and treat the affected environments as potentially compromised.
+    url: https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum
+    image: https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Malware_Category_1920x900-5.jpg
+    sources:
+    - Palo Alto Unit 42
+    labels:
+    - Software Supply Chain
+    - malware analysis
+    - C2
+    rationale: Malicious extensions in an open-source editor registry targeting developers; concrete remove-and-scan
+      action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 539bc12f643a
+    cluster_key: contracts-ethereum-extensions-malicious-open-smart-solidity-use-vsx
+    coverage:
+    - title: 'Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2'
+      url: https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum
+      source: Palo Alto Unit 42
+      published: '2026-12-15T15:00:08+00:00'
+    published: '2026-12-15T15:00:08+00:00'
+  - id: 0960845260f6
+    rank: 3
+    title: Hackers Poison Popup Maker Plugin Feed to Backdoor WordPress Sites
+    summary: Attackers abused the official notification feed of the Popup Maker WordPress plugin to distribute
+      malicious JavaScript in a supply-chain attack, backdooring sites that consumed it. WordPress administrators
+      should audit plugin feeds for injected scripts and review affected sites for unauthorized changes.
+    url: https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites
+    image: https://www.bleepstatic.com/content/hl-images/2026/06/18/WordPress.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - supply chain
+    - WordPress
+    - third-party-script
+    rationale: Compromise of a plugin's official notification feed is a supply-chain attack affecting
+      the WordPress ecosystem; admins get specific audit steps.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0960845260f6
+    cluster_key: backdoor-feed-hackers-maker-plugin-poison-popup-sites-wordpress
+    coverage:
+    - title: Hackers poison Popup Maker plugin feed to backdoor WordPress websites
+      url: https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites
+      source: BleepingComputer
+      published: '2026-12-14T21:56:54+00:00'
+    published: '2026-12-14T21:56:54+00:00'
+    is_carryover: true
+  threats:
+  - id: 5b93d17fec70
+    rank: 1
+    title: North Korea-linked hackers use fake Git projects and ClickFix to spread OtterCandy malware
+    summary: Operators linked to North Korea are distributing OtterCandy, a credential-stealing and remote-access
+      tool, through fake coding assignments and a ClickFix prompt. Simply running git status in a downloaded
+      project can trigger infection, so developers should avoid unsolicited repository links.
+    url: https://cybersecuritynews.com/malicious-git-projects
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/North-Korea-Linked-Hackers-Use-Malicious-Git-Projects-and-ClickFix-to-Spread-OtterCandy-Malware.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - North Korea
+    - ClickFix
+    - Credential Theft
+    - targeted attacks
+    - malware
+    rationale: Nation-state malware campaign with a new tool and delivery chain; no existing board story
+      covers OtterCandy.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5b93d17fec70
+    cluster_key: and-clickfix-fake-git-hackers-korea-linked-north-ottercandy-projects-spread-use
+    coverage:
+    - title: North Korea-Linked Hackers Use Malicious Git Projects and ClickFix to Spread OtterCandy Malware
+      url: https://cybersecuritynews.com/malicious-git-projects
+      source: Cybersecurity News
+      published: '2026-12-15T15:29:57+00:00'
+    published: '2026-12-15T15:29:57+00:00'
+  - id: d9eabe18f9de
+    rank: 2
+    title: New Pendlock Rust backdoor waits for attacker sign-off before deploying
+    summary: Bitdefender found Pendlock, a Rust-based backdoor in UK and Italian intrusions, designed
+      to resist analysis and hold final deployment until an attacker explicitly signs off. It provides
+      remote access and reflects the continued shift to Rust malware.
+    url: https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker
+    image: https://assets.infosecurity-magazine.com/webpage/og/677ad6cf-6c2f-42db-b312-fc1de6b63c70.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - malware
+    - Rust
+    - defense evasion
+    - UK
+    rationale: New malware family with hands-on intrusions in two countries and actionable analysis.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d9eabe18f9de
+    cluster_key: attacker-backdoor-before-deploying-for-new-off-pendlock-rust-sign-waits
+    coverage:
+    - title: Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying
+      url: https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker
+      source: Infosecurity Magazine
+      published: '2026-12-15T16:00:00+00:00'
+    published: '2026-12-15T16:00:00+00:00'
+  - id: c9170e4bdc61
+    rank: 3
+    title: TerminalFix lure leads to signed-binary sideload, SYSTEM access and stolen registry hives
+    summary: Huntress detailed an intrusion that began with a fake Cloudflare check (TerminalFix) and
+      used signed-binary sideloading to gain SYSTEM in under two hours, then stole registry hives. The
+      write-up gives defenders indicators for stopping similar hands-on-keyboard intrusions.
+    url: https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion
+    image: https://cdn.builder.io/api/v1/image/assets%2F3eb6f92aedf74f109c7b4b0897ec39a8%2Fc111eab942514566af26ee60a6705bd7
+    sources:
+    - Huntress
+    labels:
+    - ClickFix
+    - social engineering
+    - Windows Malware
+    - incident response
+    rationale: Real-world intrusion chain from a new social-engineering lure, including containment guidance.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c9170e4bdc61
+    cluster_key: access-and-binary-hives-leads-lure-registry-sideload-signed-stolen-system-terminalfix
+    coverage:
+    - title: A TerminalFix Lure to Hands-on-Keyboard Intrusion
+      url: https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion
+      source: Huntress
+      published: '2026-12-15T14:00:00+00:00'
+    published: '2026-12-15T14:00:00+00:00'
+  - id: af8a6e11dbaf
+    rank: 4
+    title: Sophos expands details on Cisco FMC attacks delivering Cyclops Blink backdoor
+    summary: New Sophos research adds technical detail to attacks against Cisco Firepower Management Center
+      that deploy Cyclops Blink, a backdoor tied to Russia's Sandworm group. The backdoor gives privileged
+      access for internal reconnaissance and intelligence gathering.
+    url: https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink
+    image: https://images.contentstack.io/v3/assets/blt38f1f401b66100ad/bltf23a839a7a2fb5c5/6b206c03c791894910fe7fc3/CyclopsBlink2-2612-Getty1405750746.jpg
+    sources:
+    - Sophos X-Ops
+    labels:
+    - malware
+    - Cisco
+    - C2
+    - espionage
+    rationale: Additional threat intelligence on an active nation-state backdoor campaign, useful for
+      detection.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: af8a6e11dbaf
+    cluster_key: attacks-backdoor-blink-cisco-cyclops-delivering-details-expands-fmc-sophos
+    coverage:
+    - title: Additional details on Cisco FMC attacks delivering Cyclops Blink
+      url: https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink
+      source: Sophos X-Ops
+      published: '2026-12-15T00:00:00+00:00'
+    published: '2026-12-15T00:00:00+00:00'
+  - id: b8d3cfabd792
+    rank: 5
+    title: Silver Fox group delivers ValleyRAT via Telegram phishing in Belarus
+    summary: Kaspersky observed Silver Fox, a group previously focused on Asia and Russia, running phishing
+      campaigns over Telegram that deliver ValleyRAT through ZIP archives. The new victim geography and
+      messenger-based delivery broaden the group's known targeting.
+    url: https://securelist.com/tr/valleyrat-targets-belarus/122281
+    image: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/15054631/silver-fox_securelist-featured_1200x600.jpg
+    sources:
+    - Securelist
+    labels:
+    - targeted attacks
+    - malware
+    - Telegram
+    rationale: Active targeted malware campaign with geographic expansion and new delivery chain.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b8d3cfabd792
+    cluster_key: belarus-delivers-fox-group-phishing-silver-telegram-valleyrat-via
+    coverage:
+    - title: 'Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT'
+      url: https://securelist.com/tr/valleyrat-targets-belarus/122281
+      source: Securelist
+      published: '2026-12-15T08:48:06+00:00'
+    published: '2026-12-15T08:48:06+00:00'
+  - id: fb41a4ac84a0
+    rank: 6
+    title: LG probe reveals three cyberattacks hit LG companies, putting South Korea's industrial defenses
+      under scrutiny
+    summary: New reporting shows three separate cyberattacks targeted LG companies in South Korea, forcing
+      the shutdown of 15 battery plants and triggering government and law-enforcement investigations.
+      The expanded scope suggests broader targeting of LG's industrial operations than previously reported.
+    url: https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - South Korea
+    - critical infrastructure
+    - cyberattack
+    rationale: 'Material update on the LG Energy Solution cyberattack: scope widened to three attacks
+      and government probes underway.'
+    is_update: true
+    supersedes: e2ca53a27deb
+    what_changed: New reporting reveals three separate cyberattacks hit LG companies, prompting government
+      and law-enforcement investigations into the shutdown of 15 battery plants.
+    cluster: e2ca53a27deb
+    cluster_key: companies-cyberattacks-defenses-hit-industrial-korea-probe-putting-reveals-south-three-under
+    coverage:
+    - title: LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny
+      url: https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses
+      source: Dark Reading
+      published: '2026-12-15T13:00:00+00:00'
+    published: '2026-12-15T13:00:00+00:00'
+  vulnerabilities:
+  - id: a0f6963a46dc
+    rank: 1
+    title: Apple December updates patch two actively exploited zero-days and a Chrome-exploited bug
+    summary: Apple shipped iOS 27.3 and related macOS and OS updates fixing more than 300 vulnerabilities,
+      including two zero-days reported as actively exploited and a bug that was exploited in Chrome. The
+      patches also cover flaws that could expose passwords as they are typed, bypass privacy restrictions,
+      or enable code execution. Users should update Apple devices promptly.
+    url: https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple
+    image: https://www.securityweek.com/wp-content/uploads/2025/09/Apple-MacBook-iPhone.jpeg
+    sources:
+    - SecurityWeek
+    - Tech Newst
+    - SANS Internet Storm Center
+    - Malwarebytes
+    - Help Net Security
+    labels:
+    - security update
+    - zero-day
+    - active exploitation
+    - Apple
+    rationale: Widely deployed Apple platforms with exploited zero-days demand immediate patching.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a0f6963a46dc
+    cluster_key: actively-and-apple-chrome-days-december-exploited-exploited-patch-two-updates-zero
+    coverage:
+    - title: Vulnerability Exploited in Chrome Among 347 Fixed by Apple
+      url: https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple
+      source: SecurityWeek
+      published: '2026-12-15T12:28:46+00:00'
+    - title: Apple Issues Urgent Security Updates for macOS and iOS to Patch Two Actively Exploited Zero-Day
+        Vulnerabilities
+      url: https://technewst.com/apple-issues-urgent-security-updates-for-macos-and-ios-to-patch-two-actively-exploited-zero-day-vulnerabilities
+      source: Tech Newst
+      published: '2026-12-15T21:14:21+00:00'
+    - title: Apple Patches December 2026, (Tue, Dec 15th)
+      url: https://isc.sans.edu/diary/rss/33626
+      source: SANS Internet Storm Center
+      published: '2026-12-15T13:33:19+00:00'
+    - title: Apple fixes flaw that could expose passwords as you type
+      url: https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type
+      source: Malwarebytes
+      published: '2026-12-15T12:21:42+00:00'
+    - title: Apple 27.3 updates expand Siri AI’s reach into personal data
+      url: https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates
+      source: Help Net Security
+      published: '2026-12-15T10:06:47+00:00'
+    published: '2026-12-15T12:28:46+00:00'
+  - id: 701ec7d28c96
+    rank: 2
+    title: CISA publishes ICS advisories covering Siemens, Schneider Electric, Mitsubishi and others
+    summary: CISA released a batch of 18 industrial control system advisories covering critical vulnerabilities
+      in Siemens products (including Java4Shell CVE-2026-114938 in Private Mendix, SIMATIC S7 web server
+      issues, and Linux kernel UAF CVE-2026-98432 in SENTRON), Schneider Electric Modicon/PacDrive and
+      other products exposed to unauthenticated CODESYS RCE (CVE-2026-127148), Mitsubishi GX Works3, and
+      medical and energy devices. Fixes are available for some products; others have only mitigations.
+    url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04
+    image: https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png
+    sources:
+    - CISA
+    labels:
+    - critical infrastructure
+    - CISA
+    - vulnerability
+    - patch
+    rationale: Critical vulnerabilities in widely deployed ICS products across multiple vendors require
+      attention from critical-infrastructure operators.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 701ec7d28c96
+    cluster_key: advisories-and-cisa-covering-electric-ics-mitsubishi-others-publishes-schneider-siemens
+    coverage:
+    - title: Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens Polarion
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens COMOS
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens WIBU CodeMeter Runtime
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Schneider Electric PowerLogic Engineering Suite
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens SENTRON 7KT PAC1261 Data Manager
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens SIMATIC S7 PLCs Web Server
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Schneider Electric Google Brotli Decoder
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens SCALANCE LPE9403 and LPE9423
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens debsbom
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens Tecnomatix Plant Simulation
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens Building X Access for Android/iOS
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Advance Care IP Nurse Call System
+      url: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens SIMATIC S7 PLCs Web Server
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens Private Mendix Platform
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens SIMATIC S7-1500
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Siemens SICAM FCM Configurator
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: CISA Malcolm
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    - title: Mitsubishi Electric GX Works3
+      url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02
+      source: CISA
+      published: '2026-12-15T12:00:00+00:00'
+    published: '2026-12-15T12:00:00+00:00'
+  - id: 2cd311b1e30e
+    rank: 3
+    title: Microsoft releases emergency hotpatch for Windows startup failures
+    summary: Microsoft is rolling out out-of-band hotpatch updates to fix Windows startup failures on
+      systems that installed December 2026 hotpatch updates KB5135659, KB5143587, or KB5143900. The emergency
+      patch addresses boot stability rather than a security vulnerability; affected systems should apply
+      it to restore reliable startup.
+    url: https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - OOB update
+    - Windows
+    rationale: An out-of-band Microsoft patch resolving startup failures is directly actionable for Windows
+      administrators.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2cd311b1e30e
+    cluster_key: emergency-failures-for-hotpatch-microsoft-releases-startup-windows
+    coverage:
+    - title: Microsoft pushes emergency hotpatch for Windows startup issues
+      url: https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues
+      source: BleepingComputer
+      published: '2026-12-15T08:47:51+00:00'
+    published: '2026-12-15T08:47:51+00:00'
+  - id: 43642557f544
+    rank: 4
+    title: Apple iOS 27.3 reintroduces iCloud Private Relay bug exposing real IP addresses
+    summary: 'Privacy researchers at Mysk found that iOS 27.3 brings back an iCloud Private Relay flaw:
+      Safari can open WebTransport connections outside the relay, allowing websites to see a user''s real
+      IP address even when HTTPS traffic uses the privacy service. Apple has not yet acknowledged or patched
+      the regression; Private Relay users should be aware of the exposure.'
+    url: https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    labels:
+    - Apple
+    - privacy
+    - vulnerability
+    rationale: A privacy regression in a widely used Apple service warrants awareness even though no exploit
+      or patch exists yet.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 43642557f544
+    cluster_key: addresses-apple-bug-exposing-icloud-ios-private-real-reintroduces-relay
+    coverage:
+    - title: Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses
+      url: https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+      source: The Hacker News
+      published: '2026-12-15T14:27:17+00:00'
+    - title: Apple iOS 27.3 Reintroduces a Flaw in iCloud Private Relay that Exposes iPhone Users’ Real
+        IP Addresses
+      url: https://cybersecuritynews.com/ios-27-3-private-relay-flaw
+      source: Cybersecurity News
+      published: '2026-12-15T16:53:12+00:00'
+    published: '2026-12-15T14:27:17+00:00'
+  - id: 2139b21b39a7
+    rank: 5
+    title: PickBucket flaw affects 30+ S3-compatible storage products
+    summary: 'Act Security disclosed a design flaw named PickBucket in more than 30 S3-compatible storage
+      products: upload links meant to let customers drop in a single object can be abused to reach in
+      and read or pull other objects from the bucket. The research highlights the risk of over-permissive
+      upload or presigned URLs; organizations should review bucket policies and link scoping.'
+    url: https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp
+    sources:
+    - Help Net Security
+    labels:
+    - Vulnerability Discovery
+    - cloud security
+    rationale: A newly disclosed vulnerability class affecting a broad set of cloud storage products is
+      relevant for hardening cloud environments.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2139b21b39a7
+    cluster_key: affects-compatible-flaw-pickbucket-products-storage
+    coverage:
+    - title: Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products
+      url: https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw
+      source: Help Net Security
+      published: '2026-12-15T14:00:18+00:00'
+    published: '2026-12-15T14:00:18+00:00'
