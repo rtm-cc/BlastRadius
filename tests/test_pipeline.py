@@ -85,9 +85,13 @@ class ConfigTest(unittest.TestCase):
             config.load_settings(self.dir)
 
     def test_unknown_curation_provider(self):
-        self.edit("settings.yaml", "curation_provider: openrouter", "curation_provider: auto")
+        self.edit("settings.yaml", "curation_provider: opencode", "curation_provider: auto")
         with self.assertRaisesRegex(ConfigError, r"models\.curation_provider must be one of: openrouter, opencode"):
             config.load_settings(self.dir)
+
+    def test_default_curation_provider_is_opencode(self):
+        self.edit("settings.yaml", "  curation_provider: opencode\n", "")
+        self.assertEqual(config.load_settings(self.dir).models.curation_provider, "opencode")
 
     def test_unknown_source_type(self):
         self.edit("sources/breaches.yaml", "type: rss", "type: atom")
@@ -435,7 +439,9 @@ class RunTest(unittest.TestCase):
         self.addCleanup(os.chdir, cwd)
         config_dir = self.dir / "config"
         (config_dir / "briefs").mkdir(parents=True)
-        (config_dir / "settings.yaml").write_text("timezone: Europe/Lisbon\nimages:\n  resolve: false\n")
+        (config_dir / "settings.yaml").write_text(
+            "timezone: Europe/Lisbon\nimages:\n  resolve: false\nmodels:\n  curation_provider: openrouter\n"
+        )
         (config_dir / "topics.yaml").write_text(
             textwrap.dedent("""\
             topics:
@@ -636,8 +642,9 @@ class RunTest(unittest.TestCase):
 
     def test_opencode_curation_with_optional_openrouter_search(self):
         settings_file = self.dir / "config" / "settings.yaml"
-        with settings_file.open("a") as settings:
-            settings.write("models:\n  curation_provider: opencode\n")
+        settings_file.write_text(
+            settings_file.read_text().replace("curation_provider: openrouter", "curation_provider: opencode")
+        )
         source_file = self.dir / "config" / "sources" / "tech.yaml"
         with source_file.open("a") as source:
             source.write('  - {id: web, type: web_search, name: Web, query: "Technology news"}\n')
@@ -691,9 +698,6 @@ class RunTest(unittest.TestCase):
         self.assertFalse((self.dir / "archive" / "state.yaml").exists())
 
     def test_explicit_openrouter_curation_with_both_keys(self):
-        settings_file = self.dir / "config" / "settings.yaml"
-        with settings_file.open("a") as settings:
-            settings.write("models:\n  curation_provider: openrouter\n")
         with (
             mock.patch.dict(os.environ, {"OPENCODE_API_KEY": "test-go"}),
             mock.patch.object(opencode, "new_chat") as go_chat,

@@ -8,7 +8,7 @@ This guide covers initial repository setup, required secrets, and deployment con
 
 1. **Repository Secrets**:
    - Go to **Settings → Secrets and variables → Actions → New repository secret**.
-   - Set `models.curation_provider` in `config/settings.yaml` to `openrouter` (the default) or `opencode`. This setting selects the provider even when both secrets are present.
+   - Set `models.curation_provider` in `config/settings.yaml` to `opencode` (the default) or `openrouter`. This setting selects the provider even when both secrets are present.
    - Add `OPENCODE_API_KEY` for OpenCode Go curation with DeepSeek V4.1 Flash, or `OPENROUTER_API_KEY` for OpenRouter curation. The OpenRouter key also enables the configured web-search sources.
    - `ARCHIVE_DEPLOY_KEY`: SSH private key for the repository Deploy Key, allowing the daily digest bot to push `archive/` commits while bypassing the pull request approval rule with zero personal tokens.
 

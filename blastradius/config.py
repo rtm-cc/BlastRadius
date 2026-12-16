@@ -37,7 +37,7 @@ class ConfigError(Exception):
 
 @dataclass(frozen=True)
 class ModelSettings:
-    curation_provider: str = "openrouter"
+    curation_provider: str = "opencode"
     opencode_curate: str = "deepseek-v4.1-flash"
     openrouter_curate: str = "deepseek/deepseek-v4-flash"
     openrouter_curate_fallback: str = ""

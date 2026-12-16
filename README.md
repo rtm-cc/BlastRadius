@@ -64,7 +64,7 @@ cp .env.example .env
 
 To test with live sources and your API key without writing the board, run
 `.venv/bin/python -m blastradius run --dry-run --topic breaches`.
-Set `models.curation_provider` to `openrouter` (the default) or `opencode`
+Set `models.curation_provider` to `opencode` (the default) or `openrouter`
 for curation and cross-topic review. The selected provider requires its own
 API key. You can keep both keys in `.env`. `OPENROUTER_API_KEY` also enables
 the configured web-search sources.

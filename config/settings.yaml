@@ -11,7 +11,7 @@ timezone: Europe/Lisbon
 
 models:
   # Curation and cross-topic review provider: openrouter or opencode.
-  curation_provider: openrouter
+  curation_provider: opencode
   # OpenCode Go curation and review model.
   opencode_curate: deepseek-v4.1-flash
   # Tracks the latest DeepSeek Flash release on OpenRouter.

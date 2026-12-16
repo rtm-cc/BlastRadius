@@ -135,7 +135,7 @@ All in `config/settings.yaml`; every key is optional.
 | Key | Value | Meaning |
 | --- | --- | --- |
 | `timezone` | `Europe/Lisbon` | "Today" is the run's date here; times on cards use it. The schedule itself is UTC. |
-| `models.curation_provider` | `openrouter` | Selects the provider for curation and cross-topic review. Set to `opencode` to use OpenCode Go. |
+| `models.curation_provider` | `opencode` | Selects the provider for curation and cross-topic review. Set to `openrouter` to use OpenRouter. |
 | `models.opencode_curate` | `deepseek-v4.1-flash` | OpenCode Go model for curation and cross-topic review. |
 | `models.openrouter_curate` | `~deepseek/deepseek-flash-latest` | Tracks the latest DeepSeek Flash release on OpenRouter for curation and cross-topic review. |
 | `models.openrouter_curate_fallback` | `deepseek/deepseek-v4-flash` | Backup model for OpenRouter curation and review. |
