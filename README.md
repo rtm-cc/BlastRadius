@@ -32,7 +32,7 @@ Monitor threat intel directly from your browser without opening a new tab:
 ## Highlights
 
 - **Serverless & Static:** Runs entirely on GitHub Actions and deploys to GitHub Pages. No servers, no databases, no maintenance.
-- **Fact-Checked LLM Curation:** OpenRouter models curate and summarize stories against strict candidate constraints. The model cannot hallucinate or invent URLs.
+- **Fact-Checked LLM Curation:** OpenCode Go or OpenRouter curates and summarizes stories. BlastRadius checks story URLs against the fetched candidates.
 - **Deduplication & Developments:** Merges duplicate reports across outlets and tracks story updates over time in interactive timelines.
 - **RSS & Full-Text Search:** Native RSS 2.0 feed with autodiscovery and instant client-side full-text search across all archived days.
 - **Robust CI/CD:** Automated pre-flight checks with Ruff (lint/formatting), Mypy (types), TruffleHog (secret scanning), and `pip-audit` (vulnerabilities).
@@ -50,7 +50,7 @@ python3 -m venv .venv
 
 # 2. Configure environment
 cp .env.example .env
-# Edit .env and set your OPENROUTER_API_KEY (only needed for live curation)
+# Set models.curation_provider in config/settings.yaml, then add its API key to .env
 
 # 3. Validate configuration & run tests
 .venv/bin/python -m blastradius check
@@ -61,6 +61,13 @@ cp .env.example .env
 .venv/bin/python -m http.server 8765 --directory public
 # Open http://localhost:8765 in your browser
 ```
+
+To test with live sources and your API key without writing the board, run
+`.venv/bin/python -m blastradius run --dry-run --topic breaches`.
+Set `models.curation_provider` to `opencode` (the default) or `openrouter`
+for curation and cross-topic review. The selected provider requires its own
+API key. You can keep both keys in `.env`. `OPENROUTER_API_KEY` also enables
+the configured web-search sources.
 
 ---
 

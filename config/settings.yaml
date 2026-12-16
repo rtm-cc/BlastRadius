@@ -9,18 +9,18 @@
 # The board date - "today" - is the run's date in this timezone.
 timezone: Europe/Lisbon
 
-# OpenRouter model ids. The key comes from OPENROUTER_API_KEY.
 models:
-  # Does the real work: picks, dedupes and summarises every topic. Worth
-  # paying for - a weak model writes shallow summaries and misses repeats.
-  curate: deepseek/deepseek-v4-flash-0731
-  # Used automatically if the primary curate model is unavailable or errors.
-  curate_fallback: deepseek/deepseek-v4-flash
-  # Only runs the web_search sources. A `native` engine needs a model with
+  # Curation and cross-topic review provider: openrouter or opencode.
+  curation_provider: opencode
+  # OpenCode Go curation and review model.
+  opencode_curate: deepseek-v4.1-flash
+  # Tracks the latest DeepSeek Flash release on OpenRouter.
+  openrouter_curate: "~deepseek/deepseek-flash-latest"
+  openrouter_curate_fallback: deepseek/deepseek-v4-flash
+  # Used for web_search sources. A `native` engine needs a model with
   # its own search (Perplexity Sonar); the other engines work with any.
-  search: deepseek/deepseek-v4-flash
-  # Used automatically if the primary search model is unavailable or errors.
-  search_fallback: deepseek/deepseek-v4.1-flash
+  openrouter_search: deepseek/deepseek-v4-flash
+  openrouter_search_fallback: deepseek/deepseek-v4.1-flash
 
 fetch:
   timeout_seconds: 45

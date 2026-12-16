@@ -7,7 +7,7 @@ name: Board
 #   security   automated secret scanning with TruffleHog and dependency CVE audit with pip-audit.
 #   test       unit test suite and config/feed validation (`blastradius check`).
 #   digest     the schedule, or "Run workflow" with "curate" ticked. Fetches,
-#              curates through OpenRouter, writes today's board to archive/
+#              curates through OpenCode Go or OpenRouter, writes today's board to archive/
 #              and commits it - tomorrow's run reads it to know what is
 #              already published.
 #   build-pages  every run on main when checks pass: builds the site
@@ -21,7 +21,8 @@ name: Board
 #
 # Set up once, in the repository (README "GitHub setup"):
 #   Settings -> Secrets and variables -> Actions -> New repository secret:
-#     OPENROUTER_API_KEY
+#     Add the API key for models.curation_provider in config/settings.yaml.
+#     OPENROUTER_API_KEY also enables web search.
 #   Settings -> Pages -> Source: GitHub Actions
 
 on:
@@ -188,6 +189,7 @@ jobs:
         id: run
         if: steps.due.outputs.run == 'true'
         env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           SINCE_HOURS: ${{ inputs.since_hours }}
         run: |
@@ -236,7 +238,7 @@ jobs:
             0) echo "Board published." ;;
             2) echo "::warning title=Partial board::At least one topic failed to curate and kept its previous board. See the run report in the summary." ;;
             *)
-              reason=$(grep -m1 -E '^(ERROR: OpenRouter|OpenRouter key check failed|OPENROUTER_API_KEY is not set|Every source failed|Every topic failed)' run.log || true)
+              reason=$(grep -m1 -E '^(ERROR: OpenRouter|OpenRouter key check failed|Set (OPENCODE|OPENROUTER)_API_KEY|Every source failed|Every topic failed)' run.log || true)
               echo "::error title=No board::Nothing was published.${reason:+ $reason} See the run report in the summary."
               exit 1
               ;;

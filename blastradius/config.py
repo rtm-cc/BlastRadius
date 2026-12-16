@@ -28,6 +28,7 @@ WEB_SEARCH_ENGINES = {"native", "exa", "firecrawl", "parallel", "perplexity"}
 DATE_FORMATS = {"dmy", "mdy", "ymd"}
 IMAGE_TYPES = {".jpg", ".jpeg", ".png", ".webp", ".avif"}
 HISTORY_SCOPES = {"topic", "board"}
+CURATION_PROVIDERS = ("openrouter", "opencode")
 
 
 class ConfigError(Exception):
@@ -36,10 +37,12 @@ class ConfigError(Exception):
 
 @dataclass(frozen=True)
 class ModelSettings:
-    curate: str = "deepseek/deepseek-v4-flash"
-    search: str = "deepseek/deepseek-v4-flash"
-    curate_fallback: str = ""
-    search_fallback: str = ""
+    curation_provider: str = "opencode"
+    opencode_curate: str = "deepseek-v4.1-flash"
+    openrouter_curate: str = "deepseek/deepseek-v4-flash"
+    openrouter_curate_fallback: str = ""
+    openrouter_search: str = "deepseek/deepseek-v4-flash"
+    openrouter_search_fallback: str = ""
 
 
 @dataclass(frozen=True)
@@ -199,10 +202,23 @@ def load_settings(config_dir: Path | None = None) -> Settings:
     if unknown:
         raise ConfigError(f"settings.yaml: unknown section {', '.join(unknown)}.")
 
+    models = raw.get("models")
+    if isinstance(models, dict):
+        for legacy_key in ("curate", "curate_fallback", "search", "search_fallback"):
+            if legacy_key not in models:
+                continue
+            provider_key = f"openrouter_{legacy_key}"
+            if provider_key in models:
+                raise ConfigError(f"settings.yaml: remove 'models.{legacy_key}' when using 'models.{provider_key}'.")
+            models[provider_key] = models.pop(legacy_key)
+
     settings = Settings(
         timezone=str(raw.get("timezone") or "UTC"),
         **{name: _section(cls, raw.get(name), name) for name, cls in sections.items()},
     )
+
+    if settings.models.curation_provider not in CURATION_PROVIDERS:
+        raise ConfigError(f"settings.yaml: models.curation_provider must be one of: {', '.join(CURATION_PROVIDERS)}.")
 
     try:
         settings.tz

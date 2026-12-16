@@ -28,10 +28,9 @@ same-event matches only, and a failed or unusable answer removes nothing.
 from __future__ import annotations
 
 import json
-from collections.abc import Callable
 from dataclasses import dataclass, field
 
-from . import openrouter
+from . import llm, openrouter
 from .curate import extract_json
 from .models import Story, Topic
 from .textutil import cluster_key, is_article_url, normalize_url
@@ -140,7 +139,7 @@ def review(
     model: str,
     max_attempts: int,
     timeout: float,
-    chat: Callable[[str, str, str, float], openrouter.Reply] | None = None,
+    chat: llm.Chat | None = None,
 ) -> ReviewResult:
     """Find cross-topic duplicates and remove them from `board`, in place.
     Ranks are renumbered in every topic that lost a card."""
@@ -162,7 +161,7 @@ def review(
         result.calls += 1
         try:
             reply = chat(model, SYSTEM_PROMPT, message, timeout)
-        except openrouter.OpenRouterError as exc:
+        except llm.LLMError as exc:
             result.error = str(exc)
             if not exc.retryable:
                 break

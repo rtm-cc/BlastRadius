@@ -24,7 +24,7 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from . import __version__, crosstopic, curate, env, fetch, openrouter, pages, site
+from . import __version__, crosstopic, curate, env, fetch, opencode, openrouter, pages, site
 from . import config as config_module
 from .archive import Archive
 from .config import SHARED, Config, ConfigError
@@ -185,20 +185,12 @@ def _backfill_empty_topics(
             _print(f"  {topic.id}: {action} {len(carried)} story(ies) to reach quota of {target_count}")
 
 
-def cmd_run(args: argparse.Namespace) -> int:
-    _print(f"env: {env.load().describe()}")
-    cfg = config_module.load()
-    settings = cfg.settings
-    openrouter.attribute(settings.site.title, settings.site.repo_url)
-    openrouter.configure_fallbacks(curate=settings.models.curate_fallback, search=settings.models.search_fallback)
-    if not openrouter.api_key():
-        _print("OPENROUTER_API_KEY is not set - every topic needs it to be curated.")
-        return EXIT_FAILED
+def _check_openrouter_key() -> bool:
     try:
         key_status = openrouter.check_key()
     except openrouter.OpenRouterError as exc:
         _print(f"OpenRouter key check failed: {exc}")
-        return EXIT_FAILED
+        return False
     if key_status is not None:
         if key_status.exhausted:
             _print(
@@ -206,12 +198,39 @@ def cmd_run(args: argparse.Namespace) -> int:
                 "Raise or remove the key limit at https://openrouter.ai/settings/keys, "
                 "or update the OPENROUTER_API_KEY secret."
             )
-            return EXIT_FAILED
+            return False
         if key_status.remaining_usd is not None and key_status.remaining_usd < LOW_BUDGET_USD:
             _print(
                 f"WARNING: OpenRouter key budget is low ({key_status.describe()}). "
                 "Raise the limit or update OPENROUTER_API_KEY before it runs out."
             )
+    return True
+
+
+def cmd_run(args: argparse.Namespace) -> int:
+    _print(f"env: {env.load().describe()}")
+    cfg = config_module.load()
+    settings = cfg.settings
+    use_opencode = settings.models.curation_provider == "opencode"
+    go_key = opencode.api_key() if use_opencode else ""
+    has_openrouter = bool(openrouter.api_key())
+    if use_opencode and not go_key:
+        _print("Set OPENCODE_API_KEY to run curation with models.curation_provider: opencode.")
+        return EXIT_FAILED
+    if not use_opencode and not has_openrouter:
+        _print("Set OPENROUTER_API_KEY to run curation with models.curation_provider: openrouter.")
+        return EXIT_FAILED
+    if has_openrouter:
+        openrouter.attribute(settings.site.title, settings.site.repo_url)
+        openrouter.configure_fallbacks(
+            curate=settings.models.openrouter_curate_fallback, search=settings.models.openrouter_search_fallback
+        )
+    if not use_opencode and not _check_openrouter_key():
+        return EXIT_FAILED
+    model = settings.models.opencode_curate if use_opencode else settings.models.openrouter_curate
+    provider = "OpenCode Go" if use_opencode else "OpenRouter"
+    cost_label = "API cost" if use_opencode else "OpenRouter cost"
+    _print(f"curation: {provider} ({model})")
 
     topics = cfg.enabled_topics
     if args.topic:
@@ -222,6 +241,11 @@ def cmd_run(args: argparse.Namespace) -> int:
         topics = [t for t in topics if t.id in args.topic]
     topic_ids = [t.id for t in topics]
     sources = [s for s in cfg.enabled_sources if s.topic in topic_ids or s.topic == SHARED]
+    if not has_openrouter:
+        skipped = sum(s.type == "web_search" for s in sources)
+        if skipped:
+            _print(f"Skipping {skipped} web_search source(s). Set OPENROUTER_API_KEY to enable them.")
+            sources = [s for s in sources if s.type != "web_search"]
     if not sources:
         _print("No enabled sources for these topics.")
         return EXIT_FAILED
@@ -268,10 +292,11 @@ def cmd_run(args: argparse.Namespace) -> int:
             candidates,
             published,
             tags,
-            settings.models.curate,
+            model,
             settings.curation.max_attempts,
             settings.curation.repair_rounds,
             settings.curation.timeout_seconds,
+            chat=opencode.new_chat(go_key) if use_opencode else None,
             topic_names=topic_names,
         )
         by_url = {c.url: c for c in candidates}
@@ -306,7 +331,7 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     attempted = [r for r, _ in outcomes if r.candidates]
     if attempted and len(failed) == len(attempted):
-        _print(f"\nOpenRouter cost ${cost:.4f}")
+        _print(f"\n{cost_label} ${cost:.4f}")
         _print("Every topic failed to curate. The board is unchanged.")
         return EXIT_FAILED
 
@@ -326,9 +351,10 @@ def cmd_run(args: argparse.Namespace) -> int:
             board,
             fixed,
             by_id,
-            settings.models.curate,
+            model,
             settings.curation.max_attempts,
             settings.curation.timeout_seconds,
+            chat=opencode.new_chat(go_key) if use_opencode else None,
         )
         cost += review.cost_usd
         _print(f"\nCross-topic review  {len(review.removed)} removed  {review.calls} calls  ${review.cost_usd:.4f}")
@@ -347,7 +373,7 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     # Only now, so no page is fetched for a card the review removed.
     _resolve_images([r for records in board.values() for r in records], cfg)
-    _print(f"\nOpenRouter cost ${cost:.4f}")
+    _print(f"\n{cost_label} ${cost:.4f}")
 
     if args.dry_run:
         _print("\nDry run: nothing written. What would have been published:")

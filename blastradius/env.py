@@ -1,7 +1,7 @@
-"""Reading the API key from a .env file for local runs.
+"""Reading API keys from a .env file for local runs.
 
-In CI the key arrives as a real environment variable - a repository secret in GitHub
-variable - so nothing special is needed there. Locally, a `.env` file at the
+In CI the keys arrive as environment variables from repository secrets.
+Locally, a `.env` file at the
 repo root is read instead.
 
 Precedence: **a real environment variable always wins over the file**, the
@@ -21,7 +21,7 @@ DEFAULT_FILENAME = ".env"
 
 # Only these are read from the file. An unknown key in a .env is far more
 # likely to be a typo than something we should put in the environment.
-KNOWN_KEYS = ("OPENROUTER_API_KEY",)
+KNOWN_KEYS = ("OPENROUTER_API_KEY", "OPENCODE_API_KEY")
 
 
 @dataclass
