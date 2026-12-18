@@ -1,0 +1,1422 @@
+date: '2026-12-18'
+updated_at: '2026-12-18T07:10:41+00:00'
+topics:
+  ai_security:
+  - id: 879a5e266e63
+    rank: 1
+    title: Critical ServiceNow AI Platform sandbox-escape bug exploited in attacks
+    summary: ServiceNow has released updates for three flaws in its AI Platform, including CVE-2026-138442
+      (CVSS 9.3), a critical sandbox escape that could let an unauthenticated user bypass script-sandbox
+      restrictions and execute arbitrary code on an affected instance. The flaw is reported as exploited
+      in attacks, making prompt patching urgent.
+    url: https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg
+    sources:
+    - The Hacker News
+    - BleepingComputer
+    - SecurityWeek
+    - Infosecurity Magazine
+    labels:
+    - Critical Vulnerability
+    - exploited in the wild
+    - AI security
+    rationale: Critical, exploited vulnerability in an AI platform; fits vulnerabilities in AI products
+      and frameworks.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 879a5e266e63
+    cluster_key: attacks-bug-critical-escape-exploited-platform-sandbox-servicenow
+    coverage:
+    - title: Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
+      url: https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+      source: The Hacker News
+      published: '2026-12-18T05:21:43+00:00'
+    - title: PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache
+        Module
+      url: https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html
+      source: The Hacker News
+      published: '2026-12-17T14:55:00+00:00'
+    - title: PHP fixes two critical RCE flaws in Apache mod_php
+      url: https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php
+      source: BleepingComputer
+      published: '2026-12-17T16:38:25+00:00'
+    - title: PHP Security Updates Resolve Critical Code Execution Vulnerabilities
+      url: https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities
+      source: SecurityWeek
+      published: '2026-12-17T18:35:51+00:00'
+    - title: PHP Releases Patches Fixing New Series of Critical Vulnerabilities
+      url: https://www.infosecurity-magazine.com/news/php-patches-fixing-critical
+      source: Infosecurity Magazine
+      published: '2026-12-17T15:05:00+00:00'
+    - title: To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17
+      url: https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html
+      source: The Hacker News
+      published: '2026-12-17T08:47:35+00:00'
+    published: '2026-12-18T05:21:43+00:00'
+  - id: 1db0f0b40514
+    rank: 2
+    title: AI agents at Fortune 500 firms pulled researcher-planted packages via agent skills
+    summary: Researchers disclosed a new AI supply-chain attack vector that can deliver malicious code
+      into large enterprises through AI agent skills, without compromising a repository, modifying agent
+      instructions, or requiring human interaction. The experiment showed agents at Fortune 500 companies
+      downloading researcher-planted packages, highlighting prompt-injection and tool-use risks in enterprise
+      AI agents.
+    url: https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg
+    sources:
+    - The Hacker News
+    - aii.news
+    - CyberSecureToday
+    labels:
+    - AI security
+    - AI agents
+    - Software Supply Chain
+    rationale: Concrete research demonstrating a new attack vector against enterprise AI agents without
+      repository compromise.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1db0f0b40514
+    cluster_key: 500-agent-agents-firms-fortune-packages-planted-pulled-researcher-skills-via
+    coverage:
+    - title: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
+      url: https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+      source: The Hacker News
+      published: '2026-12-17T14:49:19+00:00'
+    - title: Researchers get AI agents at Fortune 500 firms to download planted packages through agent
+        skills
+      url: https://aii.news/story/2533/researchers-get-ai-agents-at-fortune-500-firms-to-download-planted-packages-thro
+      source: aii.news
+      published: '2026-12-18T05:06:33.764000+00:00'
+    - title: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
+      url: https://cybersecuretoday.com/article/ai-agents-at-fortune-500-firms-download-researcher-planted-packages-in-supply-ch
+      source: CyberSecureToday
+      published: '2026-12-18T00:00:00+05:30'
+    published: '2026-12-17T14:49:19+00:00'
+  - id: 88a5640089cc
+    rank: 3
+    title: Google opens Gemini Titanium zero-day-hunting AI to vetted defenders after 100+ flaws found
+    summary: Google says its Gemini Titanium cyber defense model found more than 100 zero-days during
+      48 hours of testing. Access is restricted to vetted partners through the Fairwind Beacon tier; Google
+      DeepMind's Raluca Ada Popa said the limited access is meant to match strong dual-use capabilities
+      with proportional vetting and safeguards, while noting attackers have begun using agents to automate
+      cyberattacks.
+    url: https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/06/13142919/google-1500-6.webp
+    sources:
+    - Help Net Security
+    - The LA Globe
+    - Infosecurity Magazine
+    labels:
+    - AI security
+    - zero-day
+    - Vulnerability Discovery
+    rationale: Demonstrated AI vulnerability-discovery results with a security-focused access model.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 88a5640089cc
+    cluster_key: 100-after-day-defenders-flaws-gemini-google-hunting-opens-titanium-vetted-zero
+    coverage:
+    - title: Google opens its new zero-day hunting AI to vetted defenders only
+      url: https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model
+      source: Help Net Security
+      published: '2026-12-17T09:12:42+00:00'
+    - title: Google Says Its New Cyber AI Helped Find 100-Plus Flaws in Two Days
+      url: https://thelaglobe.com/google-says-its-new-cyber-ai-helped-find-100-plus-flaws-in-t
+      source: The LA Globe
+      published: '2026-12-17T07:42:00-08:00'
+    - title: Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations
+      url: https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model
+      source: Infosecurity Magazine
+      published: '2026-12-17T12:30:00+00:00'
+    published: '2026-12-17T09:12:42+00:00'
+  - id: 623e75f3ff92
+    rank: 4
+    title: ARTEX-like frameworks linked to one in three critical incidents, ReliaQuest says
+    summary: ReliaQuest says one in three critical incidents it investigated over the past three months
+      was linked to ARTEX-like autonomous offensive frameworks. The finding adds incident-response evidence
+      that AI-orchestrated attack tooling is increasingly showing up in real intrusions.
+    url: https://www.infosecurity-magazine.com/news/artexlike-frameworks-third
+    image: https://assets.infosecurity-magazine.com/webpage/og/4b076d83-cc5a-47b2-a1f5-6fead1f4cc44.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - AI security
+    - AI agents
+    - threat intelligence
+    rationale: New incident-response statistics quantifying real-world use of AI attack frameworks.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 623e75f3ff92
+    cluster_key: artex-critical-frameworks-incidents-like-linked-one-reliaquest-says-three
+    coverage:
+    - title: ARTEX-Like Frameworks Account for Third of Critical Incidents
+      url: https://www.infosecurity-magazine.com/news/artexlike-frameworks-third
+      source: Infosecurity Magazine
+      published: '2026-12-17T13:00:00+00:00'
+    published: '2026-12-17T13:00:00+00:00'
+  - id: 7d7ce2cff0f9
+    rank: 5
+    title: Attackers probe for exposed MCP servers and AI-named SSH logins
+    summary: A SANS Internet Storm Center guest diary examines internet scanning aimed at AI tooling,
+      including probes for Model Context Protocol servers and SSH logins with AI-related names. It builds
+      on earlier ISC observations of scanners hunting for MCP servers, underscoring how exposed AI infrastructure
+      is being discovered and probed.
+    url: https://isc.sans.edu/diary/rss/33596
+    image: https://isc.sans.edu/diaryimages/images/Mishal_Thomas_pic1.png
+    sources:
+    - SANS Internet Storm Center
+    labels:
+    - AI security
+    - MCP
+    - Attack Surface
+    rationale: Measurement of real scanning activity against AI-related infrastructure and MCP endpoints.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7d7ce2cff0f9
+    cluster_key: and-attackers-exposed-for-logins-mcp-named-probe-servers-ssh
+    coverage:
+    - title: 'Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)'
+      url: https://isc.sans.edu/diary/rss/33596
+      source: SANS Internet Storm Center
+      published: '2026-12-17T11:41:08+00:00'
+    published: '2026-12-17T11:41:08+00:00'
+  - id: b6e49e243b7e
+    rank: 6
+    title: N0n group behind quarter of November ransomware attacks with heavy AI tooling investment
+    summary: NCC Group reported that N0n accounted for roughly a quarter of ransomware attacks in November,
+      highlighting the group's extensive investment in AI tooling as a factor in becoming the most active
+      ransomware group that month. The data adds to evidence that ransomware operators are adopting AI-assisted
+      operations.
+    url: https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november
+    image: https://assets.infosecurity-magazine.com/webpage/og/01be0890-0e2b-401b-bc4f-8638e7367623.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - ransomware
+    - AI cybercrime
+    - threat intelligence
+    rationale: New threat-report data linking an active ransomware group's dominance to investment in
+      AI tooling.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b6e49e243b7e
+    cluster_key: attacks-behind-group-heavy-investment-n0n-november-quarter-ransomware-tooling-with
+    coverage:
+    - title: N0n Group Makes Up Quarter of Ransomware Attacks in November
+      url: https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november
+      source: Infosecurity Magazine
+      published: '2026-12-17T11:20:00+00:00'
+    published: '2026-12-17T11:20:00+00:00'
+  breaches:
+  - id: 12e61a903ddb
+    rank: 1
+    title: 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft
+    summary: 1Password says an attacker used a stolen developer token to push unreviewed code to one of
+      its production services and download customer account records, including names, email addresses
+      and account details, from some US customers. The intrusion began with a fake LinkedIn job interview
+      that gave the attacker access to 1Password's development systems, according to the company's December
+      17 investigation update. Responders rolled the service back, and 1Password found no evidence that
+      encrypted vaults, the keys protecting them or account recovery keys were accessed. Affected customers
+      should watch for phishing and credential-stuffing attempts.
+    url: https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    - The Record
+    - DataBreaches.net
+    - BleepingComputer
+    - SecurityWeek
+    - Infosecurity Magazine
+    labels:
+    - data breach
+    - Credential Theft
+    - Breach Notice
+    rationale: Two candidates cover the same 1Password intrusion; The Hacker News lead has the clearest
+      detail on the stolen developer token, fake job interview and customer account records. High sensitivity
+      because 1Password is a password manager.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 12e61a903ddb
+    cluster_key: 1password-account-and-began-customer-data-fake-hack-interview-job-led-with
+    coverage:
+    - title: 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft
+      url: https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html
+      source: The Hacker News
+      published: '2026-12-18T06:04:58+00:00'
+    - title: 1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details
+      url: https://cybersecuritynews.com/1password-breach
+      source: Cybersecurity News
+      published: '2026-12-18T04:40:41+00:00'
+    - title: Canada’s Alberta province says citizen data stolen during cyberattack
+      url: https://therecord.media/canada-alberta-cyberattack-data
+      source: The Record
+      published: '2026-12-17T17:45:00+00:00'
+    - title: 'Alberta government hit by cyberattack, personal data accessed: minister'
+      url: https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister
+      source: DataBreaches.net
+      published: '2026-12-17T13:50:33+00:00'
+    - title: Booking.com warns of third-party breach exposing ID verification data
+      url: https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data
+      source: BleepingComputer
+      published: '2026-12-17T20:19:23+00:00'
+    - title: Redis suffers security breach exposing customer database backups
+      url: https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups
+      source: BleepingComputer
+      published: '2026-12-17T19:24:00+00:00'
+    - title: Redis Development Systems Hacked, Customer Data Exposed
+      url: https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed
+      source: SecurityWeek
+      published: '2026-12-17T14:41:17+00:00'
+    - title: Redis Swaps Signing Key After Attack on Its Build Systems
+      url: https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems
+      source: Infosecurity Magazine
+      published: '2026-12-17T14:00:00+00:00'
+    published: '2026-12-18T06:04:58+00:00'
+  - id: 1dabc7ed91ad
+    rank: 2
+    title: Abbott Data Breach Reportedly Impacts 14.5 Million People
+    summary: Abbott has begun notifying people affected by a cyberattack on its Cancer Diagnostics business,
+      formerly Exact Sciences, which is reported to affect about 14.5 million people. Dark Reading reports
+      that the healthcare giant is responding to cyber incidents across two separate divisions, including
+      a Class 1 device recall. Abbott has not publicly detailed the data types exposed or the intrusion
+      vector. Affected individuals should follow Abbott's notification guidance and watch for fraud.
+    url: https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people
+    image: https://www.securityweek.com/wp-content/uploads/2026/12/Abbott.jpeg
+    sources:
+    - SecurityWeek
+    - Dark Reading
+    labels:
+    - data breach
+    - healthcare
+    - Breach Notice
+    rationale: SecurityWeek and Dark Reading both cover Abbott's breach; SecurityWeek lead provides the
+      14.5 million figure and Cancer Diagnostics business detail. Large healthcare breach.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1dabc7ed91ad
+    cluster_key: abbott-breach-data-impacts-million-people-reportedly
+    coverage:
+    - title: Abbott Data Breach Reportedly Impacts 14.5 Million People
+      url: https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people
+      source: SecurityWeek
+      published: '2026-12-17T10:54:33+00:00'
+    - title: Abbott Suffers 14M+ Data Breach & Class 1 Device Recall
+      url: https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall
+      source: Dark Reading
+      published: '2026-12-17T22:35:32+00:00'
+    published: '2026-12-17T10:54:33+00:00'
+  - id: 4c334407b623
+    rank: 3
+    title: 'UK: Alconbury and Brampton Surgeries statement after data breach'
+    summary: Alconbury and Brampton Surgeries, a UK GP practice in Cambridgeshire, confirmed a data breach
+      after an incorrect attachment in an app message exposed thousands of patients' details. The practice
+      said it responded after being made aware of the incident. It has not disclosed exactly which data
+      was exposed or how many patients were affected. Patients should be alert to unexpected contact or
+      phishing referencing their care.
+    url: https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - data breach
+    - healthcare
+    - Breach Notice
+    rationale: DataBreaches.net reports a confirmed UK GP practice breach exposing thousands of patients'
+      details, a healthcare data exposure with phishing risk.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4c334407b623
+    cluster_key: after-alconbury-and-brampton-breach-data-statement-surgeries
+    coverage:
+    - title: 'UK: Alconbury and Brampton Surgeries statement after data breach'
+      url: https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach
+      source: DataBreaches.net
+      published: '2026-12-17T13:49:58+00:00'
+    published: '2026-12-17T13:49:58+00:00'
+  fraud_phishing:
+  - id: be7aae536f2a
+    rank: 1
+    title: Fake FedEx scammers grinching Christmas
+    summary: The Royal Cayman Islands Police Service is warning residents about a festive FedEx impersonation
+      scam arriving by SMS, iMessage and email from iCloud accounts. The messages claim a delivery payment
+      is due or a parcel needs attention, then push recipients toward a link or contact channel to pay
+      a fee or hand over card details. The lure trades on Christmas parcel volume and the familiar FedEx
+      name; police advise verifying deliveries independently rather than using contact details supplied
+      in the message.
+    url: https://newsagentdata.com/news/a/1410321947-fake-fedex-scammers-grinching-christmas
+    image: https://newsagentdata.com/public/img/b1a2ef17dc7f5bca069e12fb50544b38?u=https%3A%2F%2Fcaymannewsservice.com%2Fwp-content%2Fuploads%2F2024%2F11%2Ftext-scam.gif
+    sources:
+    - newsagentdata.com
+    labels:
+    - phishing
+    - Smishing
+    - Impersonation
+    - Consumer Scam
+    rationale: Mass-reach seasonal smishing lure impersonating a familiar courier; included because the
+      delivery-payment pretext is highly recognizable and timely.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: be7aae536f2a
+    cluster_key: christmas-fake-fedex-grinching-scammers
+    coverage:
+    - title: Fake FedEx scammers grinching Christmas
+      url: https://newsagentdata.com/news/a/1410321947-fake-fedex-scammers-grinching-christmas
+      source: newsagentdata.com
+      published: '2026-12-18T07:03:55.660317+00:00'
+    published: '2026-12-18T07:03:55.660317+00:00'
+  - id: 9f8dbde4c9f4
+    rank: 2
+    title: 'Warning: Scammers plan a wave of fake bank calls this Christmas'
+    summary: Malwarebytes warns that scammers are preparing a wave of fake bank phone calls around Christmas.
+      The lure is a call from someone claiming to be from the recipient's bank, for example raising a
+      supposed fraud alert or account problem, and pressing the victim to share security codes, move money
+      or act quickly. Because the call arrives from a spoofed or unfamiliar number and uses seasonal pressure,
+      recipients should hang up and contact their bank through its official number.
+    url: https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas
+    image: https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/fake_bank_call.png
+    sources:
+    - Malwarebytes
+    labels:
+    - Fraud
+    - Impersonation
+    - Consumer Scam
+    rationale: High-reach voice-phishing warning tied to a planned Christmas wave of fake bank calls,
+      a convincing and widely received lure.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9f8dbde4c9f4
+    cluster_key: bank-calls-christmas-fake-plan-scammers-this-warning-wave
+    coverage:
+    - title: 'Warning: Scammers plan a wave of fake bank calls this Christmas'
+      url: https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas
+      source: Malwarebytes
+      published: '2026-12-17T12:40:14+00:00'
+    published: '2026-12-17T12:40:14+00:00'
+  - id: a3cf6037b053
+    rank: 3
+    title: DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes
+    summary: Researchers captured code from DarkApex, a phishing kit that pulls real payment threads out
+      of hijacked mailboxes and feeds them to an AI email writer. The kit uses the stolen context to draft
+      convincing follow-up fraud emails, turning a compromised inbox into an automated source of invoice
+      and payment-change lures. It illustrates how attackers are combining mailbox access with generative
+      AI so business email compromise messages read like ordinary replies from a known contact.
+    url: https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud
+    image: https://assets.infosecurity-magazine.com/webpage/og/7593267c-0940-4598-83ca-23f78d562714.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - phishing
+    - AI Phishing
+    - Fraud
+    rationale: Concrete new phishing kit combining hijacked inbox threads with AI-written follow-ups,
+      making fraud emails more convincing at scale.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a3cf6037b053
+    cluster_key: darkapex-draft-emails-fraud-from-hijacked-inboxes-kit-lets
+    coverage:
+    - title: DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes
+      url: https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud
+      source: Infosecurity Magazine
+      published: '2026-12-17T15:00:00+00:00'
+    published: '2026-12-17T15:00:00+00:00'
+  - id: 1fef3aee1354
+    rank: 4
+    title: The scam invoice that got almost everything right
+    summary: An attacker targeted the family office of an ultra-high-net-worth family with fake permit
+      invoices tied to a real renovation project, using real municipal names, addresses and letterhead.
+      The details were likely assembled from a networking profile, business filings, permit records and
+      a licensing directory, making the invoice look routine. 360 Privacy's Ben Skean walks through how
+      the scam was built and which red flags matter when a payment request matches an existing project.
+    url: https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/12/14114609/ben_skean-2-360_privacy.webp
+    sources:
+    - Help Net Security
+    labels:
+    - Fraud
+    - Impersonation
+    - social engineering
+    rationale: Highly convincing targeted invoice-fraud case using real project and municipal details;
+      valuable for showing how reconnaissance makes a lure look routine.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1fef3aee1354
+    cluster_key: almost-everything-got-invoice-right-scam-that-the
+    coverage:
+    - title: The scam invoice that got almost everything right
+      url: https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam
+      source: Help Net Security
+      published: '2026-12-18T06:30:04+00:00'
+    published: '2026-12-18T06:30:04+00:00'
+  - id: 7195e9585aed
+    rank: 5
+    title: WhatsApp scammers exploit stolen Hostelworld booking details
+    summary: Scammers are using stolen Hostelworld booking data to approach travelers directly on WhatsApp,
+      referring to real reservation details so the message appears to come from their accommodation or
+      the booking platform. The realistic context makes payment or verification requests hard to question.
+      Travelers should not send money or personal data through links or numbers in unexpected WhatsApp
+      messages and should confirm details through Hostelworld's official app or website.
+    url: https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details
+    image: https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Hostelworld_logo.png
+    sources:
+    - Malwarebytes
+    labels:
+    - Fraud
+    - Impersonation
+    - Consumer Scam
+    rationale: Traveler-targeted WhatsApp scam using genuine stolen booking details, making the lure unusually
+      believable for a broad audience.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7195e9585aed
+    cluster_key: booking-details-exploit-hostelworld-scammers-stolen-whatsapp
+    coverage:
+    - title: WhatsApp scammers exploit stolen Hostelworld booking details
+      url: https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details
+      source: Malwarebytes
+      published: '2026-12-17T11:51:00+00:00'
+    published: '2026-12-17T11:51:00+00:00'
+  policy:
+  - id: bec846ce6732
+    rank: 1
+    title: South Korea to launch hacker-neutralization group and double cyberattack penalties
+    summary: South Korea announced a package of cybersecurity measures on Friday, including a consultative
+      group to neutralize hackers, a shift toward always-on prevention using AI, and a doubling of maximum
+      penalties for cyberattacks. The plan was unveiled by the Personal Information Protection Commission
+      and the Ministry of Science and ICT after a series of major incidents. It sets new expectations
+      for government and industry response to intrusions.
+    url: https://en.yna.co.kr/view/AEN20261218002651320?section=national%2Fnational
+    image: https://img3.yna.co.kr/photo/cms/2024/07/25/35/PCM20240725000135990_P4.jpg
+    sources:
+    - Yonhap News Agency
+    - The Kukmin Daily
+    - DigitalToday
+    - Telangana Today
+    labels:
+    - policy
+    - government
+    - Enforcement
+    rationale: New government policy from South Korea that raises penalties and establishes an anti-hacker
+      task force, a concrete change in national cyber enforcement.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bec846ce6732
+    cluster_key: and-cyberattack-double-group-hacker-korea-launch-neutralization-penalties-south
+    coverage:
+    - title: (LEAD) S. Korea to launch consultative group to neutralize hackers, raise penalties for cyberattacks
+        | Yonhap News Agency
+      url: https://en.yna.co.kr/view/AEN20261218002651320?section=national%2Fnational
+      source: Yonhap News Agency
+      published: '2026-12-18T11:59:27+09:00'
+    - title: Government to Mobilize Hacker-Neutralization Task Force After Major Cyberattacks, Double
+        Maximum Penalties
+      url: https://www.kmib.co.kr/en/article/20261218500100
+      source: The Kukmin Daily
+      published: '2026-12-18T07:03:55.660317+00:00'
+    - title: South Korea shifts cybersecurity to always-on prevention using AI
+      url: https://www.digitaltoday.co.kr/en/view/141287/south-korea-shifts-cybersecurity-to-always-on-prevention-using-ai
+      source: DigitalToday
+      published: '2026-12-18T13:08:07+09:00'
+    - title: South Korea plans tougher penalties for hacking, steps up cybersecurity
+      url: https://telanganatoday.com/south-korea-toughens-cybersecurity-measures
+      source: Telangana Today
+      published: '2026-12-18T09:26:33+05:30'
+    - title: S. Korea to launch consultative group to neutralize hackers, raise penalties for cyberattacks
+        | Yonhap News Agency
+      url: https://en.yna.co.kr/view/AEN20261218002600320
+      source: Yonhap News Agency
+      published: '2026-12-18T09:36:14+09:00'
+    published: '2026-12-18T11:59:27+09:00'
+  - id: 0b02a699e021
+    rank: 2
+    title: Google agrees to $1 billion FTC settlement over children's Gemini privacy
+    summary: Google agreed to pay $1 billion to settle Federal Trade Commission charges that it violated
+      the Children's Online Privacy Protection Rule and the FTC Act. The FTC said it is the largest settlement
+      ever obtained for a COPPA violation, and Google will allow parents and schools to use its search
+      engine without AI mode. The deal sets a significant precedent for AI features aimed at minors.
+    url: https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg
+    sources:
+    - The Hacker News
+    - BleepingComputer
+    - The Record
+    labels:
+    - policy
+    - AI Regulation
+    - Fine
+    - Child Safety
+    - Google
+    rationale: Record FTC privacy settlement and a binding commitment to offer search without AI mode
+      to children and schools.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0b02a699e021
+    cluster_key: agrees-billion-children-ftc-gemini-google-over-privacy-settlement
+    coverage:
+    - title: Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations
+      url: https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html
+      source: The Hacker News
+      published: '2026-12-17T11:30:39+00:00'
+    - title: FTC seeks $1 billion Google settlement over children’s Gemini privacy
+      url: https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy
+      source: BleepingComputer
+      published: '2026-12-17T15:29:51+00:00'
+    - title: Google agrees to $1 billion fine for requiring AI search for children
+      url: https://therecord.media/google-ai-overview-ftc
+      source: The Record
+      published: '2026-12-17T14:30:00+00:00'
+    published: '2026-12-17T11:30:39+00:00'
+  - id: 9c596b1db4dd
+    rank: 3
+    title: EU fines TikTok €1.91 billion over addictive design under DSA
+    summary: The European Commission fined TikTok €1.91 billion (about $2 billion), a record under the
+      Digital Services Act, for failing to address how its addictive design affects users' well-being.
+      The DSA requires large platforms to assess and mitigate systemic risks, and the penalty raises enforcement
+      stakes for platform design decisions.
+    url: https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/17/TikTok.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - EU
+    - DSA
+    - Fine
+    - Enforcement
+    rationale: Record DSA fine against a major platform, establishing a strong enforcement precedent for
+      addictive design and systemic-risk obligations.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9c596b1db4dd
+    cluster_key: addictive-billion-design-dsa-fines-over-tiktok-under
+    coverage:
+    - title: TikTok fined $2 bilion in Europe over addictive design
+      url: https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design
+      source: BleepingComputer
+      published: '2026-12-17T13:24:48+00:00'
+    published: '2026-12-17T13:24:48+00:00'
+  - id: aa62f5f2bb5a
+    rank: 4
+    title: Russian man sentenced to 100 months for oil and gas hacking conspiracy
+    summary: Artem Vladimirovich Revenskii, 31, of Moscow, was sentenced to 100 months in prison for conspiring
+      with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United
+      States and Europe. He pleaded guilty in May to wire fraud, intentionally damaging a protected computer,
+      and aggravated identity theft, including using stolen card data to book hotel rooms. The sentence
+      is a concrete enforcement action against a state-linked access broker.
+    url: https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2302380091.jpg
+    sources:
+    - CyberScoop
+    labels:
+    - law enforcement
+    - Russia
+    - critical infrastructure
+    - policy
+    rationale: Criminal sentencing tied to state-sponsored critical infrastructure hacking, with a significant
+      prison term.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: aa62f5f2bb5a
+    cluster_key: 100-and-conspiracy-for-gas-hacking-man-months-oil-russian-sentenced
+    coverage:
+    - title: Russian man gets 100 months in prison for role in oil and gas hacking conspiracy
+      url: https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada
+      source: CyberScoop
+      published: '2026-12-17T23:20:14+00:00'
+    published: '2026-12-17T23:20:14+00:00'
+  - id: e0e810dca724
+    rank: 5
+    title: ICO fines NHS Dumfries & Galloway after 4.7TB data theft
+    summary: The UK Information Commissioner's Office fined NHS Dumfries & Galloway after the theft of
+      4.7TB of personal data affecting nearly half a million people. The action follows one of Scotland's
+      largest health-data breaches and reinforces data protection and security obligations for healthcare
+      providers.
+    url: https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway
+    image: https://assets.infosecurity-magazine.com/webpage/og/53e84d8a-43d5-4491-af48-439540917b7c.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - ICO
+    - healthcare
+    - Fine
+    - data protection
+    rationale: Regulatory fine for a major health data breach, with direct data protection compliance
+      implications.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e0e810dca724
+    cluster_key: 7tb-after-data-dumfries-fines-galloway-ico-nhs-theft
+    coverage:
+    - title: ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft
+      url: https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway
+      source: Infosecurity Magazine
+      published: '2026-12-17T08:23:00+00:00'
+    published: '2026-12-17T08:23:00+00:00'
+  - id: d1ac4a8af776
+    rank: 6
+    title: House passes six-month Section 702 reauthorization, faces Senate hurdles
+    summary: The House voted 333-88 to extend Section 702 of the Foreign Intelligence Surveillance Act
+      for six months, advancing a surveillance reauthorization that now faces obstacles in the Senate.
+      Section 702 authorizes certain foreign-intelligence collection and its renewal affects how companies
+      respond to government data requests.
+    url: https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate
+    image: http://cms.therecord.media/uploads/igor_6m_Fc_QO_Oi5_QY_unsplash_2e5a8de525.jpg
+    sources:
+    - The Record
+    labels:
+    - policy
+    - Privacy
+    - government
+    - law enforcement
+    rationale: Material development on the Section 702 reauthorization previously covered when it advanced
+      out of the House Rules Committee.
+    is_update: true
+    supersedes: cdce9f3c1c78
+    what_changed: The House passed a six-month Section 702 reauthorization in a 333-88 vote; the measure
+      now faces obstacles in the Senate.
+    cluster: 7e814491a90f
+    cluster_key: 702-faces-house-hurdles-month-passes-reauthorization-section-senate-six
+    coverage:
+    - title: House votes to extend powerful surveillance law, but faces obstacles in Senate
+      url: https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate
+      source: The Record
+      published: '2026-12-17T14:59:00+00:00'
+    published: '2026-12-17T14:59:00+00:00'
+  security_tools:
+  - id: 436217add491
+    rank: 1
+    title: 'r2sleigh: Rust binary analysis engine and certifying decompiler via Ghidra Sleigh specs'
+    summary: r2sleigh is a Rust binary analysis engine and certifying decompiler that lifts machine code
+      through Ghidra Sleigh specifications to IL, SSA and C, with a radare2-compatible shell and core
+      plugin. It gives reverse engineers an open-source decompiler workflow that plugs into the radare2
+      toolchain.
+    url: https://kitploit.com/en/tools/github/radareorg/r2sleigh
+    image: https://assets.kitploit.com/production/public/tools/66858/9d0f073d6db1cf51ade296e36b790e228f6f25039dc00e68c6f1a6ec44903695-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - reverse engineering
+    - security tools
+    - Rust
+    rationale: Fresh open-source reverse engineering engine and decompiler with radare2 integration; concrete,
+      runnable binary analysis software.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 436217add491
+    cluster_key: analysis-and-binary-certifying-decompiler-engine-ghidra-r2sleigh-rust-sleigh-specs-via
+    coverage:
+    - title: r2sleigh
+      url: https://kitploit.com/en/tools/github/radareorg/r2sleigh
+      source: KitPloit
+      published: '2026-12-18T04:36:59+00:00'
+    published: '2026-12-18T04:36:59+00:00'
+  - id: 240254e60781
+    rank: 2
+    title: 'rea rea-agents-7.2.0: Agent-driven reverse engineering toolkit with CLI and MCP tools'
+    summary: rea rea-agents-7.2.0 is an agent-driven reverse engineering toolkit that decompiles native
+      binaries and apps through Hopper or Ghidra, exposing CLI and MCP tools for static analysis and function
+      dossiers. It lets analysts drive decompilation and analysis workflows from agent-based tooling.
+    url: https://kitploit.com/en/posts/rea-05874be866e0d529
+    image: https://assets.kitploit.com/production/public/tools/56859/144e207c9ca57f61a311210a0d679c55d36f6614cbf4d15b7b280a268389aa1d-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - reverse engineering
+    - AI agents
+    - MCP
+    rationale: New release of an agent-driven reverse engineering toolkit with CLI and MCP interfaces
+      for static analysis.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 240254e60781
+    cluster_key: agent-agents-and-cli-driven-engineering-mcp-rea-rea-reverse-toolkit-with
+    coverage:
+    - title: rea rea-agents-7.2.0
+      url: https://kitploit.com/en/posts/rea-05874be866e0d529
+      source: KitPloit
+      published: '2026-12-17T09:34:22+00:00'
+    published: '2026-12-17T09:34:22+00:00'
+  - id: 300ffc4f4cd8
+    rank: 3
+    title: '0prompt: Terminal-native red-team tool for testing LLM endpoints'
+    summary: 0prompt is a terminal-native adaptive red-team tool for LLM endpoints. It generates adversarial
+      prompt-injection tests, judges the responses, and reports reproducible attack-success benchmarks,
+      giving testers a runnable way to evaluate model defenses.
+    url: https://kitploit.com/en/tools/github/12123124/0prompt
+    image: https://assets.kitploit.com/production/public/tools/66856/47a36a4ceae6dfdd6bbb64eca7f1bce60e6712f08995d4bbbc8a5c30964d1413-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - red team
+    - prompt injection
+    - AI security
+    rationale: Practical terminal tool for red-teaming LLM endpoints with automated prompt-injection testing
+      and benchmark reporting.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 300ffc4f4cd8
+    cluster_key: 0prompt-endpoints-for-llm-native-red-team-terminal-testing-tool
+    coverage:
+    - title: 0prompt
+      url: https://kitploit.com/en/tools/github/12123124/0prompt
+      source: KitPloit
+      published: '2026-12-18T05:37:13+00:00'
+    published: '2026-12-18T05:37:13+00:00'
+  - id: e8dfec6eede1
+    rank: 4
+    title: 'POWProtect: Go reverse proxy mitigates Layer 7 DDoS with Argon2d proof-of-work'
+    summary: POWProtect is a Go HTTP/HTTPS reverse proxy that mitigates Layer 7 DDoS attacks by issuing
+      Argon2d proof-of-work challenges. It adds rate limiting, request tracking, and HMAC-signed authorization
+      tokens to make abusive traffic expensive while allowing legitimate clients through.
+    url: https://kitploit.com/en/tools/github/marsh-github/powprotect
+    image: https://assets.kitploit.com/production/public/tools/66855/ad1cad810a504c076dc861721aa2c2101e1a84877eb9e5ca240605f46f877e89-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    rationale: Concrete defensive reverse proxy that uses proof-of-work challenges to raise the cost of
+      Layer 7 DDoS traffic.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e8dfec6eede1
+    cluster_key: argon2d-ddos-layer-mitigates-powprotect-proof-proxy-reverse-with-work
+    coverage:
+    - title: POWProtect
+      url: https://kitploit.com/en/tools/github/marsh-github/powprotect
+      source: KitPloit
+      published: '2026-12-18T02:36:13+00:00'
+    published: '2026-12-18T02:36:13+00:00'
+  - id: 4c48fd667c42
+    rank: 5
+    title: 'botrange: CLI and LLM-agent harness for testing bot mitigation'
+    summary: botrange is a CLI that sends scripted, spoofed and browser visitors at a site to show which
+      bots Cloudflare, DataDome or Kasada allow or block. It includes an LLM-agent harness and CI gate,
+      helping defenders and testers measure bot-defense coverage.
+    url: https://kitploit.com/en/tools/github/webdecoy/botrange
+    image: https://assets.kitploit.com/production/public/tools/66758/4c99677b5057bab27d90c207d31f76fe2dd37d88ffe7b345f7a76b53870c21fa-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - AI agents
+    - red team
+    rationale: New CLI for testing bot-mitigation coverage against major bot-defense providers, with CI
+      and LLM-agent harness support.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4c48fd667c42
+    cluster_key: agent-and-bot-botrange-cli-for-harness-llm-mitigation-testing
+    coverage:
+    - title: botrange
+      url: https://kitploit.com/en/tools/github/webdecoy/botrange
+      source: KitPloit
+      published: '2026-12-17T11:09:51+00:00'
+    published: '2026-12-17T11:09:51+00:00'
+  - id: 95c022d359d3
+    rank: 6
+    title: iDroid v0.10 runs unmodified iOS user space natively on arm64 Android
+    summary: iDroid v0.10 runs unmodified iOS user space natively on arm64 Android inside an app sandbox,
+      using a custom XNU-replacement kernel called ikernel with no emulation or hypervisor. It provides
+      a local environment for iOS user-space experimentation on Android devices.
+    url: https://kitploit.com/en/posts/idroid-bef2f4dbbe2894ee
+    image: https://assets.kitploit.com/production/public/tools/65839/54405815db77e4fd31da51aeea69ca6e4b82b34b620f3c32a6c2105f8cbbbc08-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - reverse engineering
+    - Android
+    - security tools
+    rationale: New release enabling native iOS user-space execution on Android, useful for mobile security
+      research and reverse engineering.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 95c022d359d3
+    cluster_key: android-arm64-idroid-ios-natively-runs-space-unmodified-user
+    coverage:
+    - title: iDroid v0.10
+      url: https://kitploit.com/en/posts/idroid-bef2f4dbbe2894ee
+      source: KitPloit
+      published: '2026-12-18T01:35:48+00:00'
+    published: '2026-12-18T01:35:48+00:00'
+  - id: f152dd11d9af
+    rank: 7
+    title: 'shared-zeek-intel: Zeek package for shared-memory threat intelligence'
+    summary: shared-zeek-intel is a Zeek package implementing shared-memory threat intelligence. It gives
+      Zeek-based network monitoring deployments a lightweight way to share threat-intelligence data across
+      the Zeek environment.
+    url: https://kitploit.com/en/tools/github/corelight/shared-zeek-intel
+    image: https://assets.kitploit.com/production/public/tools/66848/cd25e1dff5ead491f7a3694476d7830b4fb9e25877c98944219fc0dafd8ec9cc-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - threat intelligence
+    - DFIR
+    - security tools
+    rationale: Concrete Zeek package for shared-memory threat intelligence, relevant to detection engineering
+      and network security monitoring.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f152dd11d9af
+    cluster_key: for-intel-intelligence-memory-package-shared-shared-threat-zeek-zeek
+    coverage:
+    - title: shared-zeek-intel
+      url: https://kitploit.com/en/tools/github/corelight/shared-zeek-intel
+      source: KitPloit
+      published: '2026-12-18T03:36:56+00:00'
+    published: '2026-12-18T03:36:56+00:00'
+  - id: e759c0b183d5
+    rank: 8
+    title: osv-scanner v2.8.0 adds new extractors, detectors and plugin support
+    summary: Google's osv-scanner v2.8.0 is the latest release of the open-source dependency vulnerability
+      scanner. The release notes highlight new extractors, detectors, and plugin support, continuing the
+      tool's development for scanning dependencies against OSV vulnerability data.
+    url: https://github.com/google/osv-scanner/releases/tag/v2.8.0
+    image: https://opengraph.githubassets.com/5f4b67d57bb9a8547431aad3cab66b6bdc407d8f6da5c34a00f090f89985f419/google/osv-scanner/releases/tag/v2.8.0
+    sources:
+    - GitHub
+    labels:
+    - security tools
+    - Software Supply Chain
+    - Scanner
+    rationale: Material update to a widely used open-source dependency scanner; v2.8.0 adds new extractors,
+      detectors and plugin support.
+    is_update: true
+    supersedes: a2e2721b15cc
+    what_changed: New v2.8.0 release adds new extractors, detectors, and plugin support.
+    cluster: a2e2721b15cc
+    cluster_key: adds-and-detectors-extractors-new-osv-plugin-scanner-support
+    coverage:
+    - title: Release v2.8.0 · google/osv-scanner
+      url: https://github.com/google/osv-scanner/releases/tag/v2.8.0
+      source: GitHub
+      published: '2026-12-18T07:03:55.660317+00:00'
+    published: '2026-12-18T07:03:55.660317+00:00'
+  supply_chain:
+  - id: 226399b43b51
+    rank: 1
+    title: Eight malicious PyPI packages stayed clean on isolated scans until a shared dependency loaded
+      (DevGating)
+    summary: Since late September 2026, eight PyPI packages — including mailreader, confext, webreader
+      and basic-crypt — have shipped as ordinary-looking developer utilities that pass a single-package
+      scan and only activate when a common library is loaded, Island researchers found. The packages come
+      in pairs and deliberately avoid the names of popular projects, so typosquat detection does not flag
+      them. Developers and security teams should search lockfiles, wheels and virtual environments for
+      these package names, remove them, and treat any host where they were installed as potentially compromised.
+    url: https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvYASMvPp_e1V3PITW5jywYKfOuHv-86x6CPMTcSHI2Ok_9O-2wgt3qFwEQ2Ac6fSmFjozrpyPo5azBWuoxlLQHka6K1PyaTl4CQ5i7III-tNCXGo3AqfkfzG42PGR1boVjG8ci8i8ObzJAVLPtbMr-cdxsXHpmO_k8mOG7Rl4S12mTS4Dm07qrz3PgAA/s1700-nu-rw-lo-l85-e365/pablo-bleck-article.png
+    sources:
+    - The Hacker News
+    labels:
+    - malicious-package
+    - pypi
+    - Software Supply Chain
+    rationale: Newly documented malicious PyPI campaign with named packages and a delivery trick (payload
+      deferred until a shared dependency loads) that defeats naive scanning; concrete names to hunt for.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 226399b43b51
+    cluster_key: clean-dependency-eight-isolated-loaded-malicious-packages-pypi-scans-shared-stayed-until
+    coverage:
+    - title: Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Loaded
+      url: https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html
+      source: The Hacker News
+      published: '2026-12-18T07:03:55.660317+00:00'
+    published: '2026-12-18T07:03:55.660317+00:00'
+  - id: 08c520151ad0
+    rank: 2
+    title: Julia programming language CI systems breached; AWS keys and PyPI publishing tokens stolen
+    summary: Attackers stole live secrets from the continuous integration systems that build and ship
+      the Julia programming language, including four AWS access keys and two PyPI publishing tokens, maintainers
+      disclosed this week. The project says the access issue has been mitigated, its own checks turned
+      up no tampered artifacts, and it does not believe users need to take action. Teams that build on
+      Julia or mirror its pipelines should still confirm those tokens and keys were rotated and audit
+      artifacts built during the exposure window.
+    url: https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - Software Supply Chain
+    - CI/CD
+    - exposed credentials
+    - open source
+    rationale: Compromise of a major open-source project's build pipeline with stolen cloud access keys
+      and PyPI publishing tokens — a concrete CI/CD supply-chain event with clear rotation targets.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 08c520151ad0
+    cluster_key: and-aws-breached-julia-keys-language-programming-publishing-pypi-stolen-systems-tokens
+    coverage:
+    - title: Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens
+      url: https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+      source: The Hacker News
+      published: '2026-12-16T16:56:17+00:00'
+    published: '2026-12-16T16:56:17+00:00'
+    is_carryover: true
+  - id: 759f611bf708
+    rank: 3
+    title: Coruna and DarkSword iOS exploit kits served from major brand landing pages via hijacked Optimizely
+      script
+    summary: Two major brands' advertising landing pages were loading iOS exploit code for visitors through
+      a compromised third-party A/B testing script, anti-fraud firm ADEX disclosed on December 16. The
+      affected pages — an international fashion retailer and a European consumer brand — served the Coruna
+      and DarkSword exploit kits, which could compromise vulnerable iPhones the moment a page opened,
+      with no tap, redirect or download required. Brands and agencies running third-party scripts on campaign
+      pages should audit for injected code and review vendor script access.
+    url: https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz-C9X4RIvM1mE3FoytO4DxejrqbSpmFrRisJJWUbLfHy_iBIBZBN7uc52hnl64WFyxuYqeQLaQ5SNW1xXfw0sVHv93NotW1cgFmsORNWO9fyAz_GMg5o2KdLYvffQ53IGB3l5C8xo8W7wwj526EzFOiTXmDy7VxA9yTJ_c0mj-S4M9jqdqjPXeR8Vaf0/s1600/Insignary%20Launches%20Clarity%20On-Demand_%20SBOMs,%20No%20Annual%20Commitment%20Required%20Toronto,%20Canada,%20July%2015th,%202026,%20CyberNewswire%20Enterprise-grade%20binary%20software%20verification%20for%20one%20pro%20-%202026-12-16T202127.21.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - third-party-script
+    - Software Supply Chain
+    - Apple
+    rationale: Compromise of a third-party script vendor putting site visitors at risk of zero-click iOS
+      exploitation — a vendor/third-party supply-chain exposure with concrete action for sites using such
+      scripts.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 759f611bf708
+    cluster_key: and-brand-coruna-darksword-exploit-from-ios-kits-landing-major-pages-served
+    coverage:
+    - title: Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked
+        Optimizely Script, ADEX Finds
+      url: https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds
+      source: Cybersecurity News
+      published: '2026-12-16T15:16:53+00:00'
+    published: '2026-12-16T15:16:53+00:00'
+    is_carryover: true
+  threats:
+  - id: 542f01f0dc46
+    rank: 1
+    title: Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests
+    summary: Citizen Lab reconstructed BADFRIEND, a zero-click exploit chain that let an attacker run
+      code inside WeChat for Android once a target opened or returned to the app, without the victim accepting
+      a friend request, opening a link or downloading anything. The University of Toronto researchers
+      linked the six-vulnerability chain to spyware maker Candiru; Tencent fixed the underlying flaws
+      in October. Logs showed the tool had been deployed against a small number of phone numbers in Israel,
+      Finland, China and Yemen, though researchers believe the server was used for development and testing.
+    url: https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png
+    sources:
+    - The Hacker News
+    - The Record
+    - Cybersecurity News
+    - WIRED Security
+    - CyberScoop
+    - Briefs Finance
+    - Tech in Asia
+    - The Citizen Lab
+    - Bloomberg
+    labels:
+    - Android
+    - espionage
+    - targeted attacks
+    - threat intelligence
+    rationale: Strong Citizen Lab research with a named exploit chain, spyware-vendor attribution and
+      patched vulnerabilities; multiple outlets covered the same report, so collapsed into one card with
+      all coverage URLs.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 542f01f0dc46
+    cluster_key: android-candiru-click-code-enabled-execution-exploit-friend-linked-via-wechat-zero
+    coverage:
+    - title: Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests
+      url: https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html
+      source: The Hacker News
+      published: '2026-12-17T13:51:19+00:00'
+    - title: Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say
+      url: https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat
+      source: The Record
+      published: '2026-12-17T19:33:00+00:00'
+    - title: Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users
+      url: https://cybersecuritynews.com/candiru-android-zero-click-exploit
+      source: Cybersecurity News
+      published: '2026-12-17T16:13:19+00:00'
+    - title: A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat
+      url: https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks
+      source: WIRED Security
+      published: '2026-12-17T12:00:00+00:00'
+    - title: Vibecoding comes to the mercenary spyware business
+      url: https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit
+      source: CyberScoop
+      published: '2026-12-17T12:00:00+00:00'
+    - title: Candiru Used AI to Exploit WeChat, Researchers Say
+      url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2FEYUNNQmtoNlowTTlObDB3ZlVNSDJZRUxqOUw3WTR6VE8xWjd5bEczaTQ0RVF3OGxycllvM05KdEI1eUY1WkxnNkl3S2FxS1RES05wbzlGaG1ONXpab240ajVncEZJbzNOTFFlRzhLb2pSWC10Vkx6dVJsN1ZQaFJqYw
+      source: Briefs Finance
+      published: '2026-12-18T02:10:00+00:00'
+    - title: 'Israeli spyware firm used AI to exploit WeChat: report'
+      url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjNGNUJoYkZxcDQtMzZERnZZbGZhWDZocExRaHBJazBBbXdpNWlaUUFoX1VvdFdrWHBCcjl4UTlTelotR1FBck9JdjBJU2oxQVgwRVBubTh3TzZsQjdkaG8xdWU3LUFpdFp2cFhDZm81QTFkYnY4eUxDWFJlMlBjN045aw
+      source: Tech in Asia
+      published: '2026-12-18T00:20:00+00:00'
+    - title: Candiru Used AI to Exploit WeChat Flaw, Citizen Lab Says
+      url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWFNVWFsbGJVLXJzLXlaUXZ3YzNRUlVCTnJMSTZHMnF5dmlPNUdZMUJkRmV6RC1vTldoU29QQzZJQkNPamRJaVFvaGtJTlprRUJpZHNudDBuNk9JMjNfazVuS2xqTjlSekpIc2p5WUYzaTV2UnhVZTV3VWFudVpkX0tGQ2Z4d0N6MFdN
+      source: Briefs Finance
+      published: '2026-12-17T21:08:00+00:00'
+    - title: 'BADFRIEND: A Look at Candiru''s In-the-Wild Zero-Click Exploit Against Android WeChat Users'
+      url: https://news.google.com/rss/articles/CBMikgFBVV95cUxOcy1sMExSMDhzRXR1aW5iLTFtQWdlSUhzeGp3cVhid0NiWFlQWU1YbWdzVll0ZGRuNS1QZDJXcllzYlNQbUxNRzFlWTBycXV6U1V3QW9kYWpwUXlXaTZGTzZDWFJVMjhVUl9vbk9vVTU2S1JhaDJPdmZWNkZTSi1LWmZDSnRBanpUUTRXY0JxT3NPdw
+      source: The Citizen Lab
+      published: '2026-12-17T13:38:35+00:00'
+    - title: Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says
+      url: https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUpHMEJ0LXhESzNWeUtNcHpmclk0SGFoS1RMUWpScm04UEN0T0otd08tekpoMFdDWHhNV2tFZUtfUE5jbGRXNmotVUlxdWE2TENHMHg3Vks0SXdyUkV2OWREZ0hOMnhjSkRySy1zWl9xTkpNZWJqZDhMQWNZNnI0SjljS0pCVEdqRGxDdkZDeXdNUU44cXdJQkRuSWU2LTFUcXEtcTFzWms2ekJsYl9rMG9n
+      source: Bloomberg
+      published: '2026-12-17T12:00:00+00:00'
+    published: '2026-12-17T13:51:19+00:00'
+  - id: 64537d71f4a8
+    rank: 2
+    title: Iranian espionage campaign targeting academics, former officials tracks alongside war
+    summary: Likely Iranian government-linked hackers set up lookalike CBS News and Atlantic Council pages
+      to lure former government officials and academics into registering as guests or signing up for meetings,
+      then used the pages to deliver the DotNetAgent backdoor. The security firm Iru said the campaign's
+      delivery dates stretch back to July and assessed with high confidence that the activity is tied
+      to Iranian intelligence.
+    url: https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296361235-1.jpg
+    sources:
+    - CyberScoop
+    labels:
+    - Iran
+    - espionage
+    - targeted attacks
+    - Lookalike Domains
+    rationale: CyberScoop reports an active Iranian espionage campaign using lookalike media and think-tank
+      pages and a named backdoor; not previously published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 64537d71f4a8
+    cluster_key: academics-alongside-campaign-espionage-former-iranian-officials-targeting-tracks-war
+    coverage:
+    - title: Iranian espionage campaign targeting academics, former officials tracks alongside war
+      url: https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent
+      source: CyberScoop
+      published: '2026-12-17T19:41:41+00:00'
+    published: '2026-12-17T19:41:41+00:00'
+  - id: 7876449a1d85
+    rank: 3
+    title: New GhostBroker Android malware uses 133 exploits to root devices
+    summary: A new Android malware family called GhostBroker is being distributed through a fraudulent
+      investment platform and bundles 133 exploits to root infected devices. The malware gives attackers
+      a path to deep control of a phone once installed; defenders should watch for the investment-platform
+      lure and malicious APK activity.
+    url: https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/02/android.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - Android
+    - malware
+    - cybercrime
+    rationale: BleepingComputer details a new Android malware family in active distribution with a large
+      exploit bundle; a new malware family fits the Active Threats topic.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7876449a1d85
+    cluster_key: 133-android-devices-exploits-ghostbroker-malware-new-root-uses
+    coverage:
+    - title: New GhostBroker Android malware uses 133 exploits to root devices
+      url: https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices
+      source: BleepingComputer
+      published: '2026-12-17T10:00:00+00:00'
+    published: '2026-12-17T10:00:00+00:00'
+  - id: d398762e64d2
+    rank: 4
+    title: Finland sounds alarm over Russian spies targeting Signal users
+    summary: Finland's Security and Intelligence Service (SUPO) warned that Russian special services have
+      attempted to hijack Signal accounts belonging to Finnish government employees, industry figures
+      and social-media influencers. SUPO said intelligence-gathering in instant-messaging apps increased
+      in 2026 and that it is aware of several phishing attempts targeting accounts of interest to foreign
+      intelligence.
+    url: https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1089910084.jpg
+    sources:
+    - CyberScoop
+    labels:
+    - Russia
+    - espionage
+    - targeted attacks
+    rationale: Official SUPO warning about Russian intelligence targeting Signal accounts; relevant nation-state
+      espionage activity and defensive warning.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d398762e64d2
+    cluster_key: alarm-finland-over-russian-signal-sounds-spies-targeting-users
+    coverage:
+    - title: Finland sounds alarm over Russian spies targeting Signal users
+      url: https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking
+      source: CyberScoop
+      published: '2026-12-17T15:09:11+00:00'
+    published: '2026-12-17T15:09:11+00:00'
+  - id: 3ff744ce4499
+    rank: 5
+    title: Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers
+    summary: Reflectiz researchers disclosed a WebRTC-based payment-card skimmer campaign that abused
+      the genuine jsDelivr and Lowe's CDNs to serve malicious JavaScript on eight sites. The loader was
+      disguised as Vue, jQuery and Bootstrap, opened a WebRTC data channel on UDP port 40000, and ran
+      code received over it with eval.
+    url: https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - card-skimming
+    - third-party-script
+    - Web Security
+    - malware
+    rationale: Reflectiz research on a live skimmer campaign abusing trusted CDNs and a WebRTC data channel;
+      a new attacker technique affecting multiple sites.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3ff744ce4499
+    cluster_key: abuse-and-card-cdns-deploy-hackers-jsdelivr-lowe-payment-skimmers-webrtc
+    coverage:
+    - title: Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers
+      url: https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html
+      source: The Hacker News
+      published: '2026-12-17T12:57:41+00:00'
+    published: '2026-12-17T12:57:41+00:00'
+  vulnerabilities:
+  - id: b642a689256b
+    rank: 1
+    title: Barracuda Email Security Gateway OS command injection (CVE-2026-151754) exploited for root
+      access, added to KEV
+    summary: Barracuda Email Security Gateway (ESG) appliances are being compromised through CVE-2026-151754,
+      an OS command injection flaw that lets an unauthenticated remote attacker with access to the web
+      interface run arbitrary operating-system commands and gain root on the appliance. Barracuda said
+      it identified exploitation activity affecting a limited number of ESG appliances, and that attackers
+      gained root access, installed persistent malicious files and removed log entries. A patch is available.
+      CISA added the flaw to its Known Exploited Vulnerabilities catalog on December 17, giving US federal
+      agencies until December 20 to fix it; ESG owners should patch immediately and audit appliances for
+      signs of compromise.
+    url: https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg
+    sources:
+    - The Hacker News
+    - CISA KEV
+    - CISA
+    - SecurityWeek
+    - BleepingComputer
+    - ThreatsEye
+    labels:
+    - active exploitation
+    - CISA KEV
+    - email security
+    rationale: Exploited-in-the-wild root-level flaw in a widely deployed email security appliance, with
+      KEV listing and imminent federal deadline.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b642a689256b
+    cluster_key: 151754-2026-barracuda-command-cve-email-exploited-for-gateway-injection-root-security
+    coverage:
+    - title: Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
+      url: https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html
+      source: The Hacker News
+      published: '2026-12-17T08:36:28+00:00'
+    - title: 'CISA adds CVE-2026-151754 to Known Exploited Vulnerabilities: Barracuda Email Security Gateway
+        OS Command Injection Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-151754
+      source: CISA KEV
+      published: '2026-12-17T12:00:00+00:00'
+    - title: CISA Adds Three Known Exploited Vulnerabilities to Catalog
+      url: https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog
+      source: CISA
+      published: '2026-12-17T12:00:00+00:00'
+    - title: Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching
+      url: https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
+      source: The Hacker News
+      published: '2026-12-17T05:16:22+00:00'
+    - title: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
+      url: https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+      source: The Hacker News
+      published: '2026-12-18T05:21:26+00:00'
+    - title: Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability
+      url: https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability
+      source: SecurityWeek
+      published: '2026-12-17T11:53:15+00:00'
+    - title: 'Microsoft: Windows IIS2Bleed flaw now exploited in attacks'
+      url: https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited
+      source: BleepingComputer
+      published: '2026-12-17T11:19:46+00:00'
+    - title: CISA Urges Patching of Exploited OnlyOffice Zero-Day
+      url: https://threatseye.io/blog/onlyoffice-zero-day-gives-unauthenticated-attackers-command-execution-and-cisa-w
+      source: ThreatsEye
+      published: '2026-12-17T07:20:13.473000+00:00'
+    - title: Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts
+      url: https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html
+      source: The Hacker News
+      published: '2026-12-18T05:18:19+00:00'
+    published: '2026-12-17T08:36:28+00:00'
+  - id: ad35ad2f61c8
+    rank: 2
+    title: SAP NetWeaver SAML SSO flaw (CVE-2026-120017, CVSS 10.0) targeted by automated exploitation
+      attempts
+    summary: SAP rated CVE-2026-120017 a maximum 10.0 after finding a flaw in NetWeaver's SAML 2.0 SSO
+      component that can give attackers passwordless administrator access by bypassing authentication
+      and impersonating other users. A fix shipped on November 10, 2026, and Onapsis says it observed
+      automated exploitation attempts in the second week of December aimed at SAP's built-in privileged
+      accounts such as SAP* and DDIC; no successful logins or affected organizations have been confirmed.
+      Unpatched NetWeaver systems should be updated immediately.
+    url: https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Exploit-Critical-SAP-Flaw-That-Could-Give-Them-Admin-Access-Without-Passwords.webp
+    sources:
+    - Cybersecurity News
+    - BleepingComputer
+    labels:
+    - active exploitation
+    - authentication bypass
+    - patch
+    rationale: Maximum-severity authentication bypass in enterprise ERP with observed real-world exploitation
+      attempts.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ad35ad2f61c8
+    cluster_key: 120017-2026-automated-cve-cvss-exploitation-flaw-netweaver-saml-sap-sso-targeted
+    coverage:
+    - title: Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords
+      url: https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw
+      source: Cybersecurity News
+      published: '2026-12-17T15:51:06+00:00'
+    - title: Hackers now exploit max-severity SAP NetWeaver flaw in attacks
+      url: https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks
+      source: BleepingComputer
+      published: '2026-12-17T14:27:54+00:00'
+    published: '2026-12-17T15:51:06+00:00'
+  - id: eb1d0d2e0ba1
+    rank: 3
+    title: Acronis releases fix build for two exploited cPanel backup plugin privilege-escalation flaws
+      (CVE-2026-152070, CVE-2026-152079)
+    summary: Acronis has published a fixed build and CVE identifiers for the two high-severity privilege
+      escalation flaws in the Acronis Backup plugin for cPanel & WHM that it warned were used in 'limited,
+      targeted attacks.' The two bugs are now tracked as CVE-2026-152070 and CVE-2026-152079; an attacker
+      who already holds a low-privileged account on an affected Linux hosting server could use them to
+      gain more access. Updating the plugin to build 1.9.3.1039 closes the issues.
+    url: https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg
+    sources:
+    - The Hacker News
+    - GazeWire
+    labels:
+    - active exploitation
+    - privilege escalation
+    - patch
+    rationale: 'Material development on an already-flagged exploited Acronis flaw: CVE IDs assigned and
+      a fixed build released.'
+    is_update: true
+    supersedes: 8e36ea1633a0
+    what_changed: Acronis assigned CVE-2026-152070 and CVE-2026-152079 to the two exploited cPanel & WHM
+      Backup plugin privilege-escalation flaws and released a fixed build (1.9.3.1039); exploitation was
+      confirmed as limited, targeted attacks.
+    cluster: 8e36ea1633a0
+    cluster_key: acronis-backup-build-cpanel-escalation-exploited-fix-for-plugin-privilege-releases-two
+    coverage:
+    - title: Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
+      url: https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html
+      source: The Hacker News
+      published: '2026-12-18T06:00:54+00:00'
+    - title: Acronis Patches Two Exploited cPanel Backup Plugin Flaws — GazeWire
+      url: https://gazewire.com/technology-innovation/cybersecurity/acronis-patches-two-actively-exploited-backup-plugin-flaws-for-cpanel-hosting-servers
+      source: GazeWire
+      published: '2026-12-18T06:57:10+00:00'
+    published: '2026-12-18T06:00:54+00:00'
+  - id: 3e851e430023
+    rank: 4
+    title: Node.js 26 JSON.parse memory corruption (CVE-2026-143945) can crash or compromise servers;
+      fixed in 26.15.1
+    summary: The Node.js project fixed CVE-2026-143945, a memory corruption flaw in the built-in JSON.parse()
+      function that affects every Node.js 26 release through 26.15.0. A remote attacker able to send JSON
+      to an application can crash the server without logging in, and one privately reported exploit reproduced
+      by the Node.js security team went further and achieved remote code execution. Upgrade to 26.15.1
+      or later, shipped December 12 and disclosed December 17, and restart services.
+    url: https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    labels:
+    - remote code execution
+    - patch
+    - vulnerability
+    rationale: Critical memory-corruption bug in a core API of ubiquitous Node.js, with a reproduced RCE
+      exploit and a fix available.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3e851e430023
+    cluster_key: 143945-2026-can-compromise-corruption-crash-cve-json-memory-node-parse-servers
+    coverage:
+    - title: Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution
+      url: https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
+      source: The Hacker News
+      published: '2026-12-17T19:48:21+00:00'
+    - title: Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks
+      url: https://cybersecuritynews.com/node-js-memory-corruption-vulnerability
+      source: Cybersecurity News
+      published: '2026-12-18T03:00:53+00:00'
+    published: '2026-12-17T19:48:21+00:00'
+  - id: 5b42773678c2
+    rank: 5
+    title: 'Microsoft: failed December 2026 security updates may require a Windows reinstall'
+    summary: Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures
+      when installing the December 2026 security update, an escalation of the December update problems
+      that also forced an out-of-band hotpatch for startup failures. Administrators whose systems fail
+      to install the December updates should follow Microsoft's documented remediation before retrying
+      the installs.
+    url: https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall
+    image: https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - Microsoft
+    - Windows
+    - patch
+    - security update
+    rationale: Material escalation of the December 2026 Windows update problems, since remediation may
+      now require an OS reinstall.
+    is_update: true
+    supersedes: 2cd311b1e30e
+    what_changed: Microsoft now says the December 2026 update installation failures on affected systems
+      may require a full Windows reinstall, beyond the earlier out-of-band hotpatch for startup failures.
+    cluster: 2cd311b1e30e
+    cluster_key: 2026-december-failed-may-microsoft-reinstall-require-security-updates-windows
+    coverage:
+    - title: 'Microsoft: Users may need to reinstall Windows to fix update failures'
+      url: https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall
+      source: BleepingComputer
+      published: '2026-12-17T12:21:42+00:00'
+    published: '2026-12-17T12:21:42+00:00'
