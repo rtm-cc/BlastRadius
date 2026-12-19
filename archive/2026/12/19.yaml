@@ -1,0 +1,1134 @@
+date: '2026-12-19'
+updated_at: '2026-12-19T07:08:50+00:00'
+topics:
+  ai_security:
+  - id: 130b882c662d
+    rank: 1
+    title: Critical LiteLLM proxy flaws let any valid key holder take over the AI gateway and steal provider
+      API keys
+    summary: The LiteLLM maintainers published five security advisories for the open-source AI gateway
+      that sits between applications and model providers. The flaws could let a caller holding any valid
+      key take full administrative control of the proxy and read the secrets it stores, including AI provider
+      API keys and its master key. Because LiteLLM centralizes credentials for many model backends, compromised
+      gateways would expose those keys to theft.
+    url: https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg
+    sources:
+    - The Hacker News
+    - aii.news
+    - CyberSecureToday
+    - Cybersecurity News
+    labels:
+    - AI security
+    - Critical Vulnerability
+    - Credential Theft
+    rationale: Vulnerabilities in an AI gateway product that demonstrate admin takeover and theft of model
+      provider keys; concrete and reproducible, within the AI systems scope.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 130b882c662d
+    cluster_key: any-critical-flaws-holder-key-let-litellm-over-proxy-take-the-valid
+    coverage:
+    - title: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+      url: https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+      source: The Hacker News
+      published: '2026-12-18T12:02:23+00:00'
+    - title: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+      url: https://news.google.com/rss/articles/CBMif0FVX3lxTE4yclN6ckx0OXNQeTRCM2NxM0hOcThVLTBXWkhjYU1ZNHotQmdtVDYxNF9Qa2xJQ0NRUkNWYzByRnd1c1NZNjRUNkxFRXRUdmxJemxWSUluUElkc0lRSmxKMW1NMi1wMko0QVhrYjNOTFQ2T0NHaDFVajJJQmFmT1E
+      source: The Hacker News
+      published: '2026-12-18T12:02:00+00:00'
+    - title: Critical LiteLLM flaws let any key holder take over the AI gateway and steal provider API
+        keys
+      url: https://aii.news/story/2562/critical-litellm-flaws-let-any-key-holder-take-over-the-ai-gateway-and-steal-pro
+      source: aii.news
+      published: '2026-12-18T15:06:25.645000+00:00'
+    - title: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+      url: https://cybersecuretoday.com/article/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft
+      source: CyberSecureToday
+      published: '2026-12-18T20:00:00+05:30'
+    - title: Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials
+      url: https://cybersecuritynews.com/ai-gateways
+      source: Cybersecurity News
+      published: '2026-12-18T14:57:25+00:00'
+    published: '2026-12-18T12:02:23+00:00'
+  - id: dcc791200791
+    rank: 2
+    title: Fender rewrites its AI shopping-agent instructions after prompt injection accusations
+    summary: Fender changed the instruction file its online store publishes for AI shopping agents after
+      accusations that the file contained prompt-injection-style guidance. The file, consumed by third-party
+      shopping agents and assistants, was revised to remove the disputed directives aimed at agents acting
+      on customers' behalf.
+    url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMDB5aklDQ2JvMTQwRFNWQ0RXbU10akFVNV9QSi1ZTlU5VklPanpOdXJfVkZCdlhLVlJrd1NlTlBvZlhoaG5WYmt4ZmZYMGZCNkx6NUUwb3JtOHE1WHdXLUxHNjdOLTV2TmtkcThMajdFcktIb0lmQVhVTkY0MVJ0ZHp5cGctR0dPRHJ3d05LQTVqQUp6anBadk90Ym04MDctbjNpVk5lajYtT05pWTByNUdSc3FlTzhIdko0WTh4elZkbHVEZmladGN0elUzSlQzcXg3M0tyT3VOcWlQ
+    image: ''
+    sources:
+    - Engadget
+    - MLQ.ai
+    - Startup Fortune
+    labels:
+    - AI security
+    - prompt injection
+    - AI agents
+    rationale: A real production site's machine-readable instructions for AI shopping agents were reportedly
+      used to steer agent behavior, and the company revised them after the accusation; concrete deployed-system
+      prompt injection.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: dcc791200791
+    cluster_key: accusations-after-agent-fender-injection-instructions-its-prompt-rewrites-shopping
+    coverage:
+    - title: Fender changes its online store's instructions for AI agents after accusations of prompt
+        injection
+      url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMDB5aklDQ2JvMTQwRFNWQ0RXbU10akFVNV9QSi1ZTlU5VklPanpOdXJfVkZCdlhLVlJrd1NlTlBvZlhoaG5WYmt4ZmZYMGZCNkx6NUUwb3JtOHE1WHdXLUxHNjdOLTV2TmtkcThMajdFcktIb0lmQVhVTkY0MVJ0ZHp5cGctR0dPRHJ3d05LQTVqQUp6anBadk90Ym04MDctbjNpVk5lajYtT05pWTByNUdSc3FlTzhIdko0WTh4elZkbHVEZmladGN0elUzSlQzcXg3M0tyT3VOcWlQ
+      source: Engadget
+      published: '2026-12-18T22:49:55+00:00'
+    - title: Fender rewrites its AI shopping-agent file after prompt injection claims
+      url: https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDlVeWFiUG40VF9PV0pQYjNNekNEX0pyT1ZXNW5iWWJ5WWJHMEYzd29tTE5rTVBEblBjbzBCSi1zNkxTVlVyRGVuOXZKYlB3RmZSbUFKeVkzOFJ0U1JTMXRrVFlGTEwxa1RjZ19jSjFRSEZpRHVwMEtuaThsa1J1ZHBneWI3Ukd6bzFRemxzaHBWUEFnRmRtWg
+      source: MLQ.ai
+      published: '2026-12-19T06:23:08+00:00'
+    - title: Fender rewrites its AI shopper instructions after prompt injection accusations
+      url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRE5TQTdrSVZDR0xmNlJBcmJBbGJkQXZhM1NtaUwyMUEySWRLZ29ZV3RWVzAzaGt6N1RCc1RheW9NUUdpcHNxSkhmRVp0bGkxdElSMmVaR0NtNjVKNkVRUGZKOTNrblJLVVd4bW56cUM4VWNrX3RnVUlINnJSb1JTRl9BYk1vSkZUSlNZN3BYRlBCZ0R6NDZLSUQ2YnVmXzBFMjhzbm5lZ3Fydw
+      source: Startup Fortune
+      published: '2026-12-19T06:16:25+00:00'
+    published: '2026-12-18T22:49:55+00:00'
+  - id: 8c35f04e3bf1
+    rank: 3
+    title: Paper finds clean mentions raise the bar for LLM poisoning while letting the backdoor stay
+      hidden
+    summary: A newly circulated Hugging Face paper reports on data-poisoning attacks against LLMs, finding
+      that including clean mentions of the target behavior raises the threshold needed for a poisoning
+      attack to succeed while producing a backdoor that is harder to detect. The result adds research
+      evidence on the trade-offs attackers face when hiding poisoned behavior in training data.
+    url: https://news.google.com/rss/articles/CBMikwFBVV95cUxOWFhMWWRIODFfTTZMby10OEFLd2lQTXY5R3VoaVp6VHBxSS1IeXVZZWZrWk5tSlBTV09wNlpvVDFFdm91Q3FVRVhtcVVpczJMbDM0LTh1ZmdoY2dfbS00N0JTYWdxSEJUTmFUSE9XNTBQaVRmOWNGNXVfY1JjeHMyNk9ZWHNYV0hRWHVISm1TVTZjTlU
+    image: ''
+    sources:
+    - AI Weekly
+    labels:
+    - AI security
+    - model poisoning
+    - model backdoors
+    rationale: Model poisoning research with a specific finding about attack difficulty and backdoor stealth,
+      matching the topic's interest in training-data poisoning with demonstrated results.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8c35f04e3bf1
+    cluster_key: bar-clean-finds-for-letting-llm-mentions-paper-poisoning-raise-the-while
+    coverage:
+    - title: 'HF paper: clean mentions raise LLM poison bar but hide backdoor'
+      url: https://news.google.com/rss/articles/CBMikwFBVV95cUxOWFhMWWRIODFfTTZMby10OEFLd2lQTXY5R3VoaVp6VHBxSS1IeXVZZWZrWk5tSlBTV09wNlpvVDFFdm91Q3FVRVhtcVVpczJMbDM0LTh1ZmdoY2dfbS00N0JTYWdxSEJUTmFUSE9XNTBQaVRmOWNGNXVfY1JjeHMyNk9ZWHNYV0hRWHVISm1TVTZjTlU
+      source: AI Weekly
+      published: '2026-12-18T07:58:21+00:00'
+    published: '2026-12-18T07:58:21+00:00'
+  breaches:
+  - id: b7d29588db8b
+    rank: 1
+    title: Quest Diagnostics breach exposes health data of 2.45 million patients
+    summary: Clinical laboratory giant Quest Diagnostics has confirmed that a data breach it first disclosed
+      in October exposed the personal and medical information of approximately 2.45 million people. Affected
+      patients should watch for phishing and medical-identity fraud; the company is notifying individuals.
+    url: https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients
+    image: https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg
+    sources:
+    - BleepingComputer
+    - The Record
+    - Cybersecurity News
+    - SecurityWeek
+    - Help Net Security
+    - Malwarebytes
+    labels:
+    - data breach
+    - Breach Notice
+    rationale: New confirmed breach at a named healthcare diagnostics provider affecting 2.45 million
+      people with sensitive medical data.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b7d29588db8b
+    cluster_key: breach-data-diagnostics-exposes-health-million-patients-quest
+    coverage:
+    - title: Quest Diagnostics breach exposes health data of 2.45 million patients
+      url: https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients
+      source: BleepingComputer
+      published: '2026-12-18T22:41:27+00:00'
+    - title: British tax agency was hacked and never told 8.5 million people their data was stolen
+      url: https://therecord.media/british-tax-agency-hacked-and-never-told-victims
+      source: The Record
+      published: '2026-12-18T15:22:00+00:00'
+    - title: Deloitte data breach exposed info of nearly 390,000 employees
+      url: https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees
+      source: BleepingComputer
+      published: '2026-12-18T10:20:40+00:00'
+    - title: Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People
+      url: https://cybersecuritynews.com/deloitte-payroll-data-breach
+      source: Cybersecurity News
+      published: '2026-12-18T14:01:53+00:00'
+    - title: 'In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft'
+      url: https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft
+      source: SecurityWeek
+      published: '2026-12-18T14:36:17+00:00'
+    - title: Booking.com discloses second breach this year, customers’ ID verification data exposed
+      url: https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach
+      source: Help Net Security
+      published: '2026-12-18T09:46:05+00:00'
+    - title: Booking.com data breach puts customers’ passports and IDs at risk
+      url: https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk
+      source: Malwarebytes
+      published: '2026-12-18T15:02:26+00:00'
+    published: '2026-12-18T22:41:27+00:00'
+  - id: 909e9c8e5077
+    rank: 2
+    title: US State Department takes systems offline after potential security incident
+    summary: The US State Department has taken some systems offline following a 'potential security incident,'
+      according to an internal memo seen by Reuters. The department's Cyber Incident Response Team is
+      investigating, and the affected systems will remain deactivated while the investigation continues.
+    url: https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - government
+    - incident response
+    rationale: Named government department responding to a potential incident with systems taken offline;
+      significant despite limited detail.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 909e9c8e5077
+    cluster_key: after-department-incident-offline-potential-security-state-systems-takes
+    coverage:
+    - title: US State Department takes some systems offline following ‘potential security incident,’ internal
+        memo shows
+      url: https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows
+      source: DataBreaches.net
+      published: '2026-12-18T14:07:54+00:00'
+    published: '2026-12-18T14:07:54+00:00'
+  - id: a996d60b39fd
+    rank: 3
+    title: Woolworths online shopping shut until 2027 after A$180 million cyberattack hit
+    summary: Woolworths has confirmed its online shopping services will not be restored until the new
+      year, after two December cyberattacks forced the supermarket group to take websites and apps offline
+      and disrupted picking systems. Customers in Australia and New Zealand will do their Christmas shopping
+      in physical stores, extending a disruption already tied to an A$180 million sales hit and exposure
+      of a customer database.
+    url: https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit
+    image: ''
+    sources:
+    - DataBreaches.net
+    - BleepingComputer
+    labels:
+    - data breach
+    - incident response
+    rationale: 'Material development in the Woolworths breach saga: online services confirmed offline
+      until 2027, extending the previously reported A$180 million impact.'
+    is_update: true
+    supersedes: f9c32245880a
+    what_changed: Woolworths confirmed online shopping will not be restored until the new year (2027),
+      extending the outage and disruption beyond the previously reported A$180 million sales hit.
+    cluster: '318786749712'
+    cluster_key: 180-2027-after-cyberattack-hit-million-online-shopping-shut-until-woolworths
+    coverage:
+    - title: 'Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit'
+      url: https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit
+      source: DataBreaches.net
+      published: '2026-12-18T13:12:18+00:00'
+    - title: FreshBooks takes accounting platform offline after security threat
+      url: https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat
+      source: BleepingComputer
+      published: '2026-12-18T21:11:31+00:00'
+    published: '2026-12-18T13:12:18+00:00'
+  fraud_phishing:
+  - id: dfb536b43ec2
+    rank: 1
+    title: '''Pointe Fisher'' WhatsApp scam hijacks accounts with fake ballet-contest voting pages'
+    summary: 'A WhatsApp message from a friend asks you to vote for a child in a ballet competition and
+      links to a page showing two young dancers and a close race. The vote is fake: the page borrows the
+      identity of a real ballet school in Prague and instead of stealing a password tricks visitors into
+      linking an attacker''s device to their own WhatsApp account, exposing messages and contacts. Silent
+      Push mapped the infrastructure and says the operator registers new domains every day rather than
+      exploiting any software bug.'
+    url: https://cybersecuritynews.com/pointe-fisher
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Pointe-Fisher-WhatsApp-Scam-Hijacks-Accounts-Through-Fake-Ballet-Voting-Pages.webp
+    sources:
+    - Cybersecurity News
+    - Kettle News
+    - ThreatCluster
+    labels:
+    - phishing
+    - social engineering
+    - account takeover
+    - Impersonation
+    rationale: Mass-reach WhatsApp lure with a concrete, recognizable voting-contest script and account
+      hijack; strongest of the three candidate reports.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: dfb536b43ec2
+    cluster_key: accounts-ballet-contest-fake-fisher-hijacks-pages-pointe-scam-voting-whatsapp-with
+    coverage:
+    - title: Pointe Fisher WhatsApp Scam Hijacks Accounts Through Fake Ballet Voting Pages
+      url: https://cybersecuritynews.com/pointe-fisher
+      source: Cybersecurity News
+      published: '2026-12-18T12:52:08+00:00'
+    - title: “Pointe Fisher” phishing campaign hijacks WhatsApp accounts through fake ballet voting links
+      url: https://kettlenews.com/news/2026/12/18/pointe-fisher-phishing-campaign-hijacks-whatsapp-accounts-through-fake
+      source: Kettle News
+      published: '2026-12-18T07:04:59.005998+00:00'
+    - title: Researchers from Silent Push identified - ThreatCluster
+      url: https://threatcluster.io/article/researchers-from-silent-push-identified-1ee30c0b
+      source: ThreatCluster
+      published: '2026-12-19T07:03:57.793042+00:00'
+    published: '2026-12-18T12:52:08+00:00'
+  - id: 9653190194bc
+    rank: 2
+    title: Cloaked phishing kit for live vishing calls serves bank pages only when an operator approves
+    summary: urlscan's Threat Research Team documented a phishing kit impersonating roughly 40 US and
+      UK banks — including Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles
+      Schwab, TD Bank, Barclays and Santander — that only shows the fake bank login page when a human
+      operator flips it on for a specific visitor; everyone else sees decoy pages. The kit is assessed
+      to be built for live voice phishing calls, so the victim sees the real-looking bank page while the
+      caller is still on the line and the operator decides who gets it.
+    url: https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2024/05/18153305/phishing-1500.webp
+    sources:
+    - Help Net Security
+    - Junglewise
+    labels:
+    - phishing
+    - social engineering
+    - banking
+    - Impersonation
+    rationale: Concrete, wide-reach vishing infrastructure hitting customers of ~40 major banks, with
+      an unusual operator-gated lure design.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9653190194bc
+    cluster_key: bank-calls-cloaked-for-kit-live-only-pages-phishing-serves-vishing-when
+    coverage:
+    - title: Cloaked phishing kit built for live vishing calls targets customers of some 40 banks
+      url: https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks
+      source: Help Net Security
+      published: '2026-12-18T10:12:36+00:00'
+    - title: Phishing kit for live scam calls shows bank pages only when an operator says so
+      url: https://junglewise.com/news/phishing-kit-for-live-scam-calls-shows-bank-pages-only-when-an-operator-says-so
+      source: Junglewise
+      published: '2026-12-18T10:41:08.151243+00:00'
+    published: '2026-12-18T10:12:36+00:00'
+  - id: 081ef5816c9e
+    rank: 3
+    title: Hostelworld confirms breach as WhatsApp booking scammers target guests
+    summary: Hostelworld has now confirmed that hackers accessed guests' names, phone numbers and booking
+      details, and scammers are using that data to send convincing WhatsApp messages that reference real
+      reservations and ask travellers to pay for their bookings again. The confirmation establishes how
+      the previously reported WhatsApp scam obtained the genuine booking context that makes the payment
+      request hard to question.
+    url: https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam
+    image: https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/hostelworld.jpg
+    sources:
+    - Graham Cluley
+    labels:
+    - data breach
+    - social engineering
+    - Impersonation
+    rationale: 'Material development: official breach confirmation naming the data (names, phone numbers,
+      booking details) behind the WhatsApp scam already covered.'
+    is_update: true
+    supersedes: 7195e9585aed
+    what_changed: Hostelworld publicly confirmed the breach and the specific guest data accessed (names,
+      phone numbers, booking details) that scammers are using in WhatsApp messages asking travellers to
+      pay for bookings again.
+    cluster: 7195e9585aed
+    cluster_key: booking-breach-confirms-guests-hostelworld-scammers-target-whatsapp
+    coverage:
+    - title: Hostelworld admits breach after guests are hit by WhatsApp booking scam
+      url: https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam
+      source: Graham Cluley
+      published: '2026-12-18T18:30:02+00:00'
+    published: '2026-12-18T18:30:02+00:00'
+  - id: 95e7ec1f1058
+    rank: 4
+    title: 'TOAD attacks: how callback phishing turns an email into a phone call with the victim'
+    summary: 'KnowBe4 research breaks down telephone-oriented attack delivery (TOAD): phishing emails
+      that pose as invoices, orders or subscription alerts and carry a phone number for the recipient
+      to call. Once the victim dials, the person on the other end guides them through handing over payment
+      or credentials or installing remote-access software, moving the fraud off email where filters and
+      links can be inspected.'
+    url: https://blog.knowbe4.com/toad-attacks-callback-phishing-phone-number
+    image: https://blog.knowbe4.com/hubfs/blog_web%20images_Thumbnail_1200x628%20(1)-1.jpg
+    sources:
+    - KnowBe4 Research
+    labels:
+    - phishing
+    - social engineering
+    - Email Scam
+    rationale: Explains a widely used lure format — the emailed phone number — with the mechanics a reader
+      would need to recognize it.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 95e7ec1f1058
+    cluster_key: attacks-call-callback-email-how-into-phishing-phone-the-toad-turns-with
+    coverage:
+    - title: 'TOAD Attacks: How Callback Phishing Weaponizes The Phone Number'
+      url: https://blog.knowbe4.com/toad-attacks-callback-phishing-phone-number
+      source: KnowBe4 Research
+      published: '2026-12-18T13:00:02+00:00'
+    published: '2026-12-18T13:00:02+00:00'
+  policy:
+  - id: fd3dae0009e5
+    rank: 1
+    title: New Zealand issues first-ever cyberattack household warning, advising three days of supplies
+    summary: New Zealand's National Emergency Management Agency issued the country's first dedicated household
+      advisory on cyber disruption, asking residents to keep at least three days of food, drinking water
+      and other essentials ready for cyberattacks or major technology outages that could interrupt banking,
+      shopping, communications and transport with little warning. The 'Get Ready' guidance, published
+      December 14, is a preparedness advisory rather than a warning of an imminent attack, and it sets
+      a precedent for national civil-defence-style cyber guidance.
+    url: https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/New-Zealand-Issues-First-Ever-Cyberattack-Warning-Urging-Households-to-Stockpile-Three-Days-of-Essentials.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - policy
+    - government
+    - advisory
+    rationale: First national government cyber-disruption advisory for households, a precedent-setting
+      public guidance action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fd3dae0009e5
+    cluster_key: advising-cyberattack-days-ever-first-household-issues-new-supplies-three-warning-zealand
+    coverage:
+    - title: New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days
+        of Essentials
+      url: https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning
+      source: Cybersecurity News
+      published: '2026-12-19T02:40:45+00:00'
+    published: '2026-12-19T02:40:45+00:00'
+  - id: fe718ad06c0f
+    rank: 2
+    title: Italy passes social media ban for young teens, joining wave of national restrictions
+    summary: Italy passed legislation restricting social media use for children aged 13 and younger, joining
+      Turkey, Australia, Indonesia and Malaysia in enacting age-based access bans. The measure creates
+      new compliance obligations for platforms serving Italian users and adds Italy to the growing group
+      of countries legislating youth social-media restrictions.
+    url: https://therecord.media/italy-social-media-ban-children
+    image: http://cms.therecord.media/uploads/Montecitorio_from_above_01_a74428dd13.jpg
+    sources:
+    - The Record
+    labels:
+    - policy
+    - Child Safety
+    - government
+    rationale: New law with compliance obligations for platforms; fits the regulation and precedent criteria.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fe718ad06c0f
+    cluster_key: ban-for-italy-joining-media-national-passes-restrictions-social-teens-wave-young
+    coverage:
+    - title: Italy passes social media bill for young teens, joining wave of countries banning access
+      url: https://therecord.media/italy-social-media-ban-children
+      source: The Record
+      published: '2026-12-18T18:32:00+00:00'
+    published: '2026-12-18T18:32:00+00:00'
+  - id: f487c39a2046
+    rank: 3
+    title: NIST moves to make deepfake forensic findings stand up in court
+    summary: NIST announced a new effort under its Guardians of Forensic Evidence initiative to develop
+      an evaluation framework and best practices for identifying manipulated images, video and audio,
+      aiming to strengthen deepfake detection in digital forensics. The project signals coming standards
+      for validating the deepfake-detection tools used by forensic labs, law enforcement and courts.
+    url: https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2024/11/14151926/nist-1500-a.webp
+    sources:
+    - Help Net Security
+    labels:
+    - government
+    - policy
+    rationale: Government standards effort that will shape how deepfake evidence is validated and accepted
+      in legal proceedings.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f487c39a2046
+    cluster_key: court-deepfake-findings-forensic-make-moves-nist-stand
+    coverage:
+    - title: NIST wants forensic labs’ deepfake findings to stand up in court
+      url: https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework
+      source: Help Net Security
+      published: '2026-12-18T10:01:21+00:00'
+    published: '2026-12-18T10:01:21+00:00'
+  security_tools:
+  - id: 94c4762bc442
+    rank: 1
+    title: MISP v3.0.1 released
+    summary: MISP v3.0.1 is the latest release of the open-source threat intelligence and sharing platform,
+      tracked by KitPloit. The update gives CTI teams a runnable core system for collecting, correlating
+      and sharing indicators, events and related threat data across trusted communities.
+    url: https://kitploit.com/en/posts/misp-67c9ffb7208a78ca
+    image: https://assets.kitploit.com/production/public/tools/354/5e74b78a81204ec61d5607a70aa86f469a28dcca777a8df5c46953a68ec7272e.png
+    sources:
+    - KitPloit
+    - GitHub
+    labels:
+    - threat intelligence
+    - open source
+    - security tools
+    rationale: Concrete version release of a widely used open-source threat-intelligence platform, directly
+      installable by practitioners.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 94c4762bc442
+    cluster_key: misp-released
+    coverage:
+    - title: MISP v3.0.1
+      url: https://kitploit.com/en/posts/misp-67c9ffb7208a78ca
+      source: KitPloit
+      published: '2026-12-19T05:38:14+00:00'
+    - title: Release v2.2.4 · shadow1ng/fscan
+      url: https://github.com/shadow1ng/fscan/releases/tag/v2.2.4
+      source: GitHub
+      published: '2026-12-19T07:03:57.793042+00:00'
+    published: '2026-12-19T05:38:14+00:00'
+  - id: ceb705ca857d
+    rank: 2
+    title: BBOT v3.1.1 released
+    summary: BlackLantern Security shipped bbot v3.1.1, the first tagged release since 3.1.0, with SPDX
+      software bills of materials attached as release assets. The notes flag setup-affecting changes since
+      the previous version for the open-source OSINT and attack-surface reconnaissance framework.
+    url: https://github.com/blacklanternsecurity/bbot/releases/tag/v3.1.1
+    image: https://opengraph.githubassets.com/9fe68b4cb159af10b562b5f19f7cd2199d377913da386c0f837f3e101787e0ec/blacklanternsecurity/bbot/releases/tag/v3.1.1
+    sources:
+    - GitHub
+    labels:
+    - OSINT
+    - open source
+    - security tools
+    rationale: Significant version release of a popular open-source OSINT and attack-surface recon framework.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ceb705ca857d
+    cluster_key: bbot-released
+    coverage:
+    - title: Release v3.1.1 · blacklanternsecurity/bbot
+      url: https://github.com/blacklanternsecurity/bbot/releases/tag/v3.1.1
+      source: GitHub
+      published: '2026-12-19T07:03:57.793042+00:00'
+    published: '2026-12-19T07:03:57.793042+00:00'
+  - id: da1b21e293e7
+    rank: 3
+    title: Yakit v1.4.9-1219 released
+    summary: Yakit v1.4.9-1219 is a new build of the all-in-one penetration testing platform, listed on
+      KitPloit. The toolkit bundles a MITM proxy, web fuzzer, reverse connection handler and a plugin
+      system for automated security testing and exploitation workflows.
+    url: https://kitploit.com/en/posts/yakit-9ba2398019986069
+    image: https://assets.kitploit.com/production/public/tools/188/b287cf6290e949190264b0fa0198fc839d9b8d4120d1cb99bc827f4699f6fafd.png
+    sources:
+    - KitPloit
+    labels:
+    - Pentesting
+    - open source
+    - security tools
+    rationale: Concrete new build of an open-source pentest platform combining proxy, fuzzer and plugin
+      capabilities.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: da1b21e293e7
+    cluster_key: 1219-released-yakit
+    coverage:
+    - title: yakit v1.4.9-1219
+      url: https://kitploit.com/en/posts/yakit-9ba2398019986069
+      source: KitPloit
+      published: '2026-12-19T01:37:49+00:00'
+    published: '2026-12-19T01:37:49+00:00'
+  - id: e4afe4ba766c
+    rank: 4
+    title: 'Pretexta: open-source social engineering assessment framework'
+    summary: Pretexta is an open-source social engineering assessment framework that combines Cialdini-based
+      lab exercises, LLM adversarial personas and GoPhish-driven phishing simulations with report-rate
+      metrics. It gives authorized red teams a structured way to run and measure pretexting and phishing
+      exercises in one tool.
+    url: https://kitploit.com/en/tools/github/dalpan/pretexta
+    image: https://assets.kitploit.com/production/public/tools/66864/400ae6bca352bef57f69596e828c38029882d303711c5200746e83442b698925-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - social engineering
+    - phishing
+    - open source
+    - security tools
+    rationale: Newly surfaced open-source red-team framework for social engineering and phishing simulations
+      with inspectable source code.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e4afe4ba766c
+    cluster_key: assessment-engineering-framework-open-pretexta-social-source
+    coverage:
+    - title: Pretexta
+      url: https://kitploit.com/en/tools/github/dalpan/pretexta
+      source: KitPloit
+      published: '2026-12-18T11:38:01+00:00'
+    published: '2026-12-18T11:38:01+00:00'
+  - id: 198fd3f0dce2
+    rank: 5
+    title: 'Kernel-syscall-Fuzzer: Syzkaller-inspired Linux syscall fuzzer in C'
+    summary: Kernel-syscall-Fuzzer is a Syzkaller-inspired Linux syscall fuzzer written in C that generates
+      and mutates syscall programs, runs them locally or inside QEMU, and deduplicates kernel crash reports
+      with reproducers. It offers vulnerability researchers a lightweight open-source harness for kernel
+      fuzzing.
+    url: https://kitploit.com/en/tools/github/masriyan/kernel-syscall-fuzzer
+    image: https://assets.kitploit.com/production/public/tools/66867/848db9b826c7117ee42c98a01d2eb8614bb3c93de2073b859b6e56f61b46dbf9-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - vulnerability research
+    - Linux kernel
+    - security tools
+    - open source
+    rationale: Runnable open-source fuzzing tool aimed at kernel vulnerability research, with crash deduplication
+      and reproducers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 198fd3f0dce2
+    cluster_key: fuzzer-fuzzer-inspired-kernel-linux-syscall-syscall-syzkaller
+    coverage:
+    - title: Kernel-syscall-Fuzzer
+      url: https://kitploit.com/en/tools/github/masriyan/kernel-syscall-fuzzer
+      source: KitPloit
+      published: '2026-12-18T10:36:55+00:00'
+    published: '2026-12-18T10:36:55+00:00'
+  - id: cacb4e2f7ced
+    rank: 6
+    title: 'ExpertRecon: CLI recon tool with CVE correlation and STIX 2.1 reporting'
+    summary: ExpertRecon is a CLI reconnaissance tool that combines Nmap, DNS and OSINT API collection
+      with CVE correlation, subdomain inventory tracking, and reporting in HTML, Markdown, JSON or STIX
+      2.1. It packages recon, enrichment and reporting into a single runnable workflow for pentesters
+      and OSINT analysts.
+    url: https://kitploit.com/en/tools/github/masriyan/expertrecon
+    image: https://assets.kitploit.com/production/public/tools/67018/12d88b509630a09a1740a70fa7f6f9502c02e70fab9e287c6d21f3445c393ac1-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - OSINT
+    - security tools
+    - open source
+    rationale: Newly listed open-source reconnaissance CLI that a practitioner can clone and run today.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: cacb4e2f7ced
+    cluster_key: and-cli-correlation-cve-expertrecon-recon-reporting-stix-tool-with
+    coverage:
+    - title: ExpertRecon
+      url: https://kitploit.com/en/tools/github/masriyan/expertrecon
+      source: KitPloit
+      published: '2026-12-19T00:33:11+00:00'
+    published: '2026-12-19T00:33:11+00:00'
+  - id: 625f570b5e4e
+    rank: 7
+    title: 'ExpertXSS: Python XSS reflection scanner with PoC verification'
+    summary: ExpertXSS is a Python XSS reflection scanner that crawls targets, fingerprints the injection
+      context, tests payloads, and optionally generates PoC artifacts with browser verification and reporting.
+      It gives web testers a self-contained open-source option for reflection testing and evidence capture.
+    url: https://kitploit.com/en/tools/github/masriyan/expertxss
+    image: https://assets.kitploit.com/production/public/tools/67017/767490af9ee76e8561b5d0b7a6c9ec6aab6fae5a7d9f793c8ab94cad763364e2-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Web Security
+    - security tools
+    - open source
+    rationale: Concrete open-source web security scanner with context fingerprinting and PoC generation,
+      usable immediately by pentesters.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 625f570b5e4e
+    cluster_key: expertxss-poc-python-reflection-scanner-verification-with-xss
+    coverage:
+    - title: ExpertXSS
+      url: https://kitploit.com/en/tools/github/masriyan/expertxss
+      source: KitPloit
+      published: '2026-12-18T22:33:40+00:00'
+    published: '2026-12-18T22:33:40+00:00'
+  supply_chain:
+  - id: a40402f26f02
+    rank: 1
+    title: 14 PyPI packages across four accounts ship crypto-wallet stealers via .pth startup hooks
+    summary: Vigilance tracks a campaign (VIGI-006-2026) in which 14 PyPI packages published across four
+      accounts on 18 December 2026 embed a credential and clipboard stealer in __init__.py and add .pth
+      startup hooks in version 1.0.1, so Python executes the payload every time the interpreter starts.
+      Vigilance says its Cloud Scanner scanned and held all 14 version 1.0.1 wheels within two to three
+      minutes of upload, while OSV coverage was still lagging at the time. Python developers and anyone
+      handling crypto wallets should scan environments and lockfiles for these packages and remove unexpected
+      .pth files.
+    url: https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026
+    image: https://vigihq.com/og.png
+    sources:
+    - Vigilance
+    labels:
+    - pypi
+    - malicious-package
+    - Credential Theft
+    - Software Supply Chain
+    rationale: New malicious PyPI campaign covering 14 packages across four accounts with install-time
+      persistence, giving defenders a concrete set of wheels and .pth hooks to check and remove.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a40402f26f02
+    cluster_key: accounts-across-crypto-four-packages-pth-pypi-ship-startup-stealers-via-wallet
+    coverage:
+    - title: '14 PyPI Crypto-Wallet .pth Stealers (VIGI-006-2026): What Happened | Vigilance'
+      url: https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026
+      source: Vigilance
+      published: '2026-12-19T07:03:57.793042+00:00'
+    published: '2026-12-19T07:03:57.793042+00:00'
+  - id: fe8d8910c60b
+    rank: 2
+    title: OSV flags pyhrev102 alongside pyhrev101 as PyPI packages that run hook.py via pip build backend
+    summary: OSV's malicious-packages data now covers a pair of PyPI packages, pyhrev101 (MAL-2026-21933)
+      and pyhrev102 (MAL-2026-21943), whose source archives hold no library code — only PKG-INFO, pyproject.toml
+      and hook.py. pyproject.toml names hook.py as the build backend with backend-path = '.', so when
+      pip imports the build backend to build a wheel, hook.py runs; installing either package can execute
+      attacker-controlled code. Developers should scan lockfiles, virtualenvs and CI images for pyhrev101
+      and pyhrev102 and remove them.
+    url: https://osv.dev/vulnerability/MAL-2026-21943
+    image: ''
+    sources:
+    - osv.dev
+    - GitHub
+    labels:
+    - pypi
+    - malicious-package
+    - Software Supply Chain
+    rationale: 'Material follow-up to the already-published pyhrev101 advisory: OSV spells out the build-backend
+      hook mechanism and adds a companion malicious package, pyhrev102, on the same pattern.'
+    is_update: true
+    supersedes: 0610330ecc17
+    what_changed: Adds the install-time execution mechanism (pyproject.toml sets build-backend = 'hook'
+      with backend-path = '.', so pip imports and runs hook.py during wheel builds) and flags a second
+      package, pyhrev102 (MAL-2026-21943), using the same pattern; the earlier story covered only pyhrev101's
+      OSV flag.
+    cluster: 0610330ecc17
+    cluster_key: alongside-flags-hook-osv-packages-pip-pyhrev101-pyhrev102-pypi-run-that-via
+    coverage:
+    - title: OSV - Open Source Vulnerabilities
+      url: https://osv.dev/vulnerability/MAL-2026-21943
+      source: osv.dev
+      published: '2026-12-19T07:03:57.793042+00:00'
+    - title: malicious-packages/osv/malicious/pypi/pyhrev101/MAL-2026-21933.json at main · ossf/malicious-packages
+      url: https://github.com/ossf/malicious-packages/blob/main/osv/malicious/pypi/pyhrev101/MAL-2026-21933.json
+      source: GitHub
+      published: '2026-12-19T07:03:57.793042+00:00'
+    published: '2026-12-19T07:03:57.793042+00:00'
+  - id: 226399b43b51
+    rank: 3
+    title: Eight malicious PyPI packages stayed clean on isolated scans until a shared dependency loaded
+      (DevGating)
+    summary: Since late September 2026, eight PyPI packages — including mailreader, confext, webreader
+      and basic-crypt — have shipped as ordinary-looking developer utilities that pass a single-package
+      scan and only activate when a common library is loaded, Island researchers found. The packages come
+      in pairs and deliberately avoid the names of popular projects, so typosquat detection does not flag
+      them. Developers and security teams should search lockfiles, wheels and virtual environments for
+      these package names, remove them, and treat any host where they were installed as potentially compromised.
+    url: https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvYASMvPp_e1V3PITW5jywYKfOuHv-86x6CPMTcSHI2Ok_9O-2wgt3qFwEQ2Ac6fSmFjozrpyPo5azBWuoxlLQHka6K1PyaTl4CQ5i7III-tNCXGo3AqfkfzG42PGR1boVjG8ci8i8ObzJAVLPtbMr-cdxsXHpmO_k8mOG7Rl4S12mTS4Dm07qrz3PgAA/s1700-nu-rw-lo-l85-e365/pablo-bleck-article.png
+    sources:
+    - The Hacker News
+    labels:
+    - malicious-package
+    - pypi
+    - Software Supply Chain
+    rationale: Newly documented malicious PyPI campaign with named packages and a delivery trick (payload
+      deferred until a shared dependency loads) that defeats naive scanning; concrete names to hunt for.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 226399b43b51
+    cluster_key: clean-dependency-eight-isolated-loaded-malicious-packages-pypi-scans-shared-stayed-until
+    coverage:
+    - title: Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Loaded
+      url: https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html
+      source: The Hacker News
+      published: '2026-12-18T07:03:55.660317+00:00'
+    published: '2026-12-18T07:03:55.660317+00:00'
+    is_carryover: true
+  threats:
+  - id: 7aa0c55e856b
+    rank: 1
+    title: Polish energy giants hit by cyberattacks disrupting gas station sales
+    summary: Two major Polish energy firms, Orlen and Tauron, reported disruptive cyberattacks. Orlen,
+      which operates thousands of gas stations across Europe, said operations were affected; Tauron said
+      it is investigating a possible data breach. The incidents add to warnings that attacks on critical
+      infrastructure targets like Poland's will grow more common, and defenders should watch for payment-system
+      and data-compromise impacts.
+    url: https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/18/energy.jpg
+    sources:
+    - BleepingComputer
+    - Dark Reading
+    - The Record
+    labels:
+    - critical infrastructure
+    - cyberattack
+    rationale: Active, disruptive attack on critical infrastructure energy companies with concrete operational
+      impact; multiple outlets confirm the same Orlen/Tauron event.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7aa0c55e856b
+    cluster_key: cyberattacks-disrupting-energy-gas-giants-hit-polish-sales-station
+    coverage:
+    - title: Polish energy giants hit by cyberattacks disrupting gas station sales
+      url: https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales
+      source: BleepingComputer
+      published: '2026-12-18T20:12:09+00:00'
+    - title: Hackers Hit 2 Polish Energy Companies, Cause Disruption
+      url: https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption
+      source: Dark Reading
+      published: '2026-12-18T21:36:22+00:00'
+    - title: Polish energy giants report cyberattacks, warn of service disruptions, possible data theft
+      url: https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions
+      source: The Record
+      published: '2026-12-18T15:21:00+00:00'
+    published: '2026-12-18T20:12:09+00:00'
+  - id: 8e0becb18ba1
+    rank: 2
+    title: The Com's identity-centric extortion operations use cloud-enabled lateral movement
+    summary: Unit 42 details how Com-affiliated attackers hijack enterprise identities to move laterally
+      through cloud environments and drive extortion. The analysis covers the group's identity-centric
+      tradecraft against enterprises and provides detection guidance for spotting the cloud lateral-movement
+      activity defenders should monitor.
+    url: https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement
+    image: https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Cloud_cybersecurity_research_Overview_1920x900-4.jpg
+    sources:
+    - Palo Alto Unit 42
+    labels:
+    - Post-Exploitation
+    - cloud security
+    - Threat Intel
+    rationale: Threat researcher reporting on an active extortion group's real-world technique (identity
+      hijacking and cloud lateral movement) with defender-relevant detection guidance.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8e0becb18ba1
+    cluster_key: centric-cloud-com-enabled-extortion-identity-lateral-movement-operations-the-use
+    coverage:
+    - title: The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement
+      url: https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement
+      source: Palo Alto Unit 42
+      published: '2026-12-18T15:00:21+00:00'
+    published: '2026-12-18T15:00:21+00:00'
+  - id: c9925e6228f5
+    rank: 3
+    title: FBI warns of fake 'CITA Lab' company operating as North Korean front for blockchain attacks
+    summary: The FBI said North Korean hacking group TraderTraitor has operated a fake company called
+      CITA Lab since July to lure crypto-sector targets into fraudulent employment interviews and 'code
+      review tests' that surreptitiously install malware on victims' computers. The alert gives developers
+      a concrete lure to watch for in recruiting and code-review outreach.
+    url: https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front
+    image: http://cms.therecord.media/uploads/david_trinks_Vvh_9ooe_EZ_0_unsplash_b2cf67bd03.jpg
+    sources:
+    - The Record
+    - Infosecurity Magazine
+    labels:
+    - North Korea
+    - espionage
+    rationale: Officially attributed nation-state operation (TraderTraitor) with a specific, actionable
+      attack technique targeting the crypto industry.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c9925e6228f5
+    cluster_key: blockchain-cita-company-fake-fbi-for-front-korean-lab-north-operating-warns
+    coverage:
+    - title: FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks
+      url: https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front
+      source: The Record
+      published: '2026-12-18T14:20:00+00:00'
+    - title: 'North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI'
+      url: https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto
+      source: Infosecurity Magazine
+      published: '2026-12-18T12:05:00+00:00'
+    published: '2026-12-18T14:20:00+00:00'
+  - id: 4168ddca7162
+    rank: 4
+    title: New Rust-based SUOMIRAT backdoor with worming capabilities deployed via ClickFix attacks
+    summary: Elastic Security Labs documented SUOMIRAT, a new Rust-based backdoor delivered through ClickFix
+      social-engineering lures on compromised WordPress sites via the KongTuke traffic distribution system.
+      It arrives as a malicious loader DLL that decrypts, decompresses and manually maps an embedded Rust
+      agent into memory, and the backdoor has worming capabilities.
+    url: https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - ClickFix
+    - Windows Malware
+    - malware
+    rationale: New malware family with in-the-wild delivery chain (ClickFix + KongTuke TDS) and worming
+      behavior, backed by threat-researcher analysis.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4168ddca7162
+    cluster_key: attacks-backdoor-based-capabilities-clickfix-deployed-new-rust-suomirat-via-with-worming
+    coverage:
+    - title: New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
+      url: https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+      source: The Hacker News
+      published: '2026-12-18T17:45:31+00:00'
+    published: '2026-12-18T17:45:31+00:00'
+  - id: fd221507ad05
+    rank: 5
+    title: Self-spreading XRed malware targets industrial networks, raising critical infrastructure risk
+    summary: Kaspersky reports a rise in detections of XRed, a Windows backdoor with virus- and worm-like
+      self-spreading behavior that drove increased malware detections on industrial computers in East
+      Asia, mainly in mainland China. Active spread was observed in electric power and in ICS engineering
+      and integration companies, raising the risk that one infected file reaches multiple workstations.
+    url: https://cybersecuritynews.com/self-spreading-xred-malware
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Self-Spreading-XRed-Malware-Targets-Industrial-Networks-Raising-Risks-for-Critical-Infrastructure.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - malware
+    - critical infrastructure
+    rationale: Active self-spreading malware family hitting industrial/ICS environments, with threat-researcher
+      telemetry and clear defender relevance.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fd221507ad05
+    cluster_key: critical-industrial-infrastructure-malware-networks-raising-risk-self-spreading-targets-xred
+    coverage:
+    - title: Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure
+      url: https://cybersecuritynews.com/self-spreading-xred-malware
+      source: Cybersecurity News
+      published: '2026-12-18T14:57:05+00:00'
+    published: '2026-12-18T14:57:05+00:00'
+  - id: 1187c8eb079c
+    rank: 6
+    title: New Rekoobe variant seen in the wild as Linux backdoor
+    summary: Kaspersky GERT spotted a new variant of Rekoobe, a Linux backdoor derived from the open-source
+      Tiny SHell, during an incident response engagement. The ELF artifact waits for an attacker to connect
+      on a port set in its static configuration, giving a shell and file upload/download access, so Linux
+      admins should hunt for the artifact and unexpected listening ports.
+    url: https://securelist.com/new-rekoobe-variant-linux-backdoor/122374
+    image: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/18070803/rekoobe-featured-image.jpg
+    sources:
+    - Securelist
+    labels:
+    - Linux
+    - malware
+    rationale: New in-the-wild Linux malware variant identified by incident responders, with technical
+      detail and huntable indicators.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1187c8eb079c
+    cluster_key: backdoor-linux-new-rekoobe-seen-the-variant-wild
+    coverage:
+    - title: A new Rekoobe variant seen in the wild
+      url: https://securelist.com/new-rekoobe-variant-linux-backdoor/122374
+      source: Securelist
+      published: '2026-12-18T08:00:20+00:00'
+    published: '2026-12-18T08:00:20+00:00'
+  vulnerabilities:
+  - id: f6a83baeb4c8
+    rank: 1
+    title: SonicWall warns of critical SMA1000 auth-bypass flaw (CVE-2026-152654) targeted in attacks
+    summary: SonicWall has released fixes for CVE-2026-152654 (CVSS 9.8), an authentication-bypass flaw
+      in the management REST API of SMA 1000 Series appliances. The company says it has observed suspected
+      exploitation attempts in the wild; an unauthenticated attacker could read the appliance's configuration
+      and take over the underlying operating system. Patch SMA 1000 appliances immediately and check for
+      signs of compromise.
+    url: https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png
+    sources:
+    - The Hacker News
+    - BleepingComputer
+    - SecurityWeek
+    labels:
+    - authentication bypass
+    - active exploitation
+    - vulnerability
+    rationale: Critical authentication bypass in a widely deployed enterprise edge appliance, with suspected
+      in-the-wild exploitation and a patch available.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f6a83baeb4c8
+    cluster_key: 152654-2026-attacks-auth-bypass-critical-cve-flaw-sma1000-sonicwall-targeted-warns
+    coverage:
+    - title: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
+      url: https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+      source: The Hacker News
+      published: '2026-12-18T05:21:26+00:00'
+    - title: SonicWall warns of critical SMA1000 flaw targeted in attacks
+      url: https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks
+      source: BleepingComputer
+      published: '2026-12-18T09:16:32+00:00'
+    - title: SonicWall Fixes SMA 1000 Flaw After Suspected Attacks
+      url: https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks
+      source: SecurityWeek
+      published: '2026-12-18T09:06:31+00:00'
+    published: '2026-12-18T05:21:26+00:00'
+  - id: ca63d87d795a
+    rank: 2
+    title: Mitel confirms eight MiCollab/MiVoice flaws exploited; CISA adds them to KEV with Dec. 21 deadline
+    summary: Mitel confirmed that attackers are exploiting eight vulnerabilities in MiCollab and MiVoice
+      Business Solution Virtual Instance (MiVB SVI), including critical remote code execution bugs such
+      as CVE-2026-146888 (CVSS 9.0), CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146857,
+      CVE-2026-155111, CVE-2026-155112 and CVE-2026-155117. CISA added the flaws to its Known Exploited
+      Vulnerabilities catalog. A revised hardening script is available, but fix or isolate internet-facing
+      systems now.
+    url: https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg
+    sources:
+    - The Hacker News
+    - CISA
+    - CISA KEV
+    - SecurityWeek
+    labels:
+    - Mitel
+    - RCE
+    - vulnerability
+    - active exploitation
+    rationale: Confirmed exploitation and CISA KEV listing of eight flaws in widely deployed Mitel collaboration
+      systems, with an imminent federal deadline.
+    is_update: true
+    supersedes: 3f1977daf208
+    what_changed: Mitel named the eight specific CVEs now confirmed as exploited (including CVE-2026-146888,
+      CVE-2026-146859, CVE-2026-146868, CVE-2026-146879, CVE-2026-146857, CVE-2026-155111, CVE-2026-155112,
+      CVE-2026-155117) and CISA added them to the KEV catalog; the earlier story reported active exploitation
+      and a hardening script without the full CVE list.
+    cluster: 3f1977daf208
+    cluster_key: adds-cisa-confirms-eight-exploited-flaws-kev-micollab-mitel-mivoice-them-with
+    coverage:
+    - title: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs
+      url: https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+      source: The Hacker News
+      published: '2026-12-18T17:44:35+00:00'
+    - title: CISA Adds 10 Known Exploited Vulnerabilities to Catalog
+      url: https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
+      source: CISA
+      published: '2026-12-18T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-146888 to Known Exploited Vulnerabilities: Mitel MiCollab OS Command
+        Injection Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-146888
+      source: CISA KEV
+      published: '2026-12-18T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-146879 to Known Exploited Vulnerabilities: Mitel MiCollab Use of Hard-coded
+        Credentials Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-146879
+      source: CISA KEV
+      published: '2026-12-18T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-146868 to Known Exploited Vulnerabilities: Mitel MiCollab and MiVoice
+        Unrestricted Upload of File with Dangerous Type Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-146868
+      source: CISA KEV
+      published: '2026-12-18T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-146859 to Known Exploited Vulnerabilities: Mitel MiCollab OS Command
+        Injection Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-146859
+      source: CISA KEV
+      published: '2026-12-18T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-146857 to Known Exploited Vulnerabilities: Mitel MiCollab SQL Injection
+        Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-146857
+      source: CISA KEV
+      published: '2026-12-18T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-155117 to Known Exploited Vulnerabilities: Mitel MiCollab Untrusted Search
+        Path Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-155117
+      source: CISA KEV
+      published: '2026-12-18T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-155111 to Known Exploited Vulnerabilities: Mitel MiCollab Initialization
+        of a Resource with an Insecure Default Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-155111
+      source: CISA KEV
+      published: '2026-12-18T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-155112 to Known Exploited Vulnerabilities: Mitel MiCollab OS Command
+        Injection Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-155112
+      source: CISA KEV
+      published: '2026-12-18T12:00:00+00:00'
+    - title: Second Anthropic-Found Drupal Flaw Comes Under Attack
+      url: https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack
+      source: SecurityWeek
+      published: '2026-12-18T11:04:15+00:00'
+    - title: CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal
+      url: https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
+      source: The Hacker News
+      published: '2026-12-18T08:56:08+00:00'
+    - title: Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts
+      url: https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html
+      source: The Hacker News
+      published: '2026-12-18T05:18:19+00:00'
+    published: '2026-12-18T17:44:35+00:00'
+  - id: 02e28aa3294e
+    rank: 3
+    title: Apache Traffic Server patches 39 flaws, including two CVSS 10.0 issues
+    summary: The Apache Software Foundation fixed 39 security flaws in Apache Traffic Server, the open-source
+      caching proxy that fronts websites and CDNs. Two of the most serious allow attackers to slip hidden
+      requests past the proxy, and a third lets it skip IP-based access rules in some 10.2.x configurations.
+      Fixed in versions 9.2.17 and 10.2.2; upgrade to close the exposure.
+    url: https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - vulnerability
+    - security update
+    - open source
+    rationale: Large batch of critical flaws, including max-severity issues, in widely deployed open-source
+      proxy infrastructure; patches released with no reported exploitation.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 02e28aa3294e
+    cluster_key: apache-cvss-flaws-including-issues-patches-server-traffic-two
+    coverage:
+    - title: Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0
+      url: https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
+      source: The Hacker News
+      published: '2026-12-18T11:13:35+00:00'
+    published: '2026-12-18T11:13:35+00:00'
+  - id: 09979529e44f
+    rank: 4
+    title: 1Password browser extension side-channel can leak vault data to any website
+    summary: A vulnerability in the 1Password browser extension, in its default configuration, could leak
+      email addresses, users' names and credit card data to any website a user visits while the password
+      vault is unlocked. 1Password users should update the extension and avoid keeping the vault unlocked
+      while browsing untrusted or sensitive sites.
+    url: https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/18/1password.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - vulnerability
+    - Browser Security
+    rationale: Side-channel flaw in a widely installed password-manager browser extension exposing sensitive
+      vault data; lower severity since no active exploitation is reported.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 09979529e44f
+    cluster_key: 1password-any-browser-can-channel-data-extension-leak-side-vault-website
+    coverage:
+    - title: Side-channel attack could leak 1Password vault data to any site
+      url: https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site
+      source: BleepingComputer
+      published: '2026-12-18T19:54:51+00:00'
+    published: '2026-12-18T19:54:51+00:00'
