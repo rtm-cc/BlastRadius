@@ -1,0 +1,969 @@
+date: '2026-12-20'
+updated_at: '2026-12-20T07:07:53+00:00'
+topics:
+  ai_security:
+  - id: 7ef3e58853b4
+    rank: 1
+    title: 'ServiceNow CVE-2026-138442: analysis flags conflicting signals on claimed exploitation'
+    summary: New analysis of the ServiceNow AI Platform sandbox-escape flaw CVE-2026-138442 notes that
+      the reported in-the-wild exploitation rests on a vendor claim, with conflicting signals from the
+      security community. It does not dispute the critical sandbox escape (CVSS 9.3) itself, but adds
+      context on how firm the exploitation evidence actually is.
+    url: https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVFwVnRZMnFZRjZ3UzdsNWFWd01zU2RlRmR5amE3UVFZeldTUFBjMnY2N3ZtUFBSc0VibzN2WWhzREwtczlOQ21ydy1FV0pUNldYOUpLXzdZY21EZjZRaWZuRVNTQnZIcTZ3SmNTb19TZzhGZkJDZ0kxeXJWVFFxSEpmaEF3aXVnYzMwaTdUNzNpMWE2RTFiT3lidzRkRnQzZG55eFc2eXpucXBX
+    image: ''
+    sources:
+    - Cloud Security Alliance
+    labels:
+    - vulnerability
+    - AI
+    rationale: Follow-up that materially updates the exploitation status question on the already-published
+      ServiceNow AI Platform flaw.
+    is_update: true
+    supersedes: 879a5e266e63
+    what_changed: New analysis reports vendor-reported exploitation with conflicting signals from the
+      community, questioning the strength of the evidence behind the in-the-wild exploitation claim.
+    cluster: 879a5e266e63
+    cluster_key: 138442-2026-analysis-claimed-conflicting-cve-exploitation-flags-servicenow-signals
+    coverage:
+    - title: 'ServiceNow CVE-2026-138442: Vendor-Reported Exploitation, Conflicting Signals'
+      url: https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVFwVnRZMnFZRjZ3UzdsNWFWd01zU2RlRmR5amE3UVFZeldTUFBjMnY2N3ZtUFBSc0VibzN2WWhzREwtczlOQ21ydy1FV0pUNldYOUpLXzdZY21EZjZRaWZuRVNTQnZIcTZ3SmNTb19TZzhGZkJDZ0kxeXJWVFFxSEpmaEF3aXVnYzMwaTdUNzNpMWE2RTFiT3lidzRkRnQzZG55eFc2eXpucXBX
+      source: Cloud Security Alliance
+      published: '2026-12-19T19:48:52+00:00'
+    published: '2026-12-19T19:48:52+00:00'
+  - id: 329fc9ce27d8
+    rank: 2
+    title: Benchmark pits 22 LLMs against 108 vulnerabilities in AI pentesting test
+    summary: A new AI pentesting benchmark tested 22 large language models against 108 vulnerabilities
+      to measure how well autonomous offensive tooling finds and exploits real flaws. The results give
+      a side-by-side comparison of model performance on vulnerability discovery tasks, a practical reference
+      for evaluating AI agents used in security testing.
+    url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ERjNPdWlfRVM1Xzk0dS1YSThsazVVVFh4M0xHZWFmaVowUTVXX0F1T1B1Y3JrNWdNbWxQY0dZNUNyTWRxUmFldWVVU0k
+    image: ''
+    sources:
+    - AIMultiple
+    - Howl.link
+    labels:
+    - AI security research
+    - vulnerability research
+    - Pentesting
+    - AI
+    rationale: Demonstrated AI security research comparing LLM performance on real offensive tasks, which
+      fits the topic's research criterion.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 329fc9ce27d8
+    cluster_key: 108-against-benchmark-llms-pentesting-pits-test-vulnerabilities
+    coverage:
+    - title: 'AI Pentesting Benchmark: 22 LLMs Hunt 108 Vulnerabilities'
+      url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ERjNPdWlfRVM1Xzk0dS1YSThsazVVVFh4M0xHZWFmaVowUTVXX0F1T1B1Y3JrNWdNbWxQY0dZNUNyTWRxUmFldWVVU0k
+      source: AIMultiple
+      published: '2026-12-19T11:00:48+00:00'
+    - title: 'Agentic Bug Bounty Era: Autonomous AI Workflows Reshape Vulnerability Discovery and AI Security
+        + Video'
+      url: https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hdDlkV2FWeXVrRG1PcVBfNHBpb21mRmdPbHV0NlpQVU1LcFduUWdRMExPYXgycDZYTGNR
+      source: Howl.link
+      published: '2026-12-19T21:07:19+00:00'
+    published: '2026-12-19T11:00:48+00:00'
+  - id: 130b882c662d
+    rank: 3
+    title: Critical LiteLLM proxy flaws let any valid key holder take over the AI gateway and steal provider
+      API keys
+    summary: The LiteLLM maintainers published five security advisories for the open-source AI gateway
+      that sits between applications and model providers. The flaws could let a caller holding any valid
+      key take full administrative control of the proxy and read the secrets it stores, including AI provider
+      API keys and its master key. Because LiteLLM centralizes credentials for many model backends, compromised
+      gateways would expose those keys to theft.
+    url: https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg
+    sources:
+    - The Hacker News
+    - aii.news
+    - CyberSecureToday
+    - Cybersecurity News
+    labels:
+    - AI security
+    - Critical Vulnerability
+    - Credential Theft
+    rationale: Vulnerabilities in an AI gateway product that demonstrate admin takeover and theft of model
+      provider keys; concrete and reproducible, within the AI systems scope.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 130b882c662d
+    cluster_key: any-critical-flaws-holder-key-let-litellm-over-proxy-take-the-valid
+    coverage:
+    - title: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+      url: https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+      source: The Hacker News
+      published: '2026-12-18T12:02:23+00:00'
+    - title: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+      url: https://news.google.com/rss/articles/CBMif0FVX3lxTE4yclN6ckx0OXNQeTRCM2NxM0hOcThVLTBXWkhjYU1ZNHotQmdtVDYxNF9Qa2xJQ0NRUkNWYzByRnd1c1NZNjRUNkxFRXRUdmxJemxWSUluUElkc0lRSmxKMW1NMi1wMko0QVhrYjNOTFQ2T0NHaDFVajJJQmFmT1E
+      source: The Hacker News
+      published: '2026-12-18T12:02:00+00:00'
+    - title: Critical LiteLLM flaws let any key holder take over the AI gateway and steal provider API
+        keys
+      url: https://aii.news/story/2562/critical-litellm-flaws-let-any-key-holder-take-over-the-ai-gateway-and-steal-pro
+      source: aii.news
+      published: '2026-12-18T15:06:25.645000+00:00'
+    - title: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+      url: https://cybersecuretoday.com/article/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft
+      source: CyberSecureToday
+      published: '2026-12-18T20:00:00+05:30'
+    - title: Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials
+      url: https://cybersecuritynews.com/ai-gateways
+      source: Cybersecurity News
+      published: '2026-12-18T14:57:25+00:00'
+    published: '2026-12-18T12:02:23+00:00'
+    is_carryover: true
+  breaches:
+  - id: 37746cbfa92b
+    rank: 1
+    title: Konami breach impacts up to 2.24 million accounts dating back to 2003
+    summary: Japanese gaming giant Konami disclosed that hackers accessed systems storing account data
+      for its Konami Style online store, with records dating back to 2003. Up to 2.24 million accounts
+      may be affected; account holders should reset passwords and watch for phishing or credential-stuffing
+      attempts against the leaked data.
+    url: https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg
+    sources:
+    - BleepingComputer
+    - DataBreaches.net
+    labels:
+    - data breach
+    - Japan
+    rationale: Confirmed disclosure at a named organization with a very large affected population and
+      decades-old account data, the most significant breach in this candidate pool.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 37746cbfa92b
+    cluster_key: 2003-accounts-back-breach-dating-impacts-konami-million
+    coverage:
+    - title: Konami breach impacts up to 2.24 million accounts dating back to 2003
+      url: https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003
+      source: BleepingComputer
+      published: '2026-12-19T15:17:34+00:00'
+    - title: Deloitte data breach exposed info of nearly 390,000 employees
+      url: https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees
+      source: DataBreaches.net
+      published: '2026-12-19T13:11:13+00:00'
+    - title: About 350,000 Albertans may be affected by cyberattack, province says
+      url: https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says
+      source: DataBreaches.net
+      published: '2026-12-19T20:38:37+00:00'
+    published: '2026-12-19T15:17:34+00:00'
+  - id: c4e3cca77176
+    rank: 2
+    title: Oxnard Union confirms data breach two weeks after cyberattack
+    summary: Oxnard Union High School District in California confirmed on December 18 that students' and
+      staff members' personal data was compromised in a cyberattack two weeks earlier. The confirmation
+      came after the district did not respond to attackers' demands and the threat actors contacted affected
+      people directly; students and staff should watch for fraudulent messages using their personal details.
+    url: https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - data breach
+    - education
+    rationale: Confirmed breach at a named school district affecting student and staff personal data,
+      with a direct-extortion element that matters to those notified.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c4e3cca77176
+    cluster_key: after-breach-confirms-cyberattack-data-oxnard-two-union-weeks
+    coverage:
+    - title: Oxnard Union confirms data breach two weeks after cyberattack
+      url: https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack
+      source: DataBreaches.net
+      published: '2026-12-19T16:15:43+00:00'
+    published: '2026-12-19T16:15:43+00:00'
+  - id: b7d29588db8b
+    rank: 3
+    title: Quest Diagnostics breach exposes health data of 2.45 million patients
+    summary: Clinical laboratory giant Quest Diagnostics has confirmed that a data breach it first disclosed
+      in October exposed the personal and medical information of approximately 2.45 million people. Affected
+      patients should watch for phishing and medical-identity fraud; the company is notifying individuals.
+    url: https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients
+    image: https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg
+    sources:
+    - BleepingComputer
+    - The Record
+    - Cybersecurity News
+    - SecurityWeek
+    - Help Net Security
+    - Malwarebytes
+    labels:
+    - data breach
+    - Breach Notice
+    rationale: New confirmed breach at a named healthcare diagnostics provider affecting 2.45 million
+      people with sensitive medical data.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b7d29588db8b
+    cluster_key: breach-data-diagnostics-exposes-health-million-patients-quest
+    coverage:
+    - title: Quest Diagnostics breach exposes health data of 2.45 million patients
+      url: https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients
+      source: BleepingComputer
+      published: '2026-12-18T22:41:27+00:00'
+    - title: British tax agency was hacked and never told 8.5 million people their data was stolen
+      url: https://therecord.media/british-tax-agency-hacked-and-never-told-victims
+      source: The Record
+      published: '2026-12-18T15:22:00+00:00'
+    - title: Deloitte data breach exposed info of nearly 390,000 employees
+      url: https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees
+      source: BleepingComputer
+      published: '2026-12-18T10:20:40+00:00'
+    - title: Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People
+      url: https://cybersecuritynews.com/deloitte-payroll-data-breach
+      source: Cybersecurity News
+      published: '2026-12-18T14:01:53+00:00'
+    - title: 'In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft'
+      url: https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft
+      source: SecurityWeek
+      published: '2026-12-18T14:36:17+00:00'
+    - title: Booking.com discloses second breach this year, customers’ ID verification data exposed
+      url: https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach
+      source: Help Net Security
+      published: '2026-12-18T09:46:05+00:00'
+    - title: Booking.com data breach puts customers’ passports and IDs at risk
+      url: https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk
+      source: Malwarebytes
+      published: '2026-12-18T15:02:26+00:00'
+    published: '2026-12-18T22:41:27+00:00'
+    is_carryover: true
+  fraud_phishing:
+  - id: 4eb3884ed0db
+    rank: 1
+    title: 'Zimperium: 471 new fake DHL domains in 25 days as parcel smishing goes mobile-first'
+    summary: Zimperium counted 471 newly registered DHL lookalike domains in just 25 days, all tied to
+      parcel-delivery smishing that the firm says has shifted to a mobile-first approach. The lure is
+      the now-familiar delivery text — a message that appears to come from DHL about a parcel — steering
+      recipients to a fake DHL page hosted on one of those domains. The report underscores how fast scammers
+      rotate domains so successive waves of parcel texts keep landing, often aimed at phone users rather
+      than email inboxes.
+    url: https://absolutegadget.com/2026/12/19/zimperium-dhl-smishing-471-domains/36460
+    image: ''
+    sources:
+    - absolutegadget.com
+    labels:
+    - Smishing
+    - SMS Phishing
+    - Impersonation
+    rationale: A high-reach, concrete smishing campaign with volume data (471 fake DHL domains in 25 days);
+      directly describes a lure millions of parcel recipients could receive. Distinct from the earlier
+      FedEx (Cayman) and DPD Lietuva smishing items already published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4eb3884ed0db
+    cluster_key: 471-days-dhl-domains-fake-first-goes-mobile-new-parcel-smishing-zimperium
+    coverage:
+    - title: One moment, please...
+      url: https://absolutegadget.com/2026/12/19/zimperium-dhl-smishing-471-domains/36460
+      source: absolutegadget.com
+      published: '2026-12-20T07:04:21.461180+00:00'
+    published: '2026-12-20T07:04:21.461180+00:00'
+  - id: 9a80b338603b
+    rank: 2
+    title: LastPass disrupts LimoLane phishing campaign targeting its customers
+    summary: LastPass's Threat Intelligence, Mitigation and Escalation (TIME) team says it spotted, traced
+      and shut down a phishing campaign it tracks as LimoLane that was aimed at LastPass customers. The
+      vendor write-up, published 18 December, alerts customers to the active campaign and walks through
+      how the team detected the activity, followed it and took the operation down before warning users.
+      Because the target is a password manager's customer base, any unexpected LastPass-branded message
+      asking users to sign in or act on their account deserves scrutiny.
+    url: https://blog.lastpass.com/posts/limolane-phishing-campaign
+    image: https://blog.lastpass.com/_next/image?url=https%3A%2F%2Fwww.lastpass.com%2F-%2Fmedia%2Fde13d9222e5e4130ad91f57226a2c6d1.png&w=1200&q=75
+    sources:
+    - blog.lastpass.com
+    labels:
+    - phishing
+    - Credential Theft
+    rationale: Vendor-confirmed phishing campaign aimed at a password manager's customers, with a concrete
+      disruption and customer alert. No overlap with the already-published banking, WhatsApp or holiday-themed
+      phishing items.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9a80b338603b
+    cluster_key: campaign-customers-disrupts-its-lastpass-limolane-phishing-targeting
+    coverage:
+    - title: LastPass disrupts LimoLane phishing campaign targeting customers - The LastPass Blog
+      url: https://blog.lastpass.com/posts/limolane-phishing-campaign
+      source: blog.lastpass.com
+      published: '2026-12-20T07:04:21.461180+00:00'
+    published: '2026-12-20T07:04:21.461180+00:00'
+  - id: 11f78542825e
+    rank: 3
+    title: 'Dark Web Watch: new wave of UK brand phishing domains'
+    summary: CyberAware UK's Dark Web Watch edition for 20 December flags a fresh wave of phishing domains
+      impersonating UK brands. The post, written by founder and security researcher Ibby Ahmed and marked
+      as human-verified by the site, tracks the domain infrastructure behind brand-impersonation phishing
+      — the fake login pages and links that UK consumers are directed to — rather than a single email
+      campaign. An edition dated 19 December carries the same wave, and both are listed as coverage for
+      this story.
+    url: https://cyberawareuk.co.uk/dark-web-watch-2026-12-20
+    image: https://cyberawareuk.co.uk/img/ibby-logo.jpg
+    sources:
+    - CyberAware UK
+    labels:
+    - phishing
+    - Impersonation
+    - UK
+    rationale: Brand-impersonation phishing domains aimed at UK consumers; the two daily Dark Web Watch
+      posts (19 and 20 December) carry the same headline and event and were collapsed into one card. Lower
+      ranked because the available excerpt carries limited campaign detail.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 11f78542825e
+    cluster_key: brand-dark-domains-new-phishing-watch-wave-web
+    coverage:
+    - title: 'Dark Web Watch: New Wave of UK Brand Phishing Domains (20 December 2026)'
+      url: https://cyberawareuk.co.uk/dark-web-watch-2026-12-20
+      source: CyberAware UK
+      published: '2026-12-20T07:04:21.461180+00:00'
+    - title: 'Dark Web Watch: New Wave of UK Brand Phishing Domains (19 December 2026)'
+      url: https://cyberawareuk.co.uk/dark-web-watch-2026-12-19
+      source: CyberAware UK
+      published: '2026-12-20T07:04:21.461180+00:00'
+    published: '2026-12-20T07:04:21.461180+00:00'
+  policy:
+  - id: 8f62a7bf68c3
+    rank: 1
+    title: Border-control travel data exposures spark multi-country investigations — but travelers still
+      not notified
+    summary: After WIRED revealed widespread exposures of border-control travel data, multiple countries
+      have opened investigations into the flaws, yet affected individuals have not been told about the
+      possible privacy risks. The fallout extends past the celebrities initially reported and puts pressure
+      on regulators and border agencies over their notification and data-protection obligations.
+    url: https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout
+    image: https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg
+    sources:
+    - WIRED Security
+    labels:
+    - Privacy
+    - data protection
+    - investigation
+    rationale: The only candidate in this topic that reports a policy and enforcement development — multiple
+      national investigations into border-control travel-data exposures and the related data-protection
+      fallout. Other candidates are vulnerability, breach, malware or aggregator-page items, and the SecurityWeek
+      piece on Artem Revenskii's sentencing repeats the already-published 2026-12-18 sentencing story
+      with no new information.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8f62a7bf68c3
+    cluster_key: border-but-control-country-data-exposures-investigations-multi-spark-still-travel-travelers
+    coverage:
+    - title: Celebrities Aren’t the Worst Part of the Border Control Data Exposures
+      url: https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout
+      source: WIRED Security
+      published: '2026-12-19T13:00:00+00:00'
+    published: '2026-12-19T13:00:00+00:00'
+  - id: fd3dae0009e5
+    rank: 2
+    title: New Zealand issues first-ever cyberattack household warning, advising three days of supplies
+    summary: New Zealand's National Emergency Management Agency issued the country's first dedicated household
+      advisory on cyber disruption, asking residents to keep at least three days of food, drinking water
+      and other essentials ready for cyberattacks or major technology outages that could interrupt banking,
+      shopping, communications and transport with little warning. The 'Get Ready' guidance, published
+      December 14, is a preparedness advisory rather than a warning of an imminent attack, and it sets
+      a precedent for national civil-defence-style cyber guidance.
+    url: https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/New-Zealand-Issues-First-Ever-Cyberattack-Warning-Urging-Households-to-Stockpile-Three-Days-of-Essentials.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - policy
+    - government
+    - advisory
+    rationale: First national government cyber-disruption advisory for households, a precedent-setting
+      public guidance action.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fd3dae0009e5
+    cluster_key: advising-cyberattack-days-ever-first-household-issues-new-supplies-three-warning-zealand
+    coverage:
+    - title: New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days
+        of Essentials
+      url: https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning
+      source: Cybersecurity News
+      published: '2026-12-19T02:40:45+00:00'
+    published: '2026-12-19T02:40:45+00:00'
+    is_carryover: true
+  - id: fe718ad06c0f
+    rank: 3
+    title: Italy passes social media ban for young teens, joining wave of national restrictions
+    summary: Italy passed legislation restricting social media use for children aged 13 and younger, joining
+      Turkey, Australia, Indonesia and Malaysia in enacting age-based access bans. The measure creates
+      new compliance obligations for platforms serving Italian users and adds Italy to the growing group
+      of countries legislating youth social-media restrictions.
+    url: https://therecord.media/italy-social-media-ban-children
+    image: http://cms.therecord.media/uploads/Montecitorio_from_above_01_a74428dd13.jpg
+    sources:
+    - The Record
+    labels:
+    - policy
+    - Child Safety
+    - government
+    rationale: New law with compliance obligations for platforms; fits the regulation and precedent criteria.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fe718ad06c0f
+    cluster_key: ban-for-italy-joining-media-national-passes-restrictions-social-teens-wave-young
+    coverage:
+    - title: Italy passes social media bill for young teens, joining wave of countries banning access
+      url: https://therecord.media/italy-social-media-ban-children
+      source: The Record
+      published: '2026-12-18T18:32:00+00:00'
+    published: '2026-12-18T18:32:00+00:00'
+    is_carryover: true
+  security_tools:
+  - id: d60acd683d08
+    rank: 1
+    title: 'ecapture v2.12.2: eBPF SSL/TLS plaintext capture without a MITM proxy'
+    summary: eCapture v2.12.2 is a new release of the open-source eBPF tool that captures SSL/TLS plaintext
+      traffic on Linux and Android (x86_64, arm64 and loong64) without installing a custom CA or running
+      a man-in-the-middle proxy. It gives defenders and testers a lightweight way to inspect encrypted
+      application traffic on hosts and Android devices where proxy interception is impractical, and the
+      code is available for inspection and deployment.
+    url: https://kitploit.com/en/posts/ecapture-ca13841c6cec1183
+    image: https://assets.kitploit.com/production/public/tools/6909/d8c1e57110e6b78645e08be93bca888b988d3c7ae7580e14f2e7c20b034cc21a.png
+    sources:
+    - KitPloit
+    labels:
+    - eBPF
+    - TLS
+    - traffic inspection
+    - security tools
+    rationale: Concrete, runnable open-source release of a well-known eBPF traffic-capture tool with no
+      MITM proxy requirement, directly usable by blue teams and mobile testers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d60acd683d08
+    cluster_key: capture-ebpf-ecapture-mitm-plaintext-proxy-ssl-tls-without
+    coverage:
+    - title: ecapture v2.12.2
+      url: https://kitploit.com/en/posts/ecapture-ca13841c6cec1183
+      source: KitPloit
+      published: '2026-12-19T21:41:02+00:00'
+    published: '2026-12-19T21:41:02+00:00'
+  - id: ee22a0240f3e
+    rank: 2
+    title: 'chisel v1.13.1: fast TCP/UDP tunnel over HTTP with SSH encryption'
+    summary: chisel v1.13.1 is the latest release of the open-source tunneling tool that carries TCP and
+      UDP traffic over HTTP inside an SSH-encrypted session. It supports reverse port forwarding, a SOCKS5
+      proxy and client authentication, making it a practical utility for pivoting and firewall traversal
+      during authorized engagements, and the source can be cloned and built today.
+    url: https://kitploit.com/en/posts/chisel-12ab42e388a67b29
+    image: https://assets.kitploit.com/production/public/tools/1084/74c89132ea4da011d475be4523889c4c86eba125c298c496e54ba10b9d4f35c0.png
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - red team
+    - open source
+    rationale: Tagged release of a widely used open-source tunneling and pivoting tool, immediately downloadable
+      for red-team and network-testing work.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ee22a0240f3e
+    cluster_key: chisel-encryption-fast-http-over-ssh-tcp-tunnel-udp-with
+    coverage:
+    - title: chisel v1.13.1
+      url: https://kitploit.com/en/posts/chisel-12ab42e388a67b29
+      source: KitPloit
+      published: '2026-12-20T01:41:37+00:00'
+    published: '2026-12-20T01:41:37+00:00'
+  - id: c573148c77f2
+    rank: 3
+    title: 'Chicane: open-source proxy that answers AI pentest agents with fake secrets'
+    summary: Chicane is a new open-source proxy from Manifold Security that intercepts requests from AI
+      penetration-testing agents and returns fabricated secrets and decoy responses instead of real credentials.
+      The project was published on GitHub and shown on Hacker News, giving defenders a deception layer
+      to waste the time of autonomous scanners and agents probing their systems while collecting evidence
+      of the activity.
+    url: https://github.com/manifold-security/chicane
+    image: https://opengraph.githubassets.com/cf4fdfc3f8f8cd2b8a758c5efa6718c78743f9b22653e32289851eb2694588da/manifold-security/chicane
+    sources:
+    - Show HN
+    labels:
+    - AI agents
+    - honeypot
+    - security tools
+    - AI security
+    rationale: Novel, runnable open-source defensive tool aimed squarely at autonomous AI attack agents,
+      with code available on GitHub.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c573148c77f2
+    cluster_key: agents-answers-chicane-fake-open-pentest-proxy-secrets-source-that-with
+    coverage:
+    - title: 'Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets'
+      url: https://github.com/manifold-security/chicane
+      source: Show HN
+      published: '2026-12-19T17:37:37+00:00'
+    published: '2026-12-19T17:37:37+00:00'
+  - id: da25152bc336
+    rank: 4
+    title: CybeDefend publishes 602 open-source security rules for Opengrep, validated on 394 CVEs
+    summary: CybeDefend released an open-source rule set of 602 security rules optimized for Opengrep
+      2.2 that track user input across functions and files. The project says each rule was tested against
+      394 public CVEs before and after the fix, and that the rules find 91% of the vulnerable cases in
+      the OWASP Benchmark for Java. It gives SAST and detection engineers a tested, cloneable rules package
+      to plug into an existing Opengrep deployment.
+    url: https://github.com/CybeDefend/cybedefend-scanners
+    image: https://opengraph.githubassets.com/403694bad6c109ba891028bb92f69ab92d8408c44c0fe47c3521fde210f3d8f8/CybeDefend/cybedefend-scanners
+    sources:
+    - Show HN
+    labels:
+    - security tools
+    - open source
+    - vulnerability research
+    - CI/CD
+    rationale: Usable open-source detection/SAST rule pack with documented CVE validation, directly applicable
+      to practitioners running Opengrep.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: da25152bc336
+    cluster_key: 394-602-cves-cybedefend-for-open-opengrep-publishes-rules-security-source-validated
+    coverage:
+    - title: 'Show HN: Open source security rules for Opengrep, tested on real CVEs'
+      url: https://github.com/CybeDefend/cybedefend-scanners
+      source: Show HN
+      published: '2026-12-19T14:44:49+00:00'
+    published: '2026-12-19T14:44:49+00:00'
+  - id: ba44dca331c6
+    rank: 5
+    title: 'NSAuditor AI Community: MIT-licensed network security scanner with 27 discovery plugins'
+    summary: NSAuditor AI Community is an open-source (MIT) network security scanner that ships 27 discovery
+      plugins and emits structured findings in SARIF and CSV formats, with optional MCP integration and
+      local or cloud AI analysis. The project states no telemetry is collected and scan data stays on
+      the machine, making it useful for teams that need an inspectable scanner or an MCP-exposed discovery
+      source for agent workflows.
+    url: https://github.com/nsasoft/nsauditor-ai
+    image: https://opengraph.githubassets.com/83f61680b29fac06f34c079b8546df1fae330f51551a6e4893d65a7a0a799c4f/nsasoft/nsauditor-ai
+    sources:
+    - GitHub
+    labels:
+    - security tools
+    - Scanner
+    - MCP
+    - open source
+    rationale: Concrete MIT-licensed repository a practitioner can clone and run, with SARIF output and
+      MCP support for integration into existing tooling.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ba44dca331c6
+    cluster_key: community-discovery-licensed-mit-network-nsauditor-plugins-scanner-security-with
+    coverage:
+    - title: 'GitHub - nsasoft/nsauditor-ai: NSAuditor AI Community — open-source network security scanner.
+        27 discovery plugins, structured findings, SARIF/CSV output, MCP integration, optional local or
+        cloud AI analysis. No telemetry; scan data never leaves your machine for Nsasoft. MIT licensed.'
+      url: https://github.com/nsasoft/nsauditor-ai
+      source: GitHub
+      published: '2026-12-20T07:04:21.461180+00:00'
+    published: '2026-12-20T07:04:21.461180+00:00'
+  - id: 496e7e6d8ab1
+    rank: 6
+    title: 'frame-security: open SAST covering code, dependencies, secrets, IaC and AI'
+    summary: frame-security 1.5.4 is an installable Python package and open-source security scanner that
+      combines static analysis across application code, dependencies, secrets, infrastructure configuration,
+      AI components and the running app in a single tool. It is distributed on PyPI and on GitHub, so
+      teams can pip install it and add code, dependency and secret scanning to their development workflow
+      without adopting a commercial platform.
+    url: https://pypi.org/project/frame-security
+    image: https://pypi.org/static/images/og-card.00947198.webp
+    sources:
+    - PyPI
+    labels:
+    - security tools
+    - Secrets Scanning
+    - open source
+    - developer tools
+    rationale: Runnable open-source scanner published on PyPI that bundles code, dependency, secret and
+      IaC checks for developers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 496e7e6d8ab1
+    cluster_key: and-code-covering-dependencies-frame-iac-open-sast-secrets-security
+    coverage:
+    - title: frame-security
+      url: https://pypi.org/project/frame-security
+      source: PyPI
+      published: '2026-12-19T15:54:40+00:00'
+    published: '2026-12-19T15:54:40+00:00'
+  - id: 24d4eafa6ea3
+    rank: 7
+    title: 'fleet v5.0.1: open-source endpoint management and security platform'
+    summary: fleet v5.0.1 is the latest major-version release of the open-source endpoint management platform
+      that secures and administers hosts through MDM, patch management and software deployment, with osquery-powered
+      visibility for compliance and vulnerability monitoring. The release gives administrators a self-hostable
+      alternative for fleet-wide inventory, patching and query-based detection across endpoints.
+    url: https://kitploit.com/en/posts/fleet-ca64d10abd0b7006
+    image: https://assets.kitploit.com/production/public/tools/50950/dddbf5af6c7607ac26c5023213ba5da26f324929acb589129c7f3098bd07468e-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - patch
+    rationale: Significant version release of an open-source endpoint security and management platform
+      that can be deployed and inspected directly.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 24d4eafa6ea3
+    cluster_key: and-endpoint-fleet-management-open-platform-security-source
+    coverage:
+    - title: fleet fleet-v5.0.1
+      url: https://kitploit.com/en/posts/fleet-ca64d10abd0b7006
+      source: KitPloit
+      published: '2026-12-19T09:38:30+00:00'
+    published: '2026-12-19T09:38:30+00:00'
+  - id: 11b7adc27841
+    rank: 8
+    title: 'Muse Guard: open-source sandbox cage for AI agents, rebuilt on the MSP-1 setup protocol'
+    summary: MuseAi-Guard (Muse Guard) is an open-source GitLab project that confines AI agents inside
+      a restricted execution cage, described by its maintainers as a complete rebuild on the MSP-1 setup
+      protocol after an agent 'went rogue.' It gives teams running agentic tooling a runnable isolation
+      layer with inspectable source so agent actions can be limited to defined capabilities.
+    url: https://kitploit.com/en/tools/gitlab/git-fed/museai-guard
+    image: https://assets.kitploit.com/production/public/tools/67028/8f45b8dc58aece0c18b7bcf2434913d83a9db7e55183fd611f4d96313bd662ae-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - AI agents
+    - security tools
+    - AI security
+    - open source
+    rationale: Concrete open-source isolation tool for AI agents hosted on GitLab, usable by defenders
+      running agentic systems.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 11b7adc27841
+    cluster_key: agents-cage-for-guard-msp-muse-open-rebuilt-sandbox-setup-source-the
+    coverage:
+    - title: MuseAi-Guard
+      url: https://kitploit.com/en/tools/gitlab/git-fed/museai-guard
+      source: KitPloit
+      published: '2026-12-19T11:50:22+00:00'
+    published: '2026-12-19T11:50:22+00:00'
+  supply_chain:
+  - id: 391db82b717b
+    rank: 1
+    title: Malicious PyPI packages rdxstealth211 and rdxstealth203 flagged in critical Corgea malware
+      advisories
+    summary: Corgea published critical malware advisories MAL-2026-22088 and MAL-2026-22087 for the PyPI
+      packages rdxstealth211 and rdxstealth203, both reported as containing malicious code. Developers
+      and security teams should check lockfiles, build environments and dependency inventories for these
+      package names and remove or quarantine them, since installing them can execute attacker-controlled
+      code.
+    url: https://corgea.com/advisories/malware/MAL-2026-22088
+    image: https://corgea.com/screenshot.svg
+    sources:
+    - Corgea
+    labels:
+    - malicious-package
+    - pypi
+    rationale: New PyPI malware advisories naming concrete packages to remove; not previously published
+      and not another Acronis/Konami duplicate.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 391db82b717b
+    cluster_key: advisories-and-corgea-critical-flagged-malicious-malware-packages-pypi-rdxstealth203-rdxstealth211
+    coverage:
+    - title: 'MAL-2026-22088 malware advisory: critical-severity | Corgea'
+      url: https://corgea.com/advisories/malware/MAL-2026-22088
+      source: Corgea
+      published: '2026-12-19T09:18:25+00:00'
+    - title: 'MAL-2026-22087 malware advisory: critical-severity | Corgea'
+      url: https://corgea.com/advisories/malware/MAL-2026-22087
+      source: Corgea
+      published: '2026-12-19T09:17:47+00:00'
+    published: '2026-12-19T09:18:25+00:00'
+  - id: a40402f26f02
+    rank: 2
+    title: 14 PyPI packages across four accounts ship crypto-wallet stealers via .pth startup hooks
+    summary: Vigilance tracks a campaign (VIGI-006-2026) in which 14 PyPI packages published across four
+      accounts on 18 December 2026 embed a credential and clipboard stealer in __init__.py and add .pth
+      startup hooks in version 1.0.1, so Python executes the payload every time the interpreter starts.
+      Vigilance says its Cloud Scanner scanned and held all 14 version 1.0.1 wheels within two to three
+      minutes of upload, while OSV coverage was still lagging at the time. Python developers and anyone
+      handling crypto wallets should scan environments and lockfiles for these packages and remove unexpected
+      .pth files.
+    url: https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026
+    image: https://vigihq.com/og.png
+    sources:
+    - Vigilance
+    labels:
+    - pypi
+    - malicious-package
+    - Credential Theft
+    - Software Supply Chain
+    rationale: New malicious PyPI campaign covering 14 packages across four accounts with install-time
+      persistence, giving defenders a concrete set of wheels and .pth hooks to check and remove.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a40402f26f02
+    cluster_key: accounts-across-crypto-four-packages-pth-pypi-ship-startup-stealers-via-wallet
+    coverage:
+    - title: '14 PyPI Crypto-Wallet .pth Stealers (VIGI-006-2026): What Happened | Vigilance'
+      url: https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026
+      source: Vigilance
+      published: '2026-12-19T07:03:57.793042+00:00'
+    published: '2026-12-19T07:03:57.793042+00:00'
+    is_carryover: true
+  - id: fe8d8910c60b
+    rank: 3
+    title: OSV flags pyhrev102 alongside pyhrev101 as PyPI packages that run hook.py via pip build backend
+    summary: OSV's malicious-packages data now covers a pair of PyPI packages, pyhrev101 (MAL-2026-21933)
+      and pyhrev102 (MAL-2026-21943), whose source archives hold no library code — only PKG-INFO, pyproject.toml
+      and hook.py. pyproject.toml names hook.py as the build backend with backend-path = '.', so when
+      pip imports the build backend to build a wheel, hook.py runs; installing either package can execute
+      attacker-controlled code. Developers should scan lockfiles, virtualenvs and CI images for pyhrev101
+      and pyhrev102 and remove them.
+    url: https://osv.dev/vulnerability/MAL-2026-21943
+    image: ''
+    sources:
+    - osv.dev
+    - GitHub
+    labels:
+    - pypi
+    - malicious-package
+    - Software Supply Chain
+    rationale: 'Material follow-up to the already-published pyhrev101 advisory: OSV spells out the build-backend
+      hook mechanism and adds a companion malicious package, pyhrev102, on the same pattern.'
+    is_update: true
+    supersedes: 0610330ecc17
+    what_changed: Adds the install-time execution mechanism (pyproject.toml sets build-backend = 'hook'
+      with backend-path = '.', so pip imports and runs hook.py during wheel builds) and flags a second
+      package, pyhrev102 (MAL-2026-21943), using the same pattern; the earlier story covered only pyhrev101's
+      OSV flag.
+    cluster: 0610330ecc17
+    cluster_key: alongside-flags-hook-osv-packages-pip-pyhrev101-pyhrev102-pypi-run-that-via
+    coverage:
+    - title: OSV - Open Source Vulnerabilities
+      url: https://osv.dev/vulnerability/MAL-2026-21943
+      source: osv.dev
+      published: '2026-12-19T07:03:57.793042+00:00'
+    - title: malicious-packages/osv/malicious/pypi/pyhrev101/MAL-2026-21933.json at main · ossf/malicious-packages
+      url: https://github.com/ossf/malicious-packages/blob/main/osv/malicious/pypi/pyhrev101/MAL-2026-21933.json
+      source: GitHub
+      published: '2026-12-19T07:03:57.793042+00:00'
+    published: '2026-12-19T07:03:57.793042+00:00'
+    is_carryover: true
+  threats:
+  - id: 973ff2935480
+    rank: 1
+    title: Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+    summary: Threat actors are replying to GitHub bug reports with tailored fake 'fixes' that trick developers
+      into running a PowerShell command which installs malware. The comments have appeared on issues in
+      OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. Developers
+      should treat unsolicited fix comments in issue threads as untrusted and avoid running commands they
+      suggest.
+    url: https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - github
+    - social engineering
+    - malware
+    rationale: New in-the-wild malware delivery campaign abusing GitHub issue threads on prominent AI
+      coding-tool repositories; defenders and developers can act on it immediately. Not covered by any
+      previously published story (distinct from earlier fake-repository and AI Hulud config-planting campaigns).
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 973ff2935480
+    cluster_key: claude-code-codex-fake-fixes-github-issues-malware-openai-push
+    coverage:
+    - title: Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+      url: https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware
+      source: BleepingComputer
+      published: '2026-12-19T15:26:32+00:00'
+    published: '2026-12-19T15:26:32+00:00'
+  - id: 71cef63c17c3
+    rank: 2
+    title: Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+    summary: Five fake 'Meta Muse' apps on Apple's App Store were used to hijack Facebook accounts even
+      when two-factor authentication was enabled, according to researchers. The apps abuse App Store trust
+      to take over accounts, so users should remove suspicious Muse apps and review their linked Facebook
+      sessions, connected apps and login activity.
+    url: https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png
+    sources:
+    - The Hacker News
+    labels:
+    - malicious apps
+    - Apple
+    - account takeover
+    rationale: Active malicious-app campaign distributed through a major official store that bypasses
+      2FA, with clear remediation steps for affected users and organizations. Not previously covered.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 71cef63c17c3
+    cluster_key: accounts-app-apple-apps-despite-facebook-fake-five-hijack-meta-muse-store
+    coverage:
+    - title: Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+      url: https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
+      source: The Hacker News
+      published: '2026-12-19T06:57:04+00:00'
+    published: '2026-12-19T06:57:04+00:00'
+  - id: 1b6e96660af5
+    rank: 3
+    title: 'Agentic attacks in the wild: Inside three ARTEX investigations'
+    summary: Darktrace analyzed three real-world ARTEX investigations, showing how agentic AI attack frameworks
+      appear on networks and in cloud environments — from China-nexus espionage and financial-sector intrusions
+      to Azure credential collection. The write-up maps the behaviors that expose compromise (beaconing,
+      TLS anomalies, tunneling and identity abuse) and explains why shared AI tooling complicates attribution,
+      giving defenders concrete detection cues for AI-orchestrated intrusions.
+    url: https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations
+    image: https://cdn.prod.website-files.com/626ff4d25aca2edf4325ff97/6afd9b646fd79af12ad1f3a3_6a304e9c8142bcac58818b9a_649aad021b3f375a9c9729c6_GettyImages-1400563623.avif
+    sources:
+    - darktrace.com
+    labels:
+    - AI Exploitation
+    - threat intelligence
+    rationale: New threat-research analysis from an incident-response perspective on agentic attack activity
+      observed in the wild, with specific network and cloud detection behaviors defenders can apply today.
+      The vendor-specific investigation details and detection guidance go beyond previously published
+      ARTEX coverage.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1b6e96660af5
+    cluster_key: agentic-artex-attacks-inside-investigations-the-three-wild
+    coverage:
+    - title: 'Agentic attacks in the wild: Inside three ARTEX investigations'
+      url: https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations
+      source: darktrace.com
+      published: '2026-12-20T07:04:21.461180+00:00'
+    published: '2026-12-20T07:04:21.461180+00:00'
+  vulnerabilities:
+  - id: e5b41091f661
+    rank: 1
+    title: CISA adds exploited Acronis cPanel backup plugin flaws to KEV as targeted attacks continue
+    summary: CISA added two high-severity local privilege-escalation vulnerabilities in the Acronis Backup
+      plugin for cPanel & WHM (CVE-2026-152070 and CVE-2026-152079) to its Known Exploited Vulnerabilities
+      catalog on Friday after reports of active, limited targeted exploitation. An attacker with local
+      access on a hosting server can escalate privileges. Acronis has published a fixed build; server
+      and web-hosting administrators should update the plugin immediately, check hosts for signs of compromise,
+      and apply the newly issued KEV remediation deadline.
+    url: https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg
+    sources:
+    - The Hacker News
+    - SecurityWeek
+    labels:
+    - CISA KEV
+    - privilege escalation
+    - active exploitation
+    - patch
+    rationale: Actively exploited privilege-escalation flaws now on CISA's KEV catalog; a material new
+      development (KEV addition) beyond the already-published fix-build story, so surfaced as an update.
+    is_update: true
+    supersedes: eb1d0d2e0ba1
+    what_changed: CISA added CVE-2026-152070 and CVE-2026-152079 to its Known Exploited Vulnerabilities
+      catalog on Friday following reports of active exploitation, triggering a federal remediation deadline.
+    cluster: 8e36ea1633a0
+    cluster_key: acronis-adds-attacks-backup-cisa-continue-cpanel-exploited-flaws-kev-plugin-targeted
+    coverage:
+    - title: Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+      url: https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+      source: The Hacker News
+      published: '2026-12-19T06:49:06+00:00'
+    - title: Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
+      url: https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks
+      source: SecurityWeek
+      published: '2026-12-19T12:58:06+00:00'
+    published: '2026-12-19T06:49:06+00:00'
+  - id: c4f1ba11840c
+    rank: 2
+    title: Google Project Zero shows critical Linux kernel TCP flaw is reachable without Multipath TCP
+    summary: Google Project Zero researcher Jann Horn demonstrated that a critical flaw in the Linux kernel's
+      TCP code can be triggered over a single ordinary TCP connection, meaning a server is not protected
+      merely because Multipath TCP is turned off. A kernel fix has been available since October 2026.
+      The finding expands the exposure of the flaw and underscores that affected systems should be patched
+      now rather than relying on MPTCP being disabled as a mitigation.
+    url: https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png
+    sources:
+    - The Hacker News
+    labels:
+    - Linux kernel
+    - Critical Vulnerability
+    - patch
+    - vulnerability research
+    rationale: New technical analysis showing a critical, widely deployed Linux kernel TCP flaw is triggerable
+      without the previously assumed precondition; a fix exists and should be applied.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c4f1ba11840c
+    cluster_key: critical-flaw-google-kernel-linux-multipath-project-reachable-shows-tcp-without-zero
+    coverage:
+    - title: Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+      url: https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
+      source: The Hacker News
+      published: '2026-12-19T07:23:54+00:00'
+    published: '2026-12-19T07:23:54+00:00'
+  - id: f6a83baeb4c8
+    rank: 3
+    title: SonicWall warns of critical SMA1000 auth-bypass flaw (CVE-2026-152654) targeted in attacks
+    summary: SonicWall has released fixes for CVE-2026-152654 (CVSS 9.8), an authentication-bypass flaw
+      in the management REST API of SMA 1000 Series appliances. The company says it has observed suspected
+      exploitation attempts in the wild; an unauthenticated attacker could read the appliance's configuration
+      and take over the underlying operating system. Patch SMA 1000 appliances immediately and check for
+      signs of compromise.
+    url: https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png
+    sources:
+    - The Hacker News
+    - BleepingComputer
+    - SecurityWeek
+    labels:
+    - authentication bypass
+    - active exploitation
+    - vulnerability
+    rationale: Critical authentication bypass in a widely deployed enterprise edge appliance, with suspected
+      in-the-wild exploitation and a patch available.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f6a83baeb4c8
+    cluster_key: 152654-2026-attacks-auth-bypass-critical-cve-flaw-sma1000-sonicwall-targeted-warns
+    coverage:
+    - title: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
+      url: https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+      source: The Hacker News
+      published: '2026-12-18T05:21:26+00:00'
+    - title: SonicWall warns of critical SMA1000 flaw targeted in attacks
+      url: https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks
+      source: BleepingComputer
+      published: '2026-12-18T09:16:32+00:00'
+    - title: SonicWall Fixes SMA 1000 Flaw After Suspected Attacks
+      url: https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks
+      source: SecurityWeek
+      published: '2026-12-18T09:06:31+00:00'
+    published: '2026-12-18T05:21:26+00:00'
+    is_carryover: true
