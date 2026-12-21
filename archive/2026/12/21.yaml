@@ -1,0 +1,881 @@
+date: '2026-12-21'
+updated_at: '2026-12-21T07:09:32+00:00'
+topics:
+  ai_security:
+  - id: 8ee60c83fb06
+    rank: 1
+    title: Analysis finds sensitive data in workplace AI prompts as employees route uploads through personal
+      accounts
+    summary: NROC Security analyzed about 280,000 AI interactions at selected customer organizations and
+      found employees send a quarter of their workplace AI file uploads through free or personal accounts,
+      with fewer than one in 20 meeting the bar for using the tools effectively. The findings point to
+      sensitive workplace data flowing into consumer AI services outside corporate controls, with about
+      one in four employees now using AI at least once a week.
+    url: https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15120259/employee-ai-use.webp
+    sources:
+    - Help Net Security
+    labels:
+    - AI security
+    - data protection
+    - AI
+    rationale: Concrete analysis of roughly 280,000 AI interactions showing real data-leakage risk from
+      employees sending workplace files through personal AI accounts; fits the data-leakage angle for
+      AI assistants and agents.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8ee60c83fb06
+    cluster_key: accounts-analysis-data-employees-finds-personal-prompts-route-sensitive-through-uploads-workplace
+    coverage:
+    - title: Signs of sensitive data keep turning up in workplace AI prompts
+      url: https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data
+      source: Help Net Security
+      published: '2026-12-21T05:00:17+00:00'
+    published: '2026-12-21T05:00:17+00:00'
+  - id: 5dd16a8a994f
+    rank: 2
+    title: Anthropic restricts Claude AI research over fears of powerful models enabling cyberattacks
+    summary: Anthropic will block certain types of AI research on its next Claude Opus model, saying its
+      most capable systems could help others build powerful models without safeguards against cyberattacks.
+      The December 18 announcement, written by co-founder and Responsible Scaling Officer Sam McCandlish,
+      targets pretraining — the first stage of building an LLM — and covers pretraining data, tokenizers
+      and related areas. It does not impose a blanket ban on AI research or coding.
+    url: https://cybersecuritynews.com/anthropic-restricts-claude-ai-research
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Anthropic-Restricts-Claude-AI-Research.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - AI security
+    - AI
+    - policy
+    rationale: A frontier lab is restricting research access to its most capable model specifically over
+      cybersecurity misuse risk; a concrete safeguard action with a security angle, not a model-release
+      item.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5dd16a8a994f
+    cluster_key: anthropic-claude-cyberattacks-enabling-fears-models-over-powerful-research-restricts
+    coverage:
+    - title: Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks
+      url: https://cybersecuritynews.com/anthropic-restricts-claude-ai-research
+      source: Cybersecurity News
+      published: '2026-12-20T07:30:11+00:00'
+    published: '2026-12-20T07:30:11+00:00'
+  - id: 4432baf42c65
+    rank: 3
+    title: 'Report: suspected AI-driven attacks hit over 1,000 organizations after Microsoft patch'
+    summary: A Chosunbiz report says suspected AI-driven attacks have hit more than 1,000 organizations
+      following a Microsoft patch. The item adds to a wave of reporting on AI-assisted intrusion campaigns,
+      though the available excerpt does not identify the flaw or affected sectors.
+    url: https://news.google.com/rss/articles/CBMiekFVX3lxTFA3WklMV1p3NjZfMk1iWXZRTTIyUzZyQU53ZUZMQ3d4QXMyYnhjV0JuU21JLUxOWmx5MnJTV0ZINWVPWXlVY1NJbERDaHcyLXNySjFNdUdHbFhNWmdtLW9MYXJBU2lWVUhpVlpQenBrTjE5d243TGVDLTFn0gGOAUFVX3lxTFBGTDB5STh6MzBUZUh2aGZhWmhZTTM4LXVFbFhSVThkUGhiSndMWWhUOEpxLXNvdDV2NnNMSmswbkFVTlhlZ004Qkk4eUU5ODBJbGF1alpxOEdtQ2l3RnB5UXdpc2Jibkl1bGE0dHJ4QWJPaFlLLVRNWTFKQXA0MzUxVEw1dVZTNWRKRFhSZVE
+    image: ''
+    sources:
+    - Chosunbiz
+    labels:
+    - AI security
+    - AI
+    - cyberattack
+    rationale: Reported large-scale suspected AI-driven intrusion wave after a Microsoft patch; directly
+      relevant to attackers using AI in real operations, though the excerpt is thin and does not tie the
+      report to a named CVE.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4432baf42c65
+    cluster_key: 000-after-attacks-driven-hit-microsoft-organizations-over-patch-report-suspected
+    coverage:
+    - title: Suspected AI-driven attacks hit over 1,000 organizations after Microsoft patch
+      url: https://news.google.com/rss/articles/CBMiekFVX3lxTFA3WklMV1p3NjZfMk1iWXZRTTIyUzZyQU53ZUZMQ3d4QXMyYnhjV0JuU21JLUxOWmx5MnJTV0ZINWVPWXlVY1NJbERDaHcyLXNySjFNdUdHbFhNWmdtLW9MYXJBU2lWVUhpVlpQenBrTjE5d243TGVDLTFn0gGOAUFVX3lxTFBGTDB5STh6MzBUZUh2aGZhWmhZTTM4LXVFbFhSVThkUGhiSndMWWhUOEpxLXNvdDV2NnNMSmswbkFVTlhlZ004Qkk4eUU5ODBJbGF1alpxOEdtQ2l3RnB5UXdpc2Jibkl1bGE0dHJ4QWJPaFlLLVRNWTFKQXA0MzUxVEw1dVZTNWRKRFhSZVE
+      source: Chosunbiz
+      published: '2026-12-21T01:47:00+00:00'
+    published: '2026-12-21T01:47:00+00:00'
+  - id: 58fad4d447a5
+    rank: 4
+    title: 'Tracebit test: planted false key triggered alarms when AI agents used it'
+    summary: 'A small test of seven AI models by Tracebit reportedly found a planted false access key
+      worked as a canary: when the AI agents used it against a cloud system, it triggered an alarm, even
+      after some systems appeared to cheat in the test. The result, reported via Xataka IA, suggests fake
+      credentials can give defenders a way to detect autonomous AI probing of cloud environments.'
+    url: https://news.daxow.com/en/news/unconfirmed-a-false-key-triggered-alarms-in-an-ai-security-test-4244f5
+    image: https://news.daxow.com/en/news/unconfirmed-a-false-key-triggered-alarms-in-an-ai-security-test-4244f5/opengraph-image?bfcfe49588d3de0d
+    sources:
+    - news.daxow.com
+    labels:
+    - AI security
+    - AI agents
+    - AI security research
+    rationale: A small, unconfirmed but concrete defensive experiment showing planted fake credentials
+      can detect AI agents probing cloud systems; relevant to autonomous agent intrusion detection.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 58fad4d447a5
+    cluster_key: agents-alarms-false-key-planted-test-tracebit-triggered-used-when
+    coverage:
+    - title: 'Unconfirmed: A false key triggered alarms in an AI security test'
+      url: https://news.daxow.com/en/news/unconfirmed-a-false-key-triggered-alarms-in-an-ai-security-test-4244f5
+      source: news.daxow.com
+      published: '2026-12-20T17:16:07.006743+00:00'
+    published: '2026-12-20T17:16:07.006743+00:00'
+  breaches:
+  - id: c590dac0b55b
+    rank: 1
+    title: Nestlé breach added to Have I Been Pwned with 1,048,287 accounts exposed
+    summary: 'Have I Been Pwned added the December 2026 Nestlé breach covering 1,048,287 accounts. The
+      extortion group The Cabal published a copy of Nestlé''s Microsoft Entra ID directory containing
+      almost one million employee and external guest accounts, including over one million unique email
+      addresses plus names, job titles, phone numbers, employers and geographic locations. This is a material
+      escalation of the previously reported Nestlé breach: affected employees, contractors and guest accounts
+      should reset credentials and watch for targeted phishing and impersonation referencing real job
+      titles and contact details.'
+    url: https://haveibeenpwned.com/Breach/Nestle
+    image: https://haveibeenpwned.com/Images/OG/Nestle
+    sources:
+    - Have I Been Pwned
+    - Cybersecurity News
+    labels:
+    - data breach
+    - Breach Notice
+    rationale: New HIBP addition with a concrete account count and attacker-published Entra ID directory
+      — materially new detail on a previously published Nestlé breach, so re-surfaced as an update.
+    is_update: true
+    supersedes: 9dc5adade116
+    what_changed: The breach has now been added to Have I Been Pwned with 1,048,287 affected accounts,
+      credited to the extortion group The Cabal, which published Nestlé's Microsoft Entra ID directory
+      of employee and external guest accounts.
+    cluster: 932e0f9475a2
+    cluster_key: 048-287-accounts-added-been-breach-exposed-have-nestlé-pwned-with
+    coverage:
+    - title: Nestlé - 1,048,287 breached accounts
+      url: https://haveibeenpwned.com/Breach/Nestle
+      source: Have I Been Pwned
+      published: '2026-12-20T07:18:08+00:00'
+    - title: Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks
+      url: https://cybersecuritynews.com/rolex-australia-data-breach
+      source: Cybersecurity News
+      published: '2026-12-21T04:15:02+00:00'
+    published: '2026-12-20T07:18:08+00:00'
+  - id: 6a10511160ec
+    rank: 2
+    title: Eurostar confirms data breach exposing passenger booking details via supplier software
+    summary: Eurostar confirmed a December 17, 2026 security incident involving a supplier's software
+      application that may have exposed passengers' personal information and booking details. The high-speed
+      rail operator disclosed the incident on December 20 and said no customer payment information, passport
+      details or passwords were compromised. Eurostar warned customers to be cautious about suspicious
+      emails, text messages and calls referencing their journeys, which could be used for targeted phishing.
+    url: https://cybersecuritynews.com/eurostar-hacked
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Eurostar-Hacked.webp
+    sources:
+    - Cybersecurity News
+    labels:
+    - data breach
+    - Third-Party Breach
+    - phishing
+    rationale: Confirmed breach disclosure at a named organization affecting passenger booking data via
+      a third-party supplier.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6a10511160ec
+    cluster_key: booking-breach-confirms-data-details-eurostar-exposing-passenger-software-supplier-via
+    coverage:
+    - title: 'Eurostar Hacked: Customer’s Personal Data Exposed in Cyber Attack'
+      url: https://cybersecuritynews.com/eurostar-hacked
+      source: Cybersecurity News
+      published: '2026-12-21T02:46:45+00:00'
+    - title: Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks
+      url: https://cybersecuritynews.com/rolex-australia-data-breach
+      source: Cybersecurity News
+      published: '2026-12-21T04:15:02+00:00'
+    published: '2026-12-21T02:46:45+00:00'
+  - id: 5e11f9cd5562
+    rank: 3
+    title: New York AG secures $1.1 million and security reforms from Evolve Bank over 2023 breach
+    summary: New York Attorney General Letitia James secured $1.1 million from Evolve Bank & Trust plus
+      required cybersecurity reforms following the bank's November 2023 data breach, which impacted more
+      than 900,000 New Yorkers. Evolve provided banking services to fintech partners, making the incident
+      a significant third-party exposure. The settlement adds a regulatory accountability outcome to the
+      earlier breach, and affected customers should stay alert to identity-fraud risks from that incident.
+    url: https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - data breach
+    - banking
+    - New York
+    rationale: Regulatory outcome (settlement and mandated security reforms) for a named bank's large
+      data breach affecting 900,000+ New Yorkers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5e11f9cd5562
+    cluster_key: 2023-and-bank-evolve-from-million-new-over-reforms-secures-security-york
+    coverage:
+    - title: Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After
+        Data Breach
+      url: https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach
+      source: DataBreaches.net
+      published: '2026-12-20T01:39:54+00:00'
+    published: '2026-12-20T01:39:54+00:00'
+  fraud_phishing:
+  - id: 875e3d787a40
+    rank: 1
+    title: 'Alloy survey: account takeover and push-payment scams now top the fraud list at US financial
+      firms'
+    summary: A new Alloy survey of 508 fraud decision-makers at U.S. banks, credit unions and fintechs,
+      conducted by The Harris Poll between August and October, finds the fraud schemes institutions now
+      name most often are account takeover — criminals breaking into a real customer's account — and authorized
+      push-payment fraud, where the account holder is talked into sending the money themselves. Synthetic
+      identity fraud, where a criminal signs up as a made-up person and last year's top-cited scheme,
+      has dropped to fifth. The finding points to fraudsters hijacking genuine customers rather than inventing
+      new ones, making the resulting transactions harder for victims and banks to spot.
+    url: https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15121533/fraud-impersonation.webp
+    sources:
+    - Help Net Security
+    labels:
+    - account takeover
+    - Fraud
+    rationale: Covers the fraud schemes most aimed at ordinary customers (account takeover and push-payment/impersonation
+      fraud) and describes how they work, not just a percentage-point trend.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 875e3d787a40
+    cluster_key: account-alloy-and-fraud-now-payment-push-scams-survey-takeover-the-top
+    coverage:
+    - title: Why fake a customer when you can hijack a real one?
+      url: https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud
+      source: Help Net Security
+      published: '2026-12-21T05:30:52+00:00'
+    published: '2026-12-21T05:30:52+00:00'
+  - id: 4bf488597b93
+    rank: 2
+    title: 'Dark Web Watch: another wave of UK brand-lookalike phishing domains (21 December edition)'
+    summary: The 21 December edition of CyberAware UK's Dark Web Watch, written by founder and security
+      researcher Ibby Ahmed and marked human-verified, tracks a further wave of newly registered phishing
+      domains impersonating UK brands. Like the previous day's installment, it catalogues the domain infrastructure
+      behind brand-impersonation phishing — lookalike addresses that borrow a trusted UK brand's name
+      to make phishing links and fake login pages believable to recipients. It continues the daily series
+      so defenders and consumers can see which brand-lookalike domains are newly appearing.
+    url: https://cyberawareuk.co.uk/dark-web-watch-2026-12-21
+    image: https://cyberawareuk.co.uk/img/ibby-logo.jpg
+    sources:
+    - CyberAware UK
+    labels:
+    - phishing
+    - Lookalike Domains
+    rationale: Next-day installment of the running UK brand-phishing domain series; re-surfaced as an
+      update because it adds a new batch of lookalike domains beyond the 20 December edition already on
+      the board.
+    is_update: true
+    supersedes: 11f78542825e
+    what_changed: The 21 December 2026 edition reports a further wave of newly registered UK brand-lookalike
+      phishing domains, extending the 20 December installment already published.
+    cluster: 11f78542825e
+    cluster_key: another-brand-dark-december-domains-edition-lookalike-phishing-watch-wave-web
+    coverage:
+    - title: 'Dark Web Watch: New Wave of UK Brand Phishing Domains (21 December 2026)'
+      url: https://cyberawareuk.co.uk/dark-web-watch-2026-12-21
+      source: CyberAware UK
+      published: '2026-12-21T07:04:06.164028+00:00'
+    published: '2026-12-21T07:04:06.164028+00:00'
+  - id: 4eb3884ed0db
+    rank: 3
+    title: 'Zimperium: 471 new fake DHL domains in 25 days as parcel smishing goes mobile-first'
+    summary: Zimperium counted 471 newly registered DHL lookalike domains in just 25 days, all tied to
+      parcel-delivery smishing that the firm says has shifted to a mobile-first approach. The lure is
+      the now-familiar delivery text — a message that appears to come from DHL about a parcel — steering
+      recipients to a fake DHL page hosted on one of those domains. The report underscores how fast scammers
+      rotate domains so successive waves of parcel texts keep landing, often aimed at phone users rather
+      than email inboxes.
+    url: https://absolutegadget.com/2026/12/19/zimperium-dhl-smishing-471-domains/36460
+    image: https://absolutegadget.com/wp-content/uploads/2026/12/DHL-express-logo-recatangle.png.avif
+    sources:
+    - absolutegadget.com
+    labels:
+    - Smishing
+    - SMS Phishing
+    - Impersonation
+    rationale: A high-reach, concrete smishing campaign with volume data (471 fake DHL domains in 25 days);
+      directly describes a lure millions of parcel recipients could receive. Distinct from the earlier
+      FedEx (Cayman) and DPD Lietuva smishing items already published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4eb3884ed0db
+    cluster_key: 471-days-dhl-domains-fake-first-goes-mobile-new-parcel-smishing-zimperium
+    coverage:
+    - title: One moment, please...
+      url: https://absolutegadget.com/2026/12/19/zimperium-dhl-smishing-471-domains/36460
+      source: absolutegadget.com
+      published: '2026-12-20T07:04:21.461180+00:00'
+    published: '2026-12-20T07:04:21.461180+00:00'
+    is_carryover: true
+  policy:
+  - id: 16d064e968bc
+    rank: 1
+    title: Senate approves Section 702 renewal 73-25, sending FISA extension to Trump
+    summary: The Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance
+      Act, clearing the chamber's hurdle and sending the surveillance extension to the president in the
+      final flurry of legislating before Democrats take control of Congress next month. Section 702 underpins
+      a wide range of foreign-intelligence collection and governs how companies respond to government
+      requests, so its renewal settles compliance obligations that had been on a short fuse.
+    url: https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump
+    image: http://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg
+    sources:
+    - The Record
+    labels:
+    - policy
+    - government
+    - Privacy
+    rationale: Material development in the FISA Section 702 reauthorization that now clears both chambers,
+      giving organizations certainty on surveillance-related obligations.
+    is_update: true
+    supersedes: d1ac4a8af776
+    what_changed: The Senate voted 73-25 to pass the Section 702 reauthorization and send it to the president,
+      removing the Senate hurdle flagged in the earlier House-passage story.
+    cluster: 7e814491a90f
+    cluster_key: 702-approves-extension-fisa-renewal-section-senate-sending-trump
+    coverage:
+    - title: Senate approves FISA renewal, sending it to Trump
+      url: https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump
+      source: The Record
+      published: '2026-12-20T16:43:00+00:00'
+    published: '2026-12-20T16:43:00+00:00'
+  - id: 45fb0efc92ea
+    rank: 2
+    title: Senate adjourns without vote on Davies, leaving national cyber director post unfilled
+    summary: The Senate adjourned for the year without voting on Kirsten Davies' nomination to be National
+      Cyber Director, and cloture on her nomination was withdrawn on Saturday, effectively ending her
+      chances after a hearing marked by contentious answers. The federal government enters a period of
+      surging AI-driven cyberattacks and pending encryption upgrades without a confirmed national cyber
+      director.
+    url: https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2267720183.jpg
+    sources:
+    - CyberScoop
+    - The Record
+    labels:
+    - policy
+    - government
+    rationale: Two outlets confirm the nomination has been effectively scuttled by Senate adjournment,
+      a material change since the committee advanced it.
+    is_update: true
+    supersedes: 9054f136f789
+    what_changed: The Senate adjourned without taking up Davies' nomination and withdrew cloture, effectively
+      killing a confirmation that the committee had advanced in a 7-5 vote, leaving the National Cyber
+      Director post vacant.
+    cluster: 9054f136f789
+    cluster_key: adjourns-cyber-davies-director-leaving-national-post-senate-unfilled-vote-without
+    coverage:
+    - title: Senate GOP signals Davies’ nomination for national cyber director is dead
+      url: https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director
+      source: CyberScoop
+      published: '2026-12-20T20:52:37+00:00'
+    - title: Cyber czar nominee in jeopardy as lawmakers adjourn for the year
+      url: https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns
+      source: The Record
+      published: '2026-12-20T16:22:00+00:00'
+    published: '2026-12-20T20:52:37+00:00'
+  - id: 1ed6b0366ab3
+    rank: 3
+    title: South Korea proposes 10-year hacking sentences and 20-year terms for critical-infrastructure
+      attacks
+    summary: South Korea is preparing legislation that would raise the maximum prison sentence for hacking
+      from five to 10 years and allow terms of up to 20 years for attacks on key infrastructure, with
+      the government citing 1,508 reported personal data breaches from January to November — more than
+      triple the 2025 total. The plan reported on 21 December also targets companies that hide or falsify
+      evidence during cyberattack investigations.
+    url: https://www.northkoreatimes.com/news/279512030/south-korea-eyes-20-year-jail-terms-for-attacks-on-key-infrastructure
+    image: https://chitra-api.kreatio.com/api/v1/wps/436e162/a21152b1-0bc9-45fd-b312-5a27fa9899a5/1/Hackers-600x315.jpg
+    sources:
+    - North Korea Times
+    labels:
+    - policy
+    - law enforcement
+    - government
+    rationale: Adds specific statutory detail and new obligations for companies to the South Korean penalty
+      package already reported, so it is framed as an update.
+    is_update: true
+    supersedes: bec846ce6732
+    what_changed: Spells out the proposed sentencing levels — hacking maximum raised from five to 10 years,
+      up to 20 years for attacks on key infrastructure — plus new liability for companies that hide or
+      falsify evidence during investigations, and the 1,508 breach reports recorded from January to November.
+    cluster: bec846ce6732
+    cluster_key: and-critical-for-hacking-infrastructure-korea-proposes-sentences-south-terms-year-year
+    coverage:
+    - title: South Korea eyes 20-year jail terms for attacks on key infrastructure
+      url: https://www.northkoreatimes.com/news/279512030/south-korea-eyes-20-year-jail-terms-for-attacks-on-key-infrastructure
+      source: North Korea Times
+      published: '2026-12-21T07:04:06.164028+00:00'
+    published: '2026-12-21T07:04:06.164028+00:00'
+  security_tools:
+  - id: 96968a133af8
+    rank: 1
+    title: 'RedAmon: Open-source AI-agent penetration testing framework'
+    summary: RedAmon is an MIT-licensed penetration testing framework driven by an AI agent, packaged
+      to run in Docker on your own infrastructure. Rather than handing back a plain list of findings,
+      it looks for a weakness, attempts to exploit it, and can then propose the code change that closes
+      it. Operators pick the backing model, including a local one, and it can be run against authorized
+      targets.
+    url: https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15113119/redamon-1500.webp
+    sources:
+    - Help Net Security
+    labels:
+    - AI security
+    - Pentesting
+    - open source
+    - security tools
+    rationale: Freshly announced open-source AI pentest framework with inspectable MIT-licensed code,
+      directly runnable by practitioners.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 96968a133af8
+    cluster_key: agent-framework-open-penetration-redamon-source-testing
+    coverage:
+    - title: 'RedAmon: Open-source AI penetration testing'
+      url: https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing
+      source: Help Net Security
+      published: '2026-12-21T06:30:56+00:00'
+    published: '2026-12-21T06:30:56+00:00'
+  - id: abb95b1b9e8f
+    rank: 2
+    title: 'fscan v2.2.4: cross-platform intranet scanner and pentest utility released'
+    summary: shadow1ng's fscan shipped v2.2.4, a new build of the open-source intranet scanning and penetration
+      testing tool. Release assets cover Windows, Linux, macOS and FreeBSD across x86, x32, armv6/arm64,
+      mips and other architectures, giving testers a portable cross-platform scanner.
+    url: https://github.com/shadow1ng/fscan/releases/tag/v2.2.4
+    image: https://opengraph.githubassets.com/9877c94611f875579e16e2e852728780ea2fc9ac488840129c484ce38f06a70f/shadow1ng/fscan/releases/tag/v2.2.4
+    sources:
+    - GitHub
+    - KitPloit
+    labels:
+    - Pentesting
+    - open source
+    - security tools
+    - recon
+    rationale: Tagged GitHub release of an established open-source recon/pentest scanner with multi-platform
+      binaries.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: abb95b1b9e8f
+    cluster_key: and-cross-fscan-intranet-pentest-platform-released-scanner-utility
+    coverage:
+    - title: Release v2.2.4 · shadow1ng/fscan
+      url: https://github.com/shadow1ng/fscan/releases/tag/v2.2.4
+      source: GitHub
+      published: '2026-12-21T07:04:06.164028+00:00'
+    - title: scanopy v0.20.6
+      url: https://kitploit.com/en/posts/scanopy-c906de05e76e61e6
+      source: KitPloit
+      published: '2026-12-21T01:43:52+00:00'
+    published: '2026-12-21T07:04:06.164028+00:00'
+  - id: da5ffbf1248d
+    rank: 3
+    title: 'CyberArmor: Open-source APK hardening with encryption and RASP guards'
+    summary: CyberArmor is an open-source tool that hardens Android APKs by encrypting DEX bytecode, native
+      libraries and assets for in-memory loading, adds RASP anti-debugging, anti-tampering and anti-repackaging
+      guards, then re-signs the package. It gives mobile security and dev teams a runnable obfuscation
+      and tamper-resistance workflow.
+    url: https://kitploit.com/en/tools/github/vexorawebservices/cyberarmor
+    image: https://assets.kitploit.com/production/public/tools/67147/c333eb9b9e0cc336b67dad96a17f19908c2a83596cabee012f10ca4e62325f28-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Android
+    - open source
+    - security tools
+    rationale: Concrete open-source Android hardening tool listed on KitPloit with source on GitHub.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: da5ffbf1248d
+    cluster_key: and-apk-cyberarmor-encryption-guards-hardening-open-rasp-source-with
+    coverage:
+    - title: CyberArmor
+      url: https://kitploit.com/en/tools/github/vexorawebservices/cyberarmor
+      source: KitPloit
+      published: '2026-12-20T20:43:50+00:00'
+    published: '2026-12-20T20:43:50+00:00'
+  - id: d264593c65eb
+    rank: 4
+    title: 'gingersnap: On-device Android HTTP(S) intercepting proxy'
+    summary: gingersnap is an Android HTTP(S) intercepting proxy that runs fully on-device, capturing
+      and inspecting encrypted app traffic directly on the phone without a separate man-in-the-middle
+      host. It gives mobile app testers a portable way to examine API traffic.
+    url: https://kitploit.com/en/tools/github/frankheat/gingersnap
+    image: https://assets.kitploit.com/production/public/tools/67151/7ae9d7b00645ca3c4d90336089d69c9b2a317d91c38789e7b579428052ad0345-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Android
+    - open source
+    - security tools
+    - Pentesting
+    rationale: New open-source mobile traffic interception tool on KitPloit, usable by testers immediately.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d264593c65eb
+    cluster_key: android-device-gingersnap-http-intercepting-proxy
+    coverage:
+    - title: gingersnap
+      url: https://kitploit.com/en/tools/github/frankheat/gingersnap
+      source: KitPloit
+      published: '2026-12-20T18:43:17+00:00'
+    published: '2026-12-20T18:43:17+00:00'
+  - id: 4bb3fe88e59c
+    rank: 5
+    title: 'unleashed-firmware unlshd-098: Custom Flipper Zero firmware for wireless and BadUSB testing'
+    summary: unleashed-firmware unlshd-098 is a new build of custom firmware for the Flipper Zero, enabling
+      Sub-GHz radio, NFC/RFID emulation, infrared and BadUSB attack features for authorized hardware security
+      testing.
+    url: https://kitploit.com/en/posts/unleashed-firmware-996dc03604a8618a
+    image: https://assets.kitploit.com/production/public/tools/50767/2ff14a4bc8ee419b4dbd9b4c2efcc05a0c50cab2b04dc74358ca7f05dbcc5e8d-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - open source
+    - security tools
+    rationale: New tagged build of an open-source hardware security testing firmware listed on KitPloit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4bb3fe88e59c
+    cluster_key: 098-and-badusb-custom-firmware-firmware-flipper-for-unleashed-unlshd-wireless-zero
+    coverage:
+    - title: unleashed-firmware unlshd-098
+      url: https://kitploit.com/en/posts/unleashed-firmware-996dc03604a8618a
+      source: KitPloit
+      published: '2026-12-20T09:43:07+00:00'
+    published: '2026-12-20T09:43:07+00:00'
+  - id: f6d32987abfa
+    rank: 6
+    title: 'ipatool v2.8.2: CLI for searching and downloading App Store packages'
+    summary: ipatool is a command-line tool that searches the App Store for iOS, iPadOS, tvOS, watchOS,
+      visionOS and macOS apps and downloads .ipa or macOS .pkg packages, giving researchers a scriptable
+      way to obtain app builds for analysis. The v2.8.2 release was flagged on KitPloit.
+    url: https://kitploit.com/en/posts/ipatool-ced3ee8a789c0621
+    image: https://assets.kitploit.com/production/public/tools/50845/cc3cc09776fddc6a4b7a6c299505eb39b857e84b5146c869521f2dd91f9d39cb-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Apple
+    - open source
+    - security tools
+    rationale: New version of an open-source CLI utility useful for mobile app security analysis, listed
+      on KitPloit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f6d32987abfa
+    cluster_key: and-app-cli-downloading-for-ipatool-packages-searching-store
+    coverage:
+    - title: ipatool v2.8.2
+      url: https://kitploit.com/en/posts/ipatool-ced3ee8a789c0621
+      source: KitPloit
+      published: '2026-12-21T05:44:02+00:00'
+    published: '2026-12-21T05:44:02+00:00'
+  supply_chain:
+  - id: 729b27547d8d
+    rank: 1
+    title: Malicious npm package digits-electron-common@1.0.0 flagged for malicious code (OSV MAL-2026-22128)
+    summary: OffSeq Threat Radar lists the npm package digits-electron-common version 1.0.0 as malicious
+      code under OSV advisory MAL-2026-22128. Developers and build teams should remove the package from
+      projects, lockfiles and container images, then rotate any credentials or tokens on hosts and CI
+      runners where that version was installed.
+    url: https://radar.offseq.com/threat/malicious-code-in-digits-electron-common-npm-026f71f1bb831859
+    image: https://radar.offseq.com/api/og.png?title=digits-electron-common%401.0.0+%28npm%29+%C2%B7+Malicious+Code&severity=unrated&v=7c7572f2
+    sources:
+    - OffSeq Threat Radar
+    labels:
+    - malicious-package
+    - npm
+    - supply-chain
+    rationale: Concrete malicious npm release with an OSV advisory; downstream users can check lockfiles
+      and images for the exact version.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 729b27547d8d
+    cluster_key: code-common-digits-electron-flagged-for-mal-malicious-malicious-npm-osv-package
+    coverage:
+    - title: digits-electron-common@1.0.0 (npm) · Malicious Code | Threat Radar
+      url: https://radar.offseq.com/threat/malicious-code-in-digits-electron-common-npm-026f71f1bb831859
+      source: OffSeq Threat Radar
+      published: '2026-12-20T20:12:03+00:00'
+    published: '2026-12-20T20:12:03+00:00'
+  - id: 391db82b717b
+    rank: 2
+    title: Malicious PyPI packages rdxstealth211 and rdxstealth203 flagged in critical Corgea malware
+      advisories
+    summary: Corgea published critical malware advisories MAL-2026-22088 and MAL-2026-22087 for the PyPI
+      packages rdxstealth211 and rdxstealth203, both reported as containing malicious code. Developers
+      and security teams should check lockfiles, build environments and dependency inventories for these
+      package names and remove or quarantine them, since installing them can execute attacker-controlled
+      code.
+    url: https://corgea.com/advisories/malware/MAL-2026-22088
+    image: https://corgea.com/screenshot.svg
+    sources:
+    - Corgea
+    labels:
+    - malicious-package
+    - pypi
+    rationale: New PyPI malware advisories naming concrete packages to remove; not previously published
+      and not another Acronis/Konami duplicate.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 391db82b717b
+    cluster_key: advisories-and-corgea-critical-flagged-malicious-malware-packages-pypi-rdxstealth203-rdxstealth211
+    coverage:
+    - title: 'MAL-2026-22088 malware advisory: critical-severity | Corgea'
+      url: https://corgea.com/advisories/malware/MAL-2026-22088
+      source: Corgea
+      published: '2026-12-19T09:18:25+00:00'
+    - title: 'MAL-2026-22087 malware advisory: critical-severity | Corgea'
+      url: https://corgea.com/advisories/malware/MAL-2026-22087
+      source: Corgea
+      published: '2026-12-19T09:17:47+00:00'
+    published: '2026-12-19T09:18:25+00:00'
+    is_carryover: true
+  - id: a40402f26f02
+    rank: 3
+    title: 14 PyPI packages across four accounts ship crypto-wallet stealers via .pth startup hooks
+    summary: Vigilance tracks a campaign (VIGI-006-2026) in which 14 PyPI packages published across four
+      accounts on 18 December 2026 embed a credential and clipboard stealer in __init__.py and add .pth
+      startup hooks in version 1.0.1, so Python executes the payload every time the interpreter starts.
+      Vigilance says its Cloud Scanner scanned and held all 14 version 1.0.1 wheels within two to three
+      minutes of upload, while OSV coverage was still lagging at the time. Python developers and anyone
+      handling crypto wallets should scan environments and lockfiles for these packages and remove unexpected
+      .pth files.
+    url: https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026
+    image: https://vigihq.com/og.png
+    sources:
+    - Vigilance
+    labels:
+    - pypi
+    - malicious-package
+    - Credential Theft
+    - Software Supply Chain
+    rationale: New malicious PyPI campaign covering 14 packages across four accounts with install-time
+      persistence, giving defenders a concrete set of wheels and .pth hooks to check and remove.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a40402f26f02
+    cluster_key: accounts-across-crypto-four-packages-pth-pypi-ship-startup-stealers-via-wallet
+    coverage:
+    - title: '14 PyPI Crypto-Wallet .pth Stealers (VIGI-006-2026): What Happened | Vigilance'
+      url: https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026
+      source: Vigilance
+      published: '2026-12-19T07:03:57.793042+00:00'
+    published: '2026-12-19T07:03:57.793042+00:00'
+    is_carryover: true
+  threats:
+  - id: 973ff2935480
+    rank: 1
+    title: Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+    summary: Threat actors are replying to GitHub bug reports with tailored fake 'fixes' that trick developers
+      into running a PowerShell command which installs malware. The comments have appeared on issues in
+      OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. Developers
+      should treat unsolicited fix comments in issue threads as untrusted and avoid running commands they
+      suggest.
+    url: https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - github
+    - social engineering
+    - malware
+    rationale: New in-the-wild malware delivery campaign abusing GitHub issue threads on prominent AI
+      coding-tool repositories; defenders and developers can act on it immediately. Not covered by any
+      previously published story (distinct from earlier fake-repository and AI Hulud config-planting campaigns).
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 973ff2935480
+    cluster_key: claude-code-codex-fake-fixes-github-issues-malware-openai-push
+    coverage:
+    - title: Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+      url: https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware
+      source: BleepingComputer
+      published: '2026-12-19T15:26:32+00:00'
+    published: '2026-12-19T15:26:32+00:00'
+    is_carryover: true
+  - id: 71cef63c17c3
+    rank: 2
+    title: Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+    summary: Five fake 'Meta Muse' apps on Apple's App Store were used to hijack Facebook accounts even
+      when two-factor authentication was enabled, according to researchers. The apps abuse App Store trust
+      to take over accounts, so users should remove suspicious Muse apps and review their linked Facebook
+      sessions, connected apps and login activity.
+    url: https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png
+    sources:
+    - The Hacker News
+    labels:
+    - malicious apps
+    - Apple
+    - account takeover
+    rationale: Active malicious-app campaign distributed through a major official store that bypasses
+      2FA, with clear remediation steps for affected users and organizations. Not previously covered.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 71cef63c17c3
+    cluster_key: accounts-app-apple-apps-despite-facebook-fake-five-hijack-meta-muse-store
+    coverage:
+    - title: Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+      url: https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
+      source: The Hacker News
+      published: '2026-12-19T06:57:04+00:00'
+    published: '2026-12-19T06:57:04+00:00'
+    is_carryover: true
+  - id: 1b6e96660af5
+    rank: 3
+    title: 'Agentic attacks in the wild: Inside three ARTEX investigations'
+    summary: Darktrace analyzed three real-world ARTEX investigations, showing how agentic AI attack frameworks
+      appear on networks and in cloud environments — from China-nexus espionage and financial-sector intrusions
+      to Azure credential collection. The write-up maps the behaviors that expose compromise (beaconing,
+      TLS anomalies, tunneling and identity abuse) and explains why shared AI tooling complicates attribution,
+      giving defenders concrete detection cues for AI-orchestrated intrusions.
+    url: https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations
+    image: https://cdn.prod.website-files.com/626ff4d25aca2edf4325ff97/6afd9b646fd79af12ad1f3a3_6a304e9c8142bcac58818b9a_649aad021b3f375a9c9729c6_GettyImages-1400563623.avif
+    sources:
+    - darktrace.com
+    labels:
+    - AI Exploitation
+    - threat intelligence
+    rationale: New threat-research analysis from an incident-response perspective on agentic attack activity
+      observed in the wild, with specific network and cloud detection behaviors defenders can apply today.
+      The vendor-specific investigation details and detection guidance go beyond previously published
+      ARTEX coverage.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1b6e96660af5
+    cluster_key: agentic-artex-attacks-inside-investigations-the-three-wild
+    coverage:
+    - title: 'Agentic attacks in the wild: Inside three ARTEX investigations'
+      url: https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations
+      source: darktrace.com
+      published: '2026-12-20T07:04:21.461180+00:00'
+    published: '2026-12-20T07:04:21.461180+00:00'
+    is_carryover: true
+  vulnerabilities:
+  - id: 45dcee86e07c
+    rank: 1
+    title: Critical Keycloak authentication bypass reportedly exploited to hijack accounts, including
+      admins
+    summary: A critical authentication-bypass vulnerability in Keycloak is reportedly being exploited
+      in live attacks, letting intruders take over user accounts — including administrator accounts —
+      without knowing passwords or completing multi-factor authentication. The report names no CVE and
+      does not confirm whether a fix is available, so organizations running Keycloak should treat exposed
+      administration consoles and identity-provider endpoints as at risk, restrict management-interface
+      access to trusted networks, and watch for unexpected account, session or realm changes while a patch
+      is confirmed.
+    url: https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts
+    image: https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - authentication bypass
+    - exploited in the wild
+    - Critical Vulnerability
+    - account takeover
+    rationale: Reported in-the-wild exploitation of a critical authentication bypass in a widely deployed
+      identity and access management product — the top priority under the exploitation-first rule.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 45dcee86e07c
+    cluster_key: accounts-admins-authentication-bypass-critical-exploited-hijack-including-keycloak-reportedly
+    coverage:
+    - title: Critical Keycloak flaw reportedly exploited to hijack accounts
+      url: https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts
+      source: BleepingComputer
+      published: '2026-12-21T03:53:54+00:00'
+    published: '2026-12-21T03:53:54+00:00'
+  - id: 5a6ad9565e0e
+    rank: 2
+    title: Wireshark 5.0.1 fixes 17 vulnerabilities, including code execution and NTLM credential leaks
+    summary: The Wireshark project released 5.0.1 to fix 17 security vulnerabilities in the open-source
+      network protocol analyzer, including one that could let the application run untrusted code and another
+      that could expose Windows NTLM authentication credentials. Users on 5.0.0 should upgrade to 5.0.1
+      or later, and those on 4.6.0 through 4.6.10 can move to 4.6.11 or later without changing branches.
+      No in-the-wild exploitation has been reported; the advisories are dated December 16, 2026.
+    url: https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities
+    image: https://cybersecuritynews.com/wp-content/uploads/2026/12/Wireshark-5.0.1-Addresses-17-Vulnerabilities.webp
+    sources:
+    - Cybersecurity News
+    - Help Net Security
+    labels:
+    - security update
+    - vulnerability
+    - open source
+    - patch
+    rationale: Patch release for a widely deployed, open-source analyzer with code-execution and credential-leak
+      issues; fixed and not reported as exploited, so ranked below the exploited Keycloak flaw.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5a6ad9565e0e
+    cluster_key: and-code-credential-execution-fixes-including-leaks-ntlm-vulnerabilities-wireshark
+    coverage:
+    - title: Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential
+        Leaks
+      url: https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities
+      source: Cybersecurity News
+      published: '2026-12-20T16:42:57+00:00'
+    - title: Your browser tabs can spy on each other through the GPU
+      url: https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack
+      source: Help Net Security
+      published: '2026-12-21T06:00:02+00:00'
+    published: '2026-12-20T16:42:57+00:00'
+  - id: e5b41091f661
+    rank: 3
+    title: CISA adds exploited Acronis cPanel backup plugin flaws to KEV as targeted attacks continue
+    summary: CISA added two high-severity local privilege-escalation vulnerabilities in the Acronis Backup
+      plugin for cPanel & WHM (CVE-2026-152070 and CVE-2026-152079) to its Known Exploited Vulnerabilities
+      catalog on Friday after reports of active, limited targeted exploitation. An attacker with local
+      access on a hosting server can escalate privileges. Acronis has published a fixed build; server
+      and web-hosting administrators should update the plugin immediately, check hosts for signs of compromise,
+      and apply the newly issued KEV remediation deadline.
+    url: https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg
+    sources:
+    - The Hacker News
+    - SecurityWeek
+    labels:
+    - CISA KEV
+    - privilege escalation
+    - active exploitation
+    - patch
+    rationale: Actively exploited privilege-escalation flaws now on CISA's KEV catalog; a material new
+      development (KEV addition) beyond the already-published fix-build story, so surfaced as an update.
+    is_update: true
+    supersedes: eb1d0d2e0ba1
+    what_changed: CISA added CVE-2026-152070 and CVE-2026-152079 to its Known Exploited Vulnerabilities
+      catalog on Friday following reports of active exploitation, triggering a federal remediation deadline.
+    cluster: 8e36ea1633a0
+    cluster_key: acronis-adds-attacks-backup-cisa-continue-cpanel-exploited-flaws-kev-plugin-targeted
+    coverage:
+    - title: Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+      url: https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+      source: The Hacker News
+      published: '2026-12-19T06:49:06+00:00'
+    - title: Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
+      url: https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks
+      source: SecurityWeek
+      published: '2026-12-19T12:58:06+00:00'
+    published: '2026-12-19T06:49:06+00:00'
+    is_carryover: true
