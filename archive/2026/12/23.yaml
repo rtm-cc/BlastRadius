@@ -1,0 +1,1123 @@
+date: '2026-12-23'
+updated_at: '2026-12-23T07:10:05+00:00'
+topics:
+  ai_security:
+  - id: cd669b582a69
+    rank: 1
+    title: Unauthenticated RCE in self-hosted Vercel eve AI agent framework
+    summary: Aikido Security reports an unauthenticated remote code execution vulnerability in self-hosted
+      eve, Vercel’s AI agent framework. The finding puts self-hosted deployments of the agent framework
+      at risk until fixed.
+    url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BZ0VfVEROd1RLR0w1TTIzZ3o0d3NqWlZHXzBmWnpqMER6R3U2NVVkLUIwYWhhdURRYlNtSVNaUFlkR2NHWlpodzV6RUE5MmhKOGFoRlprUWhTQjh5OFplZnhfUElwcXM
+    image: ''
+    sources:
+    - Aikido Security
+    labels:
+    - AI security
+    - remote code execution
+    - AI agents
+    - vulnerability
+    rationale: Direct vulnerability in an AI agent framework with unauthenticated RCE; fits AI system
+      and framework attack surface and is not already published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: cd669b582a69
+    cluster_key: agent-eve-framework-hosted-rce-self-unauthenticated-vercel
+    coverage:
+    - title: Unauthenticated remote code execution in self-hosted eve, Vercel’s AI agent framework
+      url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BZ0VfVEROd1RLR0w1TTIzZ3o0d3NqWlZHXzBmWnpqMER6R3U2NVVkLUIwYWhhdURRYlNtSVNaUFlkR2NHWlpodzV6RUE5MmhKOGFoRlprUWhTQjh5OFplZnhfUElwcXM
+      source: Aikido Security
+      published: '2026-12-22T21:43:20+00:00'
+    published: '2026-12-22T21:43:20+00:00'
+  - id: aa7742717dcf
+    rank: 2
+    title: Anthropic’s open-source scanner files 85,077 vulnerability reports; maintainers patch 21,337
+    summary: WIRED reports Anthropic’s Claude is improving at writing patches for open-source vulnerabilities,
+      not just finding them. The latest figures show 85,077 vulnerability reports across 594 projects
+      and 21,337 maintainer patches, but also illustrate how AI-assisted discovery can overwhelm defenders.
+    url: https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report
+    image: https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif
+    sources:
+    - WIRED Security
+    - AI Weekly
+    labels:
+    - AI security research
+    - open source
+    - vulnerability research
+    - patch
+    rationale: Demonstrated AI security research at scale with concrete vulnerability and patch counts;
+      not a product announcement and not already published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: aa7742717dcf
+    cluster_key: 077-337-anthropic-files-maintainers-open-patch-reports-scanner-source-vulnerability
+    coverage:
+    - title: There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report
+      url: https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report
+      source: WIRED Security
+      published: '2026-12-22T18:00:43+00:00'
+    - title: Anthropic OSS Scanner Sends 85,077 Vulnerability Reports Across 594 Projects, Maintainers
+        Patch 21,337
+      url: https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0VsYnF6eWYwdDdsN2tmRUFGdzJXU19WNGMwOGNmN2ZQOTI2RTFfWElTM2xCQTNkbVVyRkhKM3kwN0RmQXQzbE5hdzM4VWthdHpqUmRIVmVwdjFWaXFiVjR3bGo2dEtBajRxYkt1NGdsUTltWkh6NUljcjZPVDBHemxNaVgzZU1ETjVVZHcyZFYzSm5KdWJHXzlJS3d0VjlVcXZJcg
+      source: AI Weekly
+      published: '2026-12-23T06:26:41+00:00'
+    published: '2026-12-22T18:00:43+00:00'
+  - id: e1ed2106b0a5
+    rank: 3
+    title: Eggshell benchmark finds 12.6% prompt-injection attack success against AI agents
+    summary: Check Point Research published Eggshell, a benchmark that measures automated prompt-injection
+      attacks on AI agents using threat snapshots. It reports a 12.6% attack success rate, giving defenders
+      a reproducible way to compare agent exposure to injected instructions.
+    url: https://aigovernance.com/news/eggshell-benchmark-puts-a-126-attack-success-rate-on-ai-agent-prompt-injection
+    image: https://aigovernance.com/og?type=news&title=Eggshell+Benchmark+Puts+a+12.6%25+Attack+Success+Rate+on+AI+Agent+Prompt+Injection&sub=2026-12-22
+    sources:
+    - AI Governance Institute
+    labels:
+    - AI security research
+    - prompt injection
+    - AI agents
+    rationale: Reproducible benchmark of prompt-injection attacks against AI agents; fits AI security
+      research and adds a quantified attack-success result.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e1ed2106b0a5
+    cluster_key: against-agents-attack-benchmark-eggshell-finds-injection-prompt-success
+    coverage:
+    - title: 'Eggshell Benchmark: 12.6% AI Agent Attack Success Rate'
+      url: https://aigovernance.com/news/eggshell-benchmark-puts-a-126-attack-success-rate-on-ai-agent-prompt-injection
+      source: AI Governance Institute
+      published: '2026-12-22T06:09:33.209000+00:00'
+    published: '2026-12-22T06:09:33.209000+00:00'
+  breaches:
+  - id: 80e6c302ba91
+    rank: 1
+    title: Insurance giant Sompo warns of breach exposing 27.6 million records
+    summary: Sompo Japan Insurance is warning that a cybersecurity incident disclosed earlier this month
+      may have exposed up to 27.57 million customer data records. The notice did not specify the data
+      types or intrusion method; affected customers should watch for phishing and fraud.
+    url: https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg
+    sources:
+    - BleepingComputer
+    - DataBreaches.net
+    - Infosecurity Magazine
+    - The Record
+    - Malwarebytes
+    - Help Net Security
+    labels:
+    - data breach
+    - Breach Notice
+    rationale: Newly disclosed breach at a named insurer affecting tens of millions of records.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 80e6c302ba91
+    cluster_key: breach-exposing-giant-insurance-million-records-sompo-warns
+    coverage:
+    - title: Insurance giant Sompo warns of breach exposing 27.6 million records
+      url: https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records
+      source: BleepingComputer
+      published: '2026-12-22T22:32:06+00:00'
+    - title: 'UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage'
+      url: https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage
+      source: DataBreaches.net
+      published: '2026-12-22T15:32:48+00:00'
+    - title: ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw
+      url: https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold
+      source: Infosecurity Magazine
+      published: '2026-12-22T09:15:00+00:00'
+    - title: Guitar Center says 4.3 million had payment card info stolen during Black Friday breach
+      url: https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach
+      source: The Record
+      published: '2026-12-22T18:51:00+00:00'
+    - title: Coinbase customers’ stolen ID details could fuel identity fraud
+      url: https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud
+      source: Malwarebytes
+      published: '2026-12-22T13:57:23+00:00'
+    - title: Attackers breach Yodeck cloud, push malware to devices running customers’ screens
+      url: https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed
+      source: Help Net Security
+      published: '2026-12-22T13:48:11+00:00'
+    - title: UK Labour Party confirms member data ‘accessed’ in cyber incident
+      url: https://therecord.media/uk-labor-party-data-breach
+      source: The Record
+      published: '2026-12-22T17:39:00+00:00'
+    - title: 'AU: Queensland Health confirms data breach affecting nearly 29,000 individuals'
+      url: https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals
+      source: DataBreaches.net
+      published: '2026-12-22T15:32:12+00:00'
+    published: '2026-12-22T22:32:06+00:00'
+  - id: 2d824f8b1489
+    rank: 2
+    title: USPS confirms cyberattack after 'The Cabal' claims data theft
+    summary: The U.S. Postal Service confirmed a cybersecurity incident after an extortion group calling
+      itself The Cabal claimed to have stolen customer, employee and financial data. USPS said it investigated,
+      contained and remediated the activity and that its systems remain operational; the group's data-theft
+      claims have not been independently verified.
+    url: https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft
+    image: https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg
+    sources:
+    - BleepingComputer
+    - CyberScoop
+    - DataBreaches.net
+    - The Record
+    labels:
+    - data breach
+    - government
+    - cyberattack
+    rationale: Confirmed federal-agency incident with extortion-group data-theft claims.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2d824f8b1489
+    cluster_key: after-cabal-claims-confirms-cyberattack-data-the-theft-usps
+    coverage:
+    - title: USPS confirms cyberattack after 'The Cabal' claims data theft
+      url: https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft
+      source: BleepingComputer
+      published: '2026-12-22T15:36:47+00:00'
+    - title: USPS confirms cyberattack after extortion group claims theft of customer, employee data
+      url: https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft
+      source: CyberScoop
+      published: '2026-12-22T17:49:30+00:00'
+    - title: USPS confirms cyberattack after ‘The Cabal’ claims data theft
+      url: https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft
+      source: DataBreaches.net
+      published: '2026-12-22T15:43:16+00:00'
+    - title: USPS says it contained cyberattack after finding suspicious activity on servers
+      url: https://therecord.media/usps-contained-cyberattack-after-suspicious-activity
+      source: The Record
+      published: '2026-12-22T15:30:00+00:00'
+    published: '2026-12-22T15:36:47+00:00'
+  - id: fd480ad354cc
+    rank: 3
+    title: Cyberattack disrupts healthcare platform used by 65,000 US practitioners
+    summary: AdvancedMD took its cloud platform offline after detecting unauthorized activity, disrupting
+      a healthcare platform used by about 65,000 U.S. practitioners. Medical practices lost key tools
+      while the company investigated; providers and patients should watch for follow-on phishing or fraud.
+    url: https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners
+    image: https://www.securityweek.com/wp-content/uploads/2024/05/healthcare-medical-data-breach-.jpeg
+    sources:
+    - SecurityWeek
+    labels:
+    - data breach
+    - healthcare
+    - cyberattack
+    rationale: Confirmed cyberattack on a healthcare platform with broad practitioner impact.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fd480ad354cc
+    cluster_key: 000-cyberattack-disrupts-healthcare-platform-practitioners-used
+    coverage:
+    - title: Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners
+      url: https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners
+      source: SecurityWeek
+      published: '2026-12-22T12:18:55+00:00'
+    published: '2026-12-22T12:18:55+00:00'
+  - id: 1940776672e0
+    rank: 4
+    title: Hacker breaches W3C via critical HTML validator flaw, steals account password hashes
+    summary: The World Wide Web Consortium reset all account passwords after an attacker entered its network
+      through its public HTML validator, copied its store of hashed account passwords and moved through
+      internal systems for about 32 hours. Members should reset credentials and watch for phishing.
+    url: https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - data breach
+    - Credential Theft
+    rationale: Confirmed breach at a standards body involving password-hash theft and internal access.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1940776672e0
+    cluster_key: account-breaches-critical-flaw-hacker-hashes-html-password-steals-validator-via-w3c
+    coverage:
+    - title: Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
+      url: https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+      source: The Hacker News
+      published: '2026-12-22T17:42:41+00:00'
+    published: '2026-12-22T17:42:41+00:00'
+  - id: 0781ca142996
+    rank: 5
+    title: Hackers breach Microsoft Cloud Partner environments at Dicker Data
+    summary: Dicker Data, one of Australia's largest technology distributors, confirmed that hackers breached
+      its Microsoft Cloud Solution Provider management environments and accessed several customer tenancies.
+      The company is investigating; CSP customers should review tenant access and credentials.
+    url: https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg
+    sources:
+    - BleepingComputer
+    - Microsoft Threat Intelligence
+    - CyberScoop
+    - SecurityWeek
+    - The Hacker News
+    labels:
+    - data breach
+    - cloud security
+    rationale: Confirmed breach at a major distributor involving customer cloud tenancies.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0781ca142996
+    cluster_key: breach-cloud-data-dicker-environments-hackers-microsoft-partner
+    coverage:
+    - title: Hackers breach Microsoft Cloud Partner environments at Dicker Data
+      url: https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data
+      source: BleepingComputer
+      published: '2026-12-22T21:25:12+00:00'
+    - title: Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance
+        and mailbox access
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access
+      source: Microsoft Threat Intelligence
+      published: '2026-12-23T03:35:12+00:00'
+    - title: Ivanti takes ITSM cloud offline after automated attack using AI tools
+      url: https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429
+      source: CyberScoop
+      published: '2026-12-22T15:46:05+00:00'
+    - title: Ivanti shuts down ITSM cloud services after AI-driven cyberattack
+      url: https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack
+      source: BleepingComputer
+      published: '2026-12-22T11:11:31+00:00'
+    - title: Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack
+      url: https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack
+      source: SecurityWeek
+      published: '2026-12-22T09:44:41+00:00'
+    - title: Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign
+      url: https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
+      source: The Hacker News
+      published: '2026-12-22T02:28:11+00:00'
+    published: '2026-12-22T21:25:12+00:00'
+  fraud_phishing:
+  - id: 9085caa763c9
+    rank: 1
+    title: New Demon Cookies phishing kit bypasses Microsoft 365 MFA with Adobe Sign lure
+    summary: ZeroBEC disclosed Demon Cookies, a previously unreported adversary-in-the-middle phishing
+      kit that steals Microsoft 365 access even when multi-factor authentication is enabled. The campaign,
+      observed from December 11, 2026, uses a fake Adobe Sign request as the lure; victims are sent to
+      a phishing page that relays credentials and session tokens so attackers can take over the account.
+      Users should verify unexpected Adobe Sign requests, and admins should review and revoke suspicious
+      sessions.
+    url: https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg
+    sources:
+    - The Hacker News
+    - cirt.gov.jm
+    - Thailand Computer Emergency Response Team (ThaiCERT) -
+    labels:
+    - phishing
+    - Microsoft
+    - account takeover
+    - Credential Theft
+    rationale: A concrete new phishing kit with a widely recognizable Adobe Sign lure and MFA bypass,
+      directly relevant to Microsoft 365 users and defenders.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9085caa763c9
+    cluster_key: 365-adobe-bypasses-cookies-demon-kit-mfa-microsoft-new-phishing-sign-with
+    coverage:
+    - title: New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
+      url: https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html
+      source: The Hacker News
+      published: '2026-12-22T17:31:20+00:00'
+    - title: Fake Christmas Invitations and Greeting Cards Used to Steal Passwords and Install Remote
+        Access Software | Jamaica Cyber Incident Response Team
+      url: https://cirt.gov.jm/advisory/fake-christmas-invitations-and-greeting-cards-used-steal-passwords-and-install-remote
+      source: cirt.gov.jm
+      published: '2026-12-23T12:00:00+00:00'
+    - title: Phishing Campaign Uses Fake Christmas Invitations to Trick Victims into Installing ScreenConnect
+        - Thailand Computer Emergency Response Team (ThaiCERT)
+      url: https://www.thaicert.or.th/en/2026/12/22/phishing-campaign-uses-fake-christmas-invitations-to-trick-victims-into-installing-screenconnect
+      source: Thailand Computer Emergency Response Team (ThaiCERT) -
+      published: '2026-12-22T07:11:00+00:00'
+    published: '2026-12-22T17:31:20+00:00'
+  - id: 5fa6d98f9936
+    rank: 2
+    title: AuroraEx pig-butchering scam adds iOS DarkSwordBroker malware and targets 150+ crypto wallet
+      apps
+    summary: 'ESET says the AuroraEx fraudulent investment platform, used in a pig-butchering scam, now
+      spreads two mobile malware families: GhostBroker on Android and DarkSwordBroker on iPhones. The
+      campaign targets more than 150 cryptocurrency wallet apps, expanding an operation previously seen
+      pushing Android rooting malware. The lure is the AuroraEx investment platform itself, which leads
+      to deployment of GhostBroker on Android or DarkSwordBroker on iPhones.'
+    url: https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg
+    sources:
+    - The Hacker News
+    - Dark Reading
+    labels:
+    - Fraud
+    - cryptocurrency
+    - Android
+    - Apple
+    - malware
+    rationale: 'Material update to the previously published GhostBroker Android story: ESET''s new report
+      adds an iOS malware family and a wider wallet-app target set in the same pig-butchering investment
+      scam.'
+    is_update: true
+    supersedes: 7876449a1d85
+    what_changed: Adds ESET's disclosure of DarkSwordBroker on iPhones and says the AuroraEx campaign
+      targets more than 150 cryptocurrency wallet apps; the earlier story covered only the Android GhostBroker
+      malware and its 133 exploits.
+    cluster: 7876449a1d85
+    cluster_key: 150-adds-and-auroraex-butchering-crypto-darkswordbroker-ios-malware-pig-scam-targets
+    coverage:
+    - title: Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps
+      url: https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html
+      source: The Hacker News
+      published: '2026-12-21T11:30:25+00:00'
+    - title: Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains
+      url: https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains
+      source: Dark Reading
+      published: '2026-12-21T19:31:58+00:00'
+    published: '2026-12-21T11:30:25+00:00'
+    is_carryover: true
+  - id: 01b2311a89f1
+    rank: 3
+    title: Fake IT support call on Teams preceded mass SharePoint downloads
+    summary: An account targeted in a fake IT support call on Microsoft Teams was then used to run bulk
+      SharePoint downloads, Infosecurity Magazine reports. The lure is a caller posing as internal IT
+      support over Teams; the case shows how a help-desk impersonation call can precede mass data collection
+      from SharePoint.
+    url: https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint
+    image: https://assets.infosecurity-magazine.com/webpage/og/1de0c89f-9ec5-4983-a4b8-246fa264e90d.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - help desk scam
+    - Microsoft Teams phishing
+    - Impersonation
+    - SharePoint
+    - social engineering
+    rationale: Concrete help-desk impersonation attack on Teams, matching the topic's focus on social
+      engineering and IT-support lures.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 01b2311a89f1
+    cluster_key: call-downloads-fake-mass-preceded-sharepoint-support-teams
+    coverage:
+    - title: Fake IT Support Call Precedes Mass SharePoint Download
+      url: https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint
+      source: Infosecurity Magazine
+      published: '2026-12-21T15:00:00+00:00'
+    published: '2026-12-21T15:00:00+00:00'
+    is_carryover: true
+  policy:
+  - id: 08a1643713e2
+    rank: 1
+    title: FTC sues Roblox, alleging it failed to protect children from predators
+    summary: The Federal Trade Commission sued Roblox, alleging the platform failed to protect children
+      from predators. The complaint centers on Roblox's chat features, which let users interact with other
+      players, and the suit marks a regulator action that could set precedent for child-safety obligations
+      on gaming platforms.
+    url: https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children
+    image: http://cms.therecord.media/uploads/oberon_copeland_veryinformed_com_T_Wc_T7g_G59js_unsplash_924e6c630a.jpg
+    sources:
+    - The Record
+    labels:
+    - online safety
+    - policy
+    - FTC
+    rationale: A regulator lawsuit against a major platform over child-safety failures, with potential
+      precedent for platform obligations.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 08a1643713e2
+    cluster_key: alleging-children-failed-from-ftc-predators-protect-roblox-sues
+    coverage:
+    - title: FTC sues Roblox, alleging it failed to protect children from predators
+      url: https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children
+      source: The Record
+      published: '2026-12-22T18:14:00+00:00'
+    published: '2026-12-22T18:14:00+00:00'
+  - id: 358576281c29
+    rank: 2
+    title: Archetyp dark web drug market founder sentenced to nine years in prison
+    summary: The founder of Archetyp Market was sentenced to nine years in prison in Germany and ordered
+      to forfeit about €176 million in criminal proceeds. The dark web drug marketplace was shut down
+      in June 2025 after more than five years of operation and more than two million orders for cocaine,
+      heroin, methamphetamine and fentanyl.
+    url: https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2024/10/02113542/arrest.webp
+    sources:
+    - Help Net Security
+    - BleepingComputer
+    labels:
+    - law enforcement
+    - cybercrime
+    - Enforcement
+    rationale: A significant sentencing and asset-forfeiture outcome against a major dark web marketplace
+      operator.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 358576281c29
+    cluster_key: archetyp-dark-drug-founder-market-nine-prison-sentenced-web-years
+    coverage:
+    - title: Archetyp dark web drug market founder sentenced to nine years in prison
+      url: https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison
+      source: Help Net Security
+      published: '2026-12-22T14:48:47+00:00'
+    - title: Archetyp dark web marketplace admin gets nine years in prison
+      url: https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison
+      source: BleepingComputer
+      published: '2026-12-22T12:17:34+00:00'
+    published: '2026-12-22T14:48:47+00:00'
+  - id: e6a1746ce6f1
+    rank: 3
+    title: Cloudflare 1.1.1.1 withdrawal in Belgium pushed to January 9
+    summary: SANS Internet Storm Center reports that Cloudflare's withdrawal of its 1.1.1.1 public DNS
+      resolver from Belgium has been pushed back one week, from January 2 to January 9, 2027, to give
+      users and sysadmins time over the Christmas break. The service is being withdrawn after a court
+      order requiring blocking of copyright-infringing sites; some coverage still cites the old date.
+    url: https://isc.sans.edu/diary/rss/33648
+    image: https://isc.sans.edu/diaryimages/images/isc-20261222-1.jpeg
+    sources:
+    - SANS Internet Storm Center
+    labels:
+    - policy
+    - law enforcement
+    rationale: Updates an earlier published court-order story with a revised compliance deadline that
+      Belgian users must plan around.
+    is_update: true
+    supersedes: 866bace7ee4a
+    what_changed: The shutdown deadline was postponed one week, from January 2 to January 9, 2027, to
+      give Belgian users and sysadmins more time over the Christmas break; many articles still cite the
+      old date.
+    cluster: 866bace7ee4a
+    cluster_key: belgium-cloudflare-january-pushed-withdrawal
+    coverage:
+    - title: '1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)'
+      url: https://isc.sans.edu/diary/rss/33648
+      source: SANS Internet Storm Center
+      published: '2026-12-22T06:48:16+00:00'
+    published: '2026-12-22T06:48:16+00:00'
+  - id: 8ea2cd5515d0
+    rank: 4
+    title: German police investigate teen behind AI-built Prime Market drug platform
+    summary: German authorities have identified a teenager suspected of running the Prime Market dark
+      web drug platform, which prosecutors say was built using AI agents. The case is an investigation
+      rather than a completed prosecution, but it highlights law-enforcement attention on AI-assisted
+      criminal marketplaces.
+    url: https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - law enforcement
+    - cybercrime
+    - AI
+    rationale: A law-enforcement action identifying an alleged operator of an AI-built criminal marketplace.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8ea2cd5515d0
+    cluster_key: behind-built-drug-german-investigate-market-platform-police-prime-teen
+    coverage:
+    - title: German police investigate teen behind AI-built Prime Market drug platform
+      url: https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform
+      source: BleepingComputer
+      published: '2026-12-22T18:50:58+00:00'
+    published: '2026-12-22T18:50:58+00:00'
+  - id: c03030fc2995
+    rank: 5
+    title: Pune Police detains six over Bank of Maharashtra cyberattack
+    summary: Pune Police detained six people in connection with the cyberattack on Bank of Maharashtra's
+      Shivajinagar head office. Investigators say ₹92.54 crore was transferred to 1,153 bank accounts,
+      making the case a concrete enforcement action against a major bank intrusion.
+    url: https://newsonair.gov.in/pune-police-detains-6-persons-in-connection-with-cyberattack-on-bank-of-maharashtra
+    image: https://newsonair.gov.in/wp-content/themes/newsonair/assets/custom-assets/images/skip-content.svg
+    sources:
+    - newsonair.gov.in
+    labels:
+    - law enforcement
+    - cybercrime
+    rationale: An arrest action tied to a significant bank cyberattack, with a stated financial loss figure.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c03030fc2995
+    cluster_key: bank-cyberattack-detains-maharashtra-over-police-pune-six
+    coverage:
+    - title: Pune Police detains 6 persons in connection with cyberattack on Bank of Maharashtra | Akashvani
+        News
+      url: https://newsonair.gov.in/pune-police-detains-6-persons-in-connection-with-cyberattack-on-bank-of-maharashtra
+      source: newsonair.gov.in
+      published: '2026-12-23T07:04:26.589355+00:00'
+    published: '2026-12-23T07:04:26.589355+00:00'
+  security_tools:
+  - id: a2ca998da83b
+    rank: 1
+    title: 'aibeat: Open-source AI red-teaming toolkit for LLMs, MCP servers and coding agents'
+    summary: aibeat is an open-source AI red-teaming toolkit listed on KitPloit. PromptBeat tests LLM
+      and chat API guardrails with 30 attack strategies, while AgentBeat evaluates MCP servers and coding
+      agents inside sandboxes.
+    url: https://kitploit.com/en/tools/github/tophant-ai/aibeat
+    image: https://assets.kitploit.com/production/public/tools/67491/df9f62c7bb81fb1027e2cb4a70b7f421d03311aa54e57a40f3202c5d8daa8133-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - AI security
+    - red team
+    - MCP
+    rationale: Concrete, runnable AI red-team tool with prompt and agent/MCP testing capabilities.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a2ca998da83b
+    cluster_key: aibeat-and-coding-for-llms-mcp-open-red-servers-source-teaming-toolkit
+    coverage:
+    - title: aibeat
+      url: https://kitploit.com/en/tools/github/tophant-ai/aibeat
+      source: KitPloit
+      published: '2026-12-22T10:49:28+00:00'
+    published: '2026-12-22T10:49:28+00:00'
+  - id: caf78f1dbb73
+    rank: 2
+    title: 'Sentinela: Rust NIDS and honeypot with DPI, firewall blocking and threat-intel export'
+    summary: Sentinela is a real-time network intrusion detection system and honeypot written in Rust,
+      with a Ratatui terminal UI. It performs deep packet inspection, supports firewall blocking, and
+      exports threat intelligence.
+    url: https://kitploit.com/en/tools/gitlab/hsclashr/sentinela
+    image: https://assets.kitploit.com/production/public/tools/67475/7ed1c3f44ba428463da6af3d814b75bb4fd2901ea9d181ee5bf57ddd7a3dd96a-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - honeypot
+    - Rust
+    - Threat Intel
+    rationale: New open-source blue-team and network-defense tool with inspectable Rust source.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: caf78f1dbb73
+    cluster_key: and-and-blocking-dpi-firewall-honeypot-intel-nids-rust-sentinela-threat-with
+    coverage:
+    - title: Sentinela
+      url: https://kitploit.com/en/tools/gitlab/hsclashr/sentinela
+      source: KitPloit
+      published: '2026-12-22T04:02:04+00:00'
+    published: '2026-12-22T04:02:04+00:00'
+  - id: 182392ffcf73
+    rank: 3
+    title: 'GHOSTS: Free open-source user simulation framework for cyber training'
+    summary: GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework
+      from Carnegie Mellon University's Software Engineering Institute that fills a network with simulated
+      users. The fake users operate Office applications, browse the web and connect to remote machines
+      for cyber training, exercises and research.
+    url: https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/12/17064547/ghosts-framework-1500.webp
+    sources:
+    - Help Net Security
+    labels:
+    - security tools
+    - open source
+    - education
+    - red team
+    rationale: Usable open-source framework for cyber ranges and training environments.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 182392ffcf73
+    cluster_key: cyber-for-framework-free-ghosts-open-simulation-source-training-user
+    coverage:
+    - title: 'GHOSTS: Free user simulation framework for cyber training and exercise'
+      url: https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework
+      source: Help Net Security
+      published: '2026-12-23T06:30:17+00:00'
+    published: '2026-12-23T06:30:17+00:00'
+  - id: 2d2d924681f8
+    rank: 4
+    title: atomdrift-project/scan v3.1.0 adds Perl data-flow tracing and safer SquashFS decoding
+    summary: The v3.1.0 release adds real data-flow tracing for Perl, following %ENV reads, string interpolation,
+      file handles and loops into dangerous calls. It also fixes a SquashFS memory-exhaustion issue tracked
+      as RUSTSEC-2026-0344 by enforcing decoder limits.
+    url: https://github.com/atomdrift-project/scan/releases/tag/v3.1.0
+    image: https://opengraph.githubassets.com/617a23aa8496ae8ed16e0a945c91bced7818650c8021e6216212056eefd66899/atomdrift-project/scan/releases/tag/v3.1.0
+    sources:
+    - GitHub
+    labels:
+    - security tools
+    - open source
+    - Scanner
+    - vulnerability
+    rationale: Concrete scanner release with new language analysis and a security fix.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2d2d924681f8
+    cluster_key: adds-and-atomdrift-data-decoding-flow-perl-project-safer-scan-squashfs-tracing
+    coverage:
+    - title: Release v3.1.0 · atomdrift-project/scan
+      url: https://github.com/atomdrift-project/scan/releases/tag/v3.1.0
+      source: GitHub
+      published: '2026-12-23T07:04:26.589355+00:00'
+    published: '2026-12-23T07:04:26.589355+00:00'
+  - id: 170cd40ecb03
+    rank: 5
+    title: bla bla-agents 3.10.19 hardens code and models against AI reverse-engineering agents
+    summary: bla bla-agents 3.10.19 protects binaries, Electron ASAR archives, JavaScript, WASM, Python
+      and model files from AI reverse-engineering agents. It uses decoy metadata, budget exhaustion and
+      runtime-equivalent shields as defensive measures.
+    url: https://kitploit.com/en/posts/bla-7c8e985c12b922d5
+    image: https://assets.kitploit.com/production/public/tools/58575/fd9b31a42d7d5dc655cdb37ab6f4fe19ea04f24d659827cbcbe3b18ebec262f4-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - AI security
+    - reverse engineering
+    rationale: New defensive tooling aimed at resisting automated reverse engineering.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 170cd40ecb03
+    cluster_key: against-agents-agents-and-bla-bla-code-engineering-hardens-models-reverse
+    coverage:
+    - title: bla bla-agents-3.10.19
+      url: https://kitploit.com/en/posts/bla-7c8e985c12b922d5
+      source: KitPloit
+      published: '2026-12-23T01:50:58+00:00'
+    published: '2026-12-23T01:50:58+00:00'
+  - id: 961dbc37088a
+    rank: 6
+    title: Offline scanner finds secrets leaked into Cursor and Claude Code logs
+    summary: A Show HN project offers a roughly 10-second offline scanner for secrets that have leaked
+      into Cursor and Claude Code logs. It is a lightweight utility for checking AI coding tool logs before
+      they expose credentials.
+    url: https://tools.imuxuan.com/agent-leak-scan
+    image: https://tools.imuxuan.com/apple-touch-icon.png
+    sources:
+    - Show HN
+    labels:
+    - security tools
+    - Secrets Scanning
+    - AI agents
+    rationale: Practical, focused scanner for credential leakage in AI coding workflows.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 961dbc37088a
+    cluster_key: and-claude-code-cursor-finds-into-leaked-logs-offline-scanner-secrets
+    coverage:
+    - title: 'Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs'
+      url: https://tools.imuxuan.com/agent-leak-scan
+      source: Show HN
+      published: '2026-12-23T01:30:46+00:00'
+    published: '2026-12-23T01:30:46+00:00'
+  - id: a0b535820be4
+    rank: 7
+    title: 'Vault v2.2.3: Secrets management and privileged access platform update'
+    summary: KitPloit tracks Vault v2.2.3, a new release of the secrets management tool that provides
+      encryption as a service and privileged access management. Security teams can use it to centralize
+      secrets and access controls.
+    url: https://kitploit.com/en/posts/vault-3d78e3d96d4f1ac4
+    image: https://assets.kitploit.com/production/public/tools/3483/71f7d3dd33330158ec748ca22c865bfea9f2f8dc0ca778ff88ec6ca33a0cfe12.png
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - authentication
+    rationale: Release of a widely used secrets-management and privileged-access platform.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a0b535820be4
+    cluster_key: access-and-management-platform-privileged-secrets-update-vault
+    coverage:
+    - title: vault v2.2.3
+      url: https://kitploit.com/en/posts/vault-3d78e3d96d4f1ac4
+      source: KitPloit
+      published: '2026-12-22T05:48:27+00:00'
+    published: '2026-12-22T05:48:27+00:00'
+  supply_chain:
+  - id: 0eb6addff7f5
+    rank: 1
+    title: PyMilvus 3.0.6 compromised on PyPI with credential stealer
+    summary: Attackers compromised version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector
+      database, and published it to PyPI through the project's release pipeline. The package contains
+      a credential stealer that collects cloud credentials, source-control tokens, environment variables,
+      shell histories and authentication material for AI developer tools. The release and tag have been
+      removed; developers should check lockfiles, CI caches and Python environments for pymilvus 3.0.6
+      and rotate any credentials exposed on hosts that installed it.
+    url: https://socket.dev/blog/pymilvus-compromise
+    image: https://cdn.sanity.io/images/cgdhsj6q/production/fa1cd598830410157fa3b94aff31f416623b4ca9-2034x1144.png?w=1000&q=95&fit=max&auto=format
+    sources:
+    - Socket Threat Intel
+    - GitHub
+    - The Hacker News
+    - blog.piwheels.org
+    labels:
+    - pypi
+    - malicious-package
+    - supply-chain
+    - Credential Theft
+    rationale: Concrete compromise of a widely used Python SDK, with named package/version and credential-theft
+      impact; combines official issue and press coverage.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0eb6addff7f5
+    cluster_key: compromised-credential-pymilvus-pypi-stealer-with
+    coverage:
+    - title: PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials
+      url: https://socket.dev/blog/pymilvus-compromise
+      source: Socket Threat Intel
+      published: '2026-12-22T08:57:00+00:00'
+    - title: '[SECURITY] pymilvus 3.0.6 was compromised (now removed from PyPI): credential stealer in
+        pymilvus/__init__.py, released via sre-ci-robot · Issue #4037 · milvus-io/pymilvus'
+      url: https://github.com/milvus-io/pymilvus/issues/4037
+      source: GitHub
+      published: '2026-12-23T07:04:26.589355+00:00'
+    - title: Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials
+      url: https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+      source: The Hacker News
+      published: '2026-12-22T14:53:38+00:00'
+    - title: Malicious PyPI packages targeting piwheels builders
+      url: https://blog.piwheels.org/2026/12/malicious-pypi-packages-targeting-piwheels-builders
+      source: blog.piwheels.org
+      published: '2026-12-22T13:20:00+00:00'
+    published: '2026-12-22T08:57:00+00:00'
+  - id: 2d80a47fcf08
+    rank: 2
+    title: Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
+    summary: Attackers opened unmerged pull requests that executed code in CI and preview builds for about
+      20 open-source projects, including Google's Gemini CLI, Supabase, nodejs.org, MUI and tRPC. A script
+      in the Gemini CLI test jobs captured an API key into an encrypted file anyone could download; no
+      stolen secret has been confirmed. Maintainers and teams with secrets in Vercel or Netlify preview-build
+      environments should audit build logs, rotate exposed CI credentials and restrict untrusted PR workflows.
+    url: https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg
+    sources:
+    - The Hacker News
+    - opensourcemalware.com
+    - CyberSecureToday
+    labels:
+    - CI/CD
+    - supply-chain
+    - open source
+    - developer tools
+    rationale: Pure CI/CD supply-chain compromise affecting multiple widely used projects, with concrete
+      secret exposure and action for maintainers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2d80a47fcf08
+    cluster_key: and-attackers-builds-cli-code-gemini-malicious-other-pull-run-unmerged-via
+    coverage:
+    - title: Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
+      url: https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html
+      source: The Hacker News
+      published: '2026-12-21T12:21:36+00:00'
+    - title: Vercel and Netlify Preview Builds Ran Attacker Code Without a Merge
+      url: https://opensourcemalware.com/blog/github-attack-google-supabase
+      source: opensourcemalware.com
+      published: '2026-12-21T11:34:00+00:00'
+    - title: Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
+      url: https://cybersecuretoday.com/article/attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerged-pull-re
+      source: CyberSecureToday
+      published: '2026-12-21T20:00:00+05:30'
+    published: '2026-12-21T12:21:36+00:00'
+    is_carryover: true
+  - id: 61f90ba3d805
+    rank: 3
+    title: Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering
+      Pages
+    summary: 'Reflectiz found a payment-card skimmer in ArrowPOS''s shared JavaScript: a single 196-byte
+      line added to app.js loads skimming code on cart pages across 290 restaurant ordering pages. Restaurants
+      using ArrowPOS online ordering should audit the script and third-party code on their ordering sites,
+      and customers should check card statements for unauthorized charges.'
+    url: https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-d211e0068d-payment-security-1600x900.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - card-skimming
+    - third-party-script
+    - Software Supply Chain
+    rationale: Concrete third-party script compromise with named vendor and affected pages; immediate
+      check for merchants.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 61f90ba3d805
+    cluster_key: 290-arrowpos-card-code-exposing-finds-hidden-ordering-payment-reflectiz-restaurant-skimmer
+    coverage:
+    - title: Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering
+        Pages
+      url: https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages
+      source: Cybersecurity News
+      published: '2026-12-22T01:31:25+00:00'
+    published: '2026-12-22T01:31:25+00:00'
+    is_carryover: true
+  threats:
+  - id: 52e84905913e
+    rank: 1
+    title: Australia attributes Woolworths disruption wave to criminal groups, not state actors
+    summary: Australian authorities said criminal groups, not state actors, are behind a wave of cyberattacks
+      that notably disrupted Woolworths' online shopping and grocery deliveries. The attribution adds
+      context to the Woolworths incident and points defenders toward cybercrime activity rather than state-sponsored
+      operations.
+    url: https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
+    image: https://www.securityweek.com/wp-content/uploads/2026/12/Australia.jpeg
+    sources:
+    - SecurityWeek
+    labels:
+    - cybercrime
+    - investigation
+    rationale: Official attribution for the cyberattack wave that disrupted Woolworths, materially updating
+      earlier coverage.
+    is_update: true
+    supersedes: a996d60b39fd
+    what_changed: Australian authorities attributed the wave of cyberattacks, including the Woolworths
+      disruption, to criminal groups rather than state actors.
+    cluster: '318786749712'
+    cluster_key: actors-attributes-australia-criminal-disruption-groups-not-state-wave-woolworths
+    coverage:
+    - title: Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks
+      url: https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
+      source: SecurityWeek
+      published: '2026-12-22T13:33:46+00:00'
+    published: '2026-12-22T13:33:46+00:00'
+  - id: 79ad6ab01c18
+    rank: 2
+    title: Cyberattack disrupts Libyan state-owned telecom and government services
+    summary: Libya Telecom and Technology and government responders said they were working to contain
+      an attack on the state-owned provider, determine its origin and restore affected services. The incident
+      disrupted government services and is an active critical-infrastructure cyberattack; details on the
+      actor and technique remain limited.
+    url: https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted
+    image: http://cms.therecord.media/uploads/tripoli_libya_ahmed_almakhzanji_unsplash_475972fee4.jpg
+    sources:
+    - The Record
+    labels:
+    - critical infrastructure
+    - cyberattack
+    - government
+    rationale: Active attack on national telecom infrastructure with service disruption; lower confidence
+      because technical detail is limited.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 79ad6ab01c18
+    cluster_key: and-cyberattack-disrupts-government-libyan-owned-services-state-telecom
+    coverage:
+    - title: Hackers target Libyan state-owned telecom provider, disrupting government services
+      url: https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted
+      source: The Record
+      published: '2026-12-21T15:00:00+00:00'
+    published: '2026-12-21T15:00:00+00:00'
+    is_carryover: true
+  - id: 973ff2935480
+    rank: 3
+    title: Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+    summary: Threat actors are replying to GitHub bug reports with tailored fake 'fixes' that trick developers
+      into running a PowerShell command which installs malware. The comments have appeared on issues in
+      OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. Developers
+      should treat unsolicited fix comments in issue threads as untrusted and avoid running commands they
+      suggest.
+    url: https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - github
+    - social engineering
+    - malware
+    rationale: New in-the-wild malware delivery campaign abusing GitHub issue threads on prominent AI
+      coding-tool repositories; defenders and developers can act on it immediately. Not covered by any
+      previously published story (distinct from earlier fake-repository and AI Hulud config-planting campaigns).
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 973ff2935480
+    cluster_key: claude-code-codex-fake-fixes-github-issues-malware-openai-push
+    coverage:
+    - title: Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+      url: https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware
+      source: BleepingComputer
+      published: '2026-12-19T15:26:32+00:00'
+    published: '2026-12-19T15:26:32+00:00'
+    is_carryover: true
+  vulnerabilities:
+  - id: 50607c8d51cc
+    rank: 1
+    title: Trellix patches three HX appliance flaws tied to zero-day attacks
+    summary: Trellix has patched three critical vulnerabilities in its HX appliances that were linked
+      to zero-day attacks, SecurityWeek reports. The company released fixes, but it is not yet clear how
+      many of the flaws were exploited before patches were available. Administrators running Trellix HX
+      appliances should apply the updates and check for signs of compromise; the report did not include
+      CVE identifiers in the available excerpt.
+    url: https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks
+    image: https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg
+    sources:
+    - SecurityWeek
+    - Rapid7
+    labels:
+    - zero-day
+    - exploited in the wild
+    - patch
+    - Critical Vulnerability
+    rationale: Exploited zero-day flaws in enterprise security appliances, with fixes available.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 50607c8d51cc
+    cluster_key: appliance-attacks-day-flaws-patches-three-tied-trellix-zero
+    coverage:
+    - title: Critical Trellix Vulnerabilities Linked to Zero-Day Attacks
+      url: https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks
+      source: SecurityWeek
+      published: '2026-12-23T06:47:22+00:00'
+    - title: 'CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple
+        CVEs'
+      url: https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx
+      source: Rapid7
+      published: '2026-12-22T17:17:56+00:00'
+    published: '2026-12-23T06:47:22+00:00'
+  - id: 7ebc1d7d7c31
+    rank: 2
+    title: CISA adds Apple iOS zero-day CVE-2026-145459 to KEV with Dec. 25 deadline
+    summary: CISA added CVE-2026-145459, a SQL injection flaw in Apple's MobileBackup that can execute
+      arbitrary code when processing a maliciously crafted SQLite database, to its Known Exploited Vulnerabilities
+      catalog on December 22. Federal agencies must remediate by December 25. Apple has released iOS 27.3.1
+      and iPadOS 27.3.1 to fix the issue, which Apple said may have been exploited in sophisticated targeted
+      attacks; iPhone and iPad users should update immediately.
+    url: https://nvd.nist.gov/vuln/detail/CVE-2026-145459
+    image: ''
+    sources:
+    - CISA KEV
+    - CISA
+    - TechPulse Wire
+    labels:
+    - CISA KEV
+    - Apple
+    - exploited in the wild
+    - zero-day
+    - patch
+    rationale: CISA KEV addition for an already-patched, actively exploited iOS zero-day sets a federal
+      remediation deadline.
+    is_update: true
+    supersedes: 020fbc495886
+    what_changed: CISA added CVE-2026-145459 to the Known Exploited Vulnerabilities catalog on December
+      22, setting a December 25 federal remediation deadline; the earlier story covered Apple's patch
+      and reported targeted exploitation.
+    cluster: 020fbc495886
+    cluster_key: 145459-2026-adds-apple-cisa-cve-day-dec-ios-kev-with-zero
+    coverage:
+    - title: 'CISA adds CVE-2026-145459 to Known Exploited Vulnerabilities: Apple iOS and iPadOS SQL Injection
+        Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-145459
+      source: CISA KEV
+      published: '2026-12-22T12:00:00+00:00'
+    - title: CISA Adds Two Known Exploited Vulnerabilities to Catalog
+      url: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
+      source: CISA
+      published: '2026-12-22T12:00:00+00:00'
+    - title: 'Actively Exploited Vulnerabilities: Patch These Now (December 22, 2026)'
+      url: https://thetechpulsewire.com/security-patches-this-week
+      source: TechPulse Wire
+      published: '2026-12-23T07:04:26.589355+00:00'
+    published: '2026-12-22T12:00:00+00:00'
+  - id: c15946de97e5
+    rank: 3
+    title: OpenWrt patches 13-year-old uhttpd flaw that can give root access
+    summary: OpenWrt 25.12.7 fixes a critical flaw in uhttpd, the web server enabled by default alongside
+      the LuCI interface, that lets anyone able to reach a router's web interface run commands as root
+      without logging in. The default firewall blocks internet access to the web server, so routers with
+      exposed or LAN-accessible management interfaces are at risk. OpenWrt users should upgrade to 25.12.7
+      or later; the report did not name a CVE or report in-the-wild exploitation.
+    url: https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - patch
+    - RCE
+    - security update
+    - vulnerability
+    rationale: Critical root-level flaw in a widely used router OS, with a fixed release available.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c15946de97e5
+    cluster_key: access-can-flaw-give-old-openwrt-patches-root-that-uhttpd-year
+    coverage:
+    - title: OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access
+      url: https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
+      source: The Hacker News
+      published: '2026-12-22T08:51:20+00:00'
+    published: '2026-12-22T08:51:20+00:00'
+  - id: 68a8121e9650
+    rank: 4
+    title: Zero-click RCE chain in Google Messages enables device takeover
+    summary: A researcher chained a path traversal flaw with several other issues in Google Messages to
+      achieve remote code execution on Android without any user interaction, Dark Reading reports. The
+      chain could open devices to takeover; the available excerpt does not name a CVE or state whether
+      a fix has shipped, so Android users should keep Google Messages updated and watch for advisories.
+    url: https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - Android
+    - RCE
+    - vulnerability
+    - Google
+    rationale: Zero-click RCE chain in a widely used Android messaging app.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 68a8121e9650
+    cluster_key: chain-click-device-enables-google-messages-rce-takeover-zero
+    coverage:
+    - title: Zero-Click RCE Chain Opens Devices to Takeover via Google Messages
+      url: https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages
+      source: Dark Reading
+      published: '2026-12-22T19:22:06+00:00'
+    published: '2026-12-22T19:22:06+00:00'
+  - id: 3812bc4feb98
+    rank: 5
+    title: Microsoft analyzes Node.js CVE-2026-143945 JSON.parse exploit path
+    summary: Microsoft Threat Intelligence published an analysis of CVE-2026-143945, the critical memory-corruption
+      flaw in Node.js 26's JSON.parse() that can crash servers and, under specific conditions, allow code
+      execution. The post covers how the exploit works, potential attack paths and mitigations. Node.js
+      fixed the flaw in 26.15.1; administrators should make sure all Node.js 26 deployments are upgraded.
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js
+    image: https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Malware-ransomware-1.jpg
+    sources:
+    - Microsoft Threat Intelligence
+    labels:
+    - patch
+    - security update
+    - vulnerability
+    - developer tools
+    rationale: Adds technical analysis and mitigation guidance for a critical Node.js flaw already patched
+      in 26.15.1.
+    is_update: true
+    supersedes: 3e851e430023
+    what_changed: Microsoft Threat Intelligence published a technical analysis of the JSON.parse memory-corruption
+      exploit, including how the exploit works, potential attack paths and mitigation guidance; the earlier
+      story covered the Node.js 26.15.1 fix.
+    cluster: 3e851e430023
+    cluster_key: 143945-2026-analyzes-cve-exploit-json-microsoft-node-parse-path
+    coverage:
+    - title: Defending against a critical JSON.parse vulnerability in Node.js
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js
+      source: Microsoft Threat Intelligence
+      published: '2026-12-23T02:43:08+00:00'
+    published: '2026-12-23T02:43:08+00:00'
