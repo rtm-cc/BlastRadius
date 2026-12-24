@@ -1,0 +1,1190 @@
+date: '2026-12-24'
+updated_at: '2026-12-24T07:09:41+00:00'
+topics:
+  ai_security:
+  - id: 123eaaf6e3de
+    rank: 1
+    title: CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix
+    summary: CISA added the exploited ServiceNow AI Platform sandbox-escape flaw to its KEV catalog and
+      set a Dec. 25 deadline for federal agencies to patch, warning them to check whether attackers compromised
+      systems first. The update gives the previously reported zero-day an urgent official remediation
+      deadline.
+    url: https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow
+    image: https://assets.infosecurity-magazine.com/webpage/og/9ec1c14b-4de6-4ec9-ae82-d66e757b5679.jpg
+    sources:
+    - Infosecurity Magazine
+    - CEO Economy
+    - GBHackers News
+    - CyberSecurityNews
+    - BleepingComputer
+    - SecurityWeek
+    - CISA
+    - The Hacker News
+    - CISA KEV
+    labels:
+    - AI Security
+    - CISA KEV
+    - active exploitation
+    - zero-day
+    - patch
+    rationale: Material official CISA KEV and deadline development on an already published AI Platform
+      zero-day; duplicate coverage collapsed.
+    is_update: true
+    supersedes: 879a5e266e63
+    what_changed: CISA added the flaw to its KEV catalog and set a Dec. 25 federal remediation deadline,
+      warning agencies to check for prior compromise.
+    cluster: 879a5e266e63
+    cluster_key: christmas-cisa-day-day-deadline-fix-for-servicenow-sets-zero
+    coverage:
+    - title: CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix
+      url: https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow
+      source: Infosecurity Magazine
+      published: '2026-12-23T14:00:00+00:00'
+    - title: CISA orders urgent fix for exploited ServiceNow AI zero-day before Christmas deadline
+      url: https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2s1R3cySU5hUW5GVXJGWVdSdVFWNkZWVm9XYWotN2lVVlNUNU9XTldiZUdEYTIwbWRIY2daUHZ5Y0RqODJqamlQd29YdDJOVGs3NUZIeHBUSEpzUnNnS2ZBazR3QWN0OUt0Z010aHh2VENMRGE2M09SNzlnV3NIcXkwZzE4d0RwNjBNOXJTZlNSamNCeWtlZDBjQW01Y3BCa0JZ
+      source: CEO Economy
+      published: '2026-12-23T15:35:40+00:00'
+    - title: Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code
+      url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ka0I5bm9lVENlMXEtTW15WHRIdG9GS1h5ejl3RW1takVnR0pFRG1ndVZFUzFFeG92RGV3WDNQbk84cFFmYi0yeEItajBkOTdsLWx1d0JpU2JnWUw3N2NRYk9YQ0bSAWpBVV95cUxNUkJHSnJzVkJkaW11VDc1ak45TTVuemM2SXd2anRBbi1BTzFfVy1WWDFDZnJXd0NFY1dQMXVubTRqS3JzVmZxQTZRMEc5bkRLSWxXNGRpNHg5OTdaWEt3RjlpT29SeGdPRzRn
+      source: GBHackers News
+      published: '2026-12-23T13:26:39+00:00'
+    - title: Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login
+      url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUSnE3LTNNYlNjMWEyVk5Ia0NGcm9FRy1vZVdGSzMxTm5STllSdjJ0S1lVQ3NxMDRBcGZEOENjYjJsWEM1UHlvOHlPNThieXBLdl84cllUclFBV0RBUDIzTkI4MNIBaEFVX3lxTE42Z0sxS0treFNNd1IwcnF0RHlIR0FsUzduTWtsZEdvWFFyR1hIZ3dWNVlyX1FUSkVxa3FTRDU3OUZ1TzhCVC1UdE9CTlhlRTVGcFVyXzMxRnV6eXhHOU5FWTNHM1A1aDZi
+      source: CyberSecurityNews
+      published: '2026-12-23T11:38:50+00:00'
+    - title: ServiceNow warns of AI Platform zero-day exploited in attacks
+      url: https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks
+      source: BleepingComputer
+      published: '2026-12-23T09:34:17+00:00'
+    - title: ServiceNow warns of AI Platform zero-day exploited in attacks
+      url: https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEZ2bF85M25wQXBsWHBQWjZfTm14bHpRTTh1LUlKTXEtSURXdy1EZkl1Yldpa20wTjcyd3l0Z3BNUy1WZnJwWi1xSmc2R1ZoLXRCMDV6bFdlY0ljUGs0ekpCWWFnSnJzdjRGZTJ0WFJJUFd5LXlKZHpPVkVTeG90aUxrbzItWUJCQ1VqYmNZWjdTaGhBZEktZ2liZU1seWZ6Y1dPWWNacXk0a0pBOXfSAbMBQVVfeXFMT0xic3JKVnBab0l1QmUzQklmc21PRUNCTXRYOC1nbnBUdEMzcmEwT3lhaUI1ODBVZV9NOVVHWFV5dTNpcHZkdnQ0V1oxTllSY05XZEg0bWF6bkxVY25nRTN0dlFMeHhlbjdQU0ttajU1UUNRVm1EZWJEc3AydFN6b3piQVFRQXFvVjU4YV81SkN6RHpweGNwS0UwSzdSeGlpWmwyd1FQTlNYUm8tWUdodXd0eFE
+      source: BleepingComputer
+      published: '2026-12-23T09:34:17+00:00'
+    - title: CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day
+      url: https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day
+      source: SecurityWeek
+      published: '2026-12-23T09:22:29+00:00'
+    - title: CISA Adds Four Known Exploited Vulnerabilities to Catalog
+      url: https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog
+      source: CISA
+      published: '2026-12-23T12:00:00+00:00'
+    - title: Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
+      url: https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html
+      source: The Hacker News
+      published: '2026-12-24T05:48:28+00:00'
+    - title: 'CISA adds CVE-2026-156441 to Known Exploited Vulnerabilities: Quantum CatDV Server Missing
+        Authentication for Critical Function Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-156441
+      source: CISA KEV
+      published: '2026-12-23T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-156442 to Known Exploited Vulnerabilities: Quantum CatDV Server Improper
+        Neutralization of Special Elements used in an SQL Command Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-156442
+      source: CISA KEV
+      published: '2026-12-23T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-125615 to Known Exploited Vulnerabilities: Six Apart Movable Type OS
+        Command Injection Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-125615
+      source: CISA KEV
+      published: '2026-12-23T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-144980 to Known Exploited Vulnerabilities: Six Apart Movable Type Observable
+        Discrepancy Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-144980
+      source: CISA KEV
+      published: '2026-12-23T12:00:00+00:00'
+    - title: Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords
+      url: https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html
+      source: The Hacker News
+      published: '2026-12-23T16:09:00+00:00'
+    published: '2026-12-23T14:00:00+00:00'
+  - id: 279dbb9881aa
+    rank: 2
+    title: PewDiePie's Odysseus AI agent hit by critical prompt injection flaw
+    summary: Researchers found a critical prompt-injection flaw in PewDiePie's “uncensored” Odysseus AI
+      agent that can let malicious RSS headlines and calendar invites execute commands. No stable-version
+      patch was available, though a development-build fix exists and stable users were told they could
+      pause check-ins.
+    url: https://news.google.com/rss/articles/CBMi1gJBVV95cUxNbUEyUjVNWW9SZWdlM3ZfVHVpRFJIRUtuQ2VBQ0hMNG1TNldRUFZpRE4zdGRuM3B1QU01RTlfbDVXVkFHMUFibGpYZmh2OEtMbVVQYnNzZ21xQWRQRnB3SS10RWFXNkprUk1ZYnh5ZHNZc1dHWkhYcGNEeDhVa3IwaFVCTi1SWjl3ZEpLNWwyNmk5OHJuNUFxM3JnVHNlTGU2SVY1VDZMdC1HR1Y3UkY0MXktLTZpa2ljUkQyV3NZUEdNSThpdktfdS1oMVpYR1J0NVVsME5RcERzMEdCZVFPY1RhSXNpMFpRQUtfTUFyOWMxc2N5c2NyWUtjZUdRX0dNV2hzMEp4NHBkZ0FnYjJ2OEFuWDNvdFR0OV85d2ZTR0hqYTVQeUNvQnVlYXBXSzdKQS1hQUtWU0diOHF4eHRnRllIU0QxMkZUYXpjcG1FZ2hDdnBVX0E
+    image: ''
+    sources:
+    - Tom's Hardware
+    - BigGo Finance
+    - Windows Forum
+    - MLQ.ai
+    labels:
+    - AI Security
+    - prompt injection
+    - AI agents
+    - vulnerability
+    rationale: Clear prompt-injection flaw in a deployed AI agent, with four duplicate reports collapsed
+      to the strongest lead.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 279dbb9881aa
+    cluster_key: agent-critical-flaw-hit-injection-odysseus-pewdiepie-prompt
+    coverage:
+    - title: PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw — RSS headlines
+        and calendar invites can execute malicious commands, with no stable patch yet
+      url: https://news.google.com/rss/articles/CBMi1gJBVV95cUxNbUEyUjVNWW9SZWdlM3ZfVHVpRFJIRUtuQ2VBQ0hMNG1TNldRUFZpRE4zdGRuM3B1QU01RTlfbDVXVkFHMUFibGpYZmh2OEtMbVVQYnNzZ21xQWRQRnB3SS10RWFXNkprUk1ZYnh5ZHNZc1dHWkhYcGNEeDhVa3IwaFVCTi1SWjl3ZEpLNWwyNmk5OHJuNUFxM3JnVHNlTGU2SVY1VDZMdC1HR1Y3UkY0MXktLTZpa2ljUkQyV3NZUEdNSThpdktfdS1oMVpYR1J0NVVsME5RcERzMEdCZVFPY1RhSXNpMFpRQUtfTUFyOWMxc2N5c2NyWUtjZUdRX0dNV2hzMEp4NHBkZ0FnYjJ2OEFuWDNvdFR0OV85d2ZTR0hqYTVQeUNvQnVlYXBXSzdKQS1hQUtWU0diOHF4eHRnRllIU0QxMkZUYXpjcG1FZ2hDdnBVX0E
+      source: Tom's Hardware
+      published: '2026-12-23T15:51:50+00:00'
+    - title: Prompt Injection Vulnerability Found in PewDiePie's AI Agent "Odysseus," Stable Version Remains
+        Unpatched
+      url: https://news.google.com/rss/articles/CBMidkFVX3lxTE5FNE1sd29FNjZVbzlodEZEU0dGSU45UEU1U0ZoV0tlSWNaOFZFbnpDNzV6UXlLdXZjZWtvSEZHYm44Xy1QdUIweEtrRVBtaXNlSHhKYm9GWVVNaUdMOGt5UDJBVmRWenNoSV9fRWpYXzUyU0hxb2c
+      source: BigGo Finance
+      published: '2026-12-24T03:35:00+00:00'
+    - title: Odysseus AI Prompt-Injection Fix Available in Dev Build; Stable Users Can Pause Check-Ins
+      url: https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWwzVTJaRkZXQU1MOERuNktNOU9JUHRnMVAzZFpicHp1cTRrV0ZudnpxbDRDWGpacnNzeGJFYWJYR0JUemhwTjBPS212TGxWbjlkWUVrb1N6SGZLMS1JQnkyNE9SNm93M0pUZWV1Vjl6eGxaTVBqNXVSRTd2LWZlR3ZwY2xSWDlsNkFlWEtZWGxIQk40N0tLaHZyYWd3ekY4QVJGcl9Jc1JwVXNhVGRNNVBna0tuQjlCNVd1UmRpY0VlSEZl
+      source: Windows Forum
+      published: '2026-12-24T01:12:21+00:00'
+    - title: PewDiePie's Odysseus AI agent has a critical prompt injection flaw
+      url: https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0psd3ZRRGNLVm5La0pVM2tUTUFES1I1cHRORmhnRVduX3dldHRQeXE2d2NPTWtGMEJmdUp2eTdVWVRwZGoyMjhZZjZUa2tkbmdvTENrVC1IVmoxbjVtdXVqbXhybTFCd3pTeEhwc1VvRlN1c05BQmJBUGxDRzNOQ1hPN3p5WTd2OXFlVE9ncGcxV2FvTkFack5CU0llQ1ppckJKdlUzMmxvejNu
+      source: MLQ.ai
+      published: '2026-12-23T16:59:19+00:00'
+    published: '2026-12-23T15:51:50+00:00'
+  - id: a0a6a8220746
+    rank: 3
+    title: 'Behind the prompts: what agentic attackers'' own conversations reveal'
+    summary: Microsoft Threat Intelligence examined agentic attackers' own conversations, mapping how
+      AI agents were configured, the economics of agentic offensive frameworks, and an estimated inference
+      cost of about $30 across 25 targets and 1.6 billion tokens. The operator-side data shows how agentic
+      attacks are planned and run.
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal
+    image: https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png
+    sources:
+    - Microsoft Threat Intelligence
+    labels:
+    - AI Security
+    - AI agents
+    - AI cybercrime
+    - threat intelligence
+    rationale: Original threat-intelligence research with concrete operational and cost data on agentic
+      attacks.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a0a6a8220746
+    cluster_key: agentic-attackers-behind-conversations-own-prompts-reveal-the-what
+    coverage:
+    - title: 'Behind the prompts: What agentic attackers’ own conversations reveal'
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal
+      source: Microsoft Threat Intelligence
+      published: '2026-12-23T22:22:29+00:00'
+    published: '2026-12-23T22:22:29+00:00'
+  - id: 27acc5f90bdf
+    rank: 4
+    title: Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance
+      and mailbox access
+    summary: Microsoft attributed the Ivanti-related campaign to Storm-3429 using agentic offensive frameworks
+      and said attackers created their own application secrets in customer Microsoft tenants, signing
+      in with them for Graph reconnaissance and mailbox access. That means rotating the stolen Ivanti
+      credentials alone may not evict the attackers.
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access
+    image: https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_AI-agents.jpg
+    sources:
+    - Microsoft Threat Intelligence
+    - The Hacker News
+    - Help Net Security
+    - Infosecurity Magazine
+    - Cybersecurity News
+    - Have I Been Pwned
+    - DataBreaches.net
+    - BleepingComputer
+    - The Record
+    labels:
+    - AI Security
+    - AI agents
+    - Credential Theft
+    - threat intelligence
+    rationale: Material new attribution and technical detail on an AI-assisted breach already covered
+      in Breaches; this update names the earlier card.
+    is_update: true
+    supersedes: e6e2691befe1
+    what_changed: Microsoft attributed the campaign to Storm-3429 using agentic offensive frameworks and
+      reported attackers created their own application secrets in customer Microsoft tenants, signing
+      in with them, so rotating stolen credentials alone may not remove access.
+    cluster: e6e2691befe1
+    cluster_key: 3429-and-aofs-credentials-for-graph-integration-ivanti-microsoft-storm-targets-uses
+    coverage:
+    - title: Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance
+        and mailbox access
+      url: https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access
+      source: Microsoft Threat Intelligence
+      published: '2026-12-23T03:35:12+00:00'
+    - title: Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created
+      url: https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html
+      source: The Hacker News
+      published: '2026-12-23T08:06:55+00:00'
+    - title: AI-driven attack forces Ivanti to shut down its cloud ITSM platform
+      url: https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials
+      source: Help Net Security
+      published: '2026-12-23T09:18:19+00:00'
+    - title: Ivanti Takes ITSM Service Offline After ARTEX Attack
+      url: https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline
+      source: Infosecurity Magazine
+      published: '2026-12-23T10:00:00+00:00'
+    - title: Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins
+      url: https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html
+      source: The Hacker News
+      published: '2026-12-23T10:00:46+00:00'
+    - title: Fujifilm Cloud Breach May Have Exposed 15,761 Authentication Tokens and 684 Secrets
+      url: https://cybersecuritynews.com/fujifilm-cloud-breach
+      source: Cybersecurity News
+      published: '2026-12-24T03:53:36+00:00'
+    - title: Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach
+      url: https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html
+      source: The Hacker News
+      published: '2026-12-23T12:09:21+00:00'
+    - title: Stanley Black & Decker - 4,571,203 breached accounts
+      url: https://haveibeenpwned.com/Breach/StanleyBlackAndDecker
+      source: Have I Been Pwned
+      published: '2026-12-23T18:38:13+00:00'
+    - title: 'Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions'
+      url: https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions
+      source: DataBreaches.net
+      published: '2026-12-23T12:56:50+00:00'
+    - title: Casio says Yotpo breach exposed 1.35 million customer records
+      url: https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records
+      source: BleepingComputer
+      published: '2026-12-23T20:56:29+00:00'
+    - title: 1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach
+      url: https://cybersecuritynews.com/casio-yotpo-data-breach
+      source: Cybersecurity News
+      published: '2026-12-24T02:53:01+00:00'
+    - title: Fidelity becomes latest UK investment platform to report data breach
+      url: https://therecord.media/fidelity-uk-investment-platform-data-breach
+      source: The Record
+      published: '2026-12-23T16:30:00+00:00'
+    - title: Fidelity International Data Breach Exposes Personal Information Through Email Platform
+      url: https://cybersecuritynews.com/fidelity-international-data-breach
+      source: Cybersecurity News
+      published: '2026-12-23T12:16:21+00:00'
+    - title: Game marketplace itch.io discloses data breach affecting early users
+      url: https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users
+      source: BleepingComputer
+      published: '2026-12-23T13:54:39+00:00'
+    published: '2026-12-23T03:35:12+00:00'
+  - id: 5daba11117d1
+    rank: 5
+    title: Mercury Agent flaw let injected text run blocked shell commands
+    summary: A command-injection bug in Cosmic Stack Labs' Mercury Agent allowed injected text to bypass
+      approval checks by chaining commands onto auto-approved prefixes, according to NVD. The flaw shows
+      how prompt and command injection can slip blocked shell actions past an AI agent's approval gate.
+    url: https://theagentictimes.org/vulnerabilities/mercury-agent-flaw-let-injected-text-run-blocked-shell-commands
+    image: https://ybamsrodvfeusbwhzbuj.supabase.co/storage/v1/object/public/article-images/a887b198-b2d1-4cd5-9a8e-dfe93a677bc2/illustration-1798052826921.jpg
+    sources:
+    - theagentictimes.org
+    labels:
+    - AI Security
+    - prompt injection
+    - AI agents
+    - vulnerability
+    rationale: Specific, reproducible AI-agent approval-bypass flaw.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5daba11117d1
+    cluster_key: agent-blocked-commands-flaw-injected-let-mercury-run-shell-text
+    coverage:
+    - title: Mercury Agent flaw let injected text run blocked shell commands
+      url: https://theagentictimes.org/vulnerabilities/mercury-agent-flaw-let-injected-text-run-blocked-shell-commands
+      source: theagentictimes.org
+      published: '2026-12-23T19:07:08.434000+00:00'
+    published: '2026-12-23T19:07:08.434000+00:00'
+  - id: 6a4baad86c54
+    rank: 6
+    title: AI-assisted campaign targets aerospace and defense firms in US, Europe
+    summary: An AI-assisted campaign targeted more than 130 organizations, including component suppliers,
+      weapons manufacturers and policy institutions in the U.S. and Europe. SecurityWeek reports the activity
+      hit aerospace and defense firms and allied policy organizations.
+    url: https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe
+    image: https://www.securityweek.com/wp-content/uploads/2023/11/AI_Risks.jpg
+    sources:
+    - SecurityWeek
+    labels:
+    - AI Security
+    - AI cybercrime
+    - targeted attacks
+    - threat intelligence
+    rationale: Real-world AI-assisted targeting of a strategic sector.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6a4baad86c54
+    cluster_key: aerospace-and-assisted-campaign-defense-europe-firms-targets
+    coverage:
+    - title: AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe
+      url: https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe
+      source: SecurityWeek
+      published: '2026-12-23T13:49:52+00:00'
+    published: '2026-12-23T13:49:52+00:00'
+  - id: ed8f08c49a09
+    rank: 7
+    title: Attacker uses AI to hijack five gaming and software download sites
+    summary: A Russian-language operator used an AI-powered penetration-testing tool to compromise five
+      gaming and software download sites and replace legitimate downloads with malware that gave remote
+      access to infected Windows computers. The affected sites include Vimm's Lair, MyRealGames and Ziperto.
+    url: https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - AI Security
+    - AI cybercrime
+    - malware
+    - Windows Malware
+    rationale: Concrete case of an AI pentesting tool used to compromise sites and distribute malware.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ed8f08c49a09
+    cluster_key: and-attacker-download-five-gaming-hijack-sites-software-uses
+    coverage:
+    - title: Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware
+      url: https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html
+      source: The Hacker News
+      published: '2026-12-23T15:29:06+00:00'
+    published: '2026-12-23T15:29:06+00:00'
+  - id: 4ea5d57c39ae
+    rank: 8
+    title: Cybercriminals weaponize AI in Android malware
+    summary: Zscaler ThreatLabz says cybercriminals are integrating generative AI into Android malware
+      beyond code generation, including malware distribution and control of infected devices. Its report
+      cites PromptSpy and nearly 22 million blocked Android malware transactions between September 2025
+      and August 2026.
+    url: https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2024/08/15155020/android-1500.webp
+    sources:
+    - Help Net Security
+    labels:
+    - AI Security
+    - AI cybercrime
+    - Android
+    - malware
+    rationale: New research on AI-enabled Android malware operations.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4ea5d57c39ae
+    cluster_key: android-cybercriminals-malware-weaponize
+    coverage:
+    - title: Cybercriminals find new ways to weaponize AI in Android malware
+      url: https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report
+      source: Help Net Security
+      published: '2026-12-24T06:00:09+00:00'
+    published: '2026-12-24T06:00:09+00:00'
+  breaches:
+  - id: 6d4e1974cae9
+    rank: 1
+    title: Voya Financial discloses breach exposing financial advisors' data, including SSNs
+    summary: Voya Financial disclosed that attackers accessed two of its online portals in October and
+      stole personal information belonging to thousands of financial advisors, including Social Security
+      numbers. The US insurer and financial-services firm is notifying affected advisors, who should watch
+      for identity theft and fraud and consider credit monitoring.
+    url: https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg
+    sources:
+    - BleepingComputer
+    - SecurityWeek
+    - The Record
+    labels:
+    - data breach
+    - Breach Notice
+    rationale: Confirmed breach at a named financial firm exposing highly sensitive SSNs of thousands
+      of advisors.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6d4e1974cae9
+    cluster_key: advisors-breach-data-discloses-exposing-financial-financial-including-ssns-voya
+    coverage:
+    - title: Financial services giant Voya discloses data breach affecting advisors
+      url: https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info
+      source: BleepingComputer
+      published: '2026-12-23T10:40:05+00:00'
+    - title: Voya Financial Discloses Data Breach Impacting Thousands
+      url: https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands
+      source: SecurityWeek
+      published: '2026-12-23T09:15:10+00:00'
+    - title: City of Omaha confirms ransomware attack as states declare cyber emergencies
+      url: https://therecord.media/omaha-cyberattack-ransomware-nebraska
+      source: The Record
+      published: '2026-12-23T20:00:00+00:00'
+    published: '2026-12-23T10:40:05+00:00'
+  - id: 80567c6862fa
+    rank: 2
+    title: Hackers test bank accounts after cyberattack on French accounting software firm Cegid
+    summary: Cegid, a Lyon-based maker of accounting and payroll software with about 750,000 customers
+      in 130 countries, said it is investigating a security problem affecting two of its services after
+      a cyberattack, with reports of hackers testing bank accounts. Customers whose data may have been
+      involved should review bank activity and credentials as a precaution.
+    url: https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm
+    image: http://cms.therecord.media/uploads/cegid_44f7111692.jpg
+    sources:
+    - The Record
+    labels:
+    - data breach
+    - Third-Party Breach
+    rationale: Security incident at a named software provider serving ~750,000 customers, with reports
+      of bank-account testing and potential financial risk.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 80567c6862fa
+    cluster_key: accounting-accounts-after-bank-cegid-cyberattack-firm-french-hackers-software-test
+    coverage:
+    - title: Hackers test bank accounts after cyberattack on French accounting software firm
+      url: https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm
+      source: The Record
+      published: '2026-12-23T14:33:00+00:00'
+    published: '2026-12-23T14:33:00+00:00'
+  - id: 27ca1b045483
+    rank: 3
+    title: Bangladesh Bank says 13 of 14 attacked financial institutions had servers knocked out
+    summary: Bangladesh Bank inspection teams found servers at 13 of the 14 banks and financial institutions
+      targeted in recent cyberattacks were non-functional, though some have begun partially restoring
+      digital services under National Cyber Security Agency directives. The scope points to a coordinated
+      campaign against the country's financial sector; customers should expect service disruption and
+      watch for fraud.
+    url: https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - banking
+    - cybercrime
+    rationale: Confirmed, wide-scope cyberattack incident affecting a named country's banks and financial
+      institutions.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 27ca1b045483
+    cluster_key: attacked-bangladesh-bank-financial-had-institutions-knocked-out-says-servers
+    coverage:
+    - title: 'Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh
+        Bank'
+      url: https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank
+      source: DataBreaches.net
+      published: '2026-12-23T12:31:05+00:00'
+    published: '2026-12-23T12:31:05+00:00'
+  fraud_phishing:
+  - id: 0a2201ee9544
+    rank: 1
+    title: Jamaica CIRT warns of fake Christmas invitations and greeting cards stealing passwords and
+      installing remote access
+    summary: Jamaica's national CIRT issued an advisory on two holiday phishing campaigns. One lure is
+      a QR-code “Christmas invitation” that serves a fake Microsoft sign-in page harvesting passwords;
+      the other is a fake greeting card whose script installs remote-access software on Windows devices.
+      Both arrive as ordinary festive messages an employee might expect to receive in December, making
+      them hard to screen. Staff should treat unexpected e-cards and QR-code invitations as suspect.
+    url: https://cirt.gov.jm/advisory/fake-christmas-invitations-and-greeting-cards-used-steal-passwords-and-install-remote
+    image: ''
+    sources:
+    - cirt.gov.jm
+    labels:
+    - phishing
+    - social engineering
+    rationale: Concrete, timely, widely scatterable holiday lures (QR Christmas invitation and fake e-card)
+      with defined payloads; high potential reach during the festive season.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0a2201ee9544
+    cluster_key: and-and-cards-christmas-cirt-fake-greeting-invitations-jamaica-passwords-stealing-warns
+    coverage:
+    - title: Fake Christmas Invitations and Greeting Cards Used to Steal Passwords and Install Remote
+        Access Software | Jamaica Cyber Incident Response Team
+      url: https://cirt.gov.jm/advisory/fake-christmas-invitations-and-greeting-cards-used-steal-passwords-and-install-remote
+      source: cirt.gov.jm
+      published: '2026-12-23T12:00:00+00:00'
+    published: '2026-12-23T12:00:00+00:00'
+  - id: 71972ae0c120
+    rank: 2
+    title: LastPass warns of phishing campaign stealing users' master passwords via fake security alerts
+      from compromised accounts
+    summary: LastPass is warning users about a phishing campaign aimed at stealing master passwords. The
+      lure is a fake security alert pressing the recipient to act, sent from compromised email accounts
+      so it looks and delivers like legitimate mail and slips past spam filters. With master passwords
+      controlling an entire vault, any recipient who bites hands over the keys to all stored credentials.
+      Note this differs from the earlier LimoLane campaign, which LastPass said it had shut down.
+    url: https://www.escudodigital.com/en/cybersecurity/lastpass-warns-phishing-campaign-targeting-users-master-passwords.html
+    image: https://d3fkdmlbzjtjd3.cloudfront.net/articulos/articulos-99485.jpg
+    sources:
+    - DigitalShield
+    labels:
+    - phishing
+    - Credential Theft
+    rationale: Password-manager users are a large, high-value target; the lure (fake security alert from
+      a compromised mailbox) is convincing and the prize is the master password.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 71972ae0c120
+    cluster_key: alerts-campaign-fake-lastpass-master-passwords-phishing-security-stealing-users-via-warns
+    coverage:
+    - title: LastPass warns of phishing campaign targeting users' master passwords
+      url: https://www.escudodigital.com/en/cybersecurity/lastpass-warns-phishing-campaign-targeting-users-master-passwords.html
+      source: DigitalShield
+      published: '2026-12-24T07:04:23.839146+00:00'
+    published: '2026-12-24T07:04:23.839146+00:00'
+  - id: c3e0d822e356
+    rank: 3
+    title: Fake DHL texts push a mobile-only phishing kit 'Kylin' that steals cards and hands off to a
+      scammer call
+    summary: New research from Zimperium and PXLSec adds detail to the DHL parcel-smishing wave already
+      flagged on this board. The lure is a fake DHL delivery text that opens a mobile-only phishing kit
+      named Kylin, which hides from desktop browsers and steals card data. Attackers then phone victims
+      posing as a bank or fraud team to drain their accounts. The kit rotated through 471 throwaway domains
+      in 25 days, all hosted on one server, targeting victims in Europe.
+    url: https://pulsenewscentral.com/a/fake-dhl-texts-are-pushing-a-mobile-only-phishing-kit-called-kylin-that-steals
+    image: https://cdn.mos.cms.futurecdn.net/4dAHj4cNZnXwoRVDib4TB3-1920-80.jpg
+    sources:
+    - PULSE News Central
+    labels:
+    - Smishing
+    - SMS Phishing
+    rationale: Material new detail on the already-published 471-domain DHL smishing wave — names the Kylin
+      kit, desktop evasion, and a live scammer call to drain accounts — warranting an update.
+    is_update: true
+    supersedes: 4eb3884ed0db
+    what_changed: Identifies the mobile-only phishing kit as 'Kylin,' adds Zimperium and PXLSec analysis,
+      notes the kit hides from desktop browsers, and reports that stolen card data is followed by a live
+      scammer phone call to drain bank accounts.
+    cluster: 4eb3884ed0db
+    cluster_key: cards-dhl-fake-kit-kylin-mobile-only-phishing-push-steals-texts-that
+    coverage:
+    - title: Fake DHL texts are pushing a mobile-only phishing kit called Kylin that steals cards, then
+        has a human scammer call to drain bank accounts
+      url: https://pulsenewscentral.com/a/fake-dhl-texts-are-pushing-a-mobile-only-phishing-kit-called-kylin-that-steals
+      source: PULSE News Central
+      published: '2026-12-23T05:51:10.995000+00:00'
+    published: '2026-12-23T05:51:10.995000+00:00'
+  - id: bb66b7d05a8f
+    rank: 4
+    title: Sony warns PS5 owners after attackers social-engineer support agents into unauthorized account
+      changes
+    summary: 'Sony urged PlayStation users to review account security after reports that attackers persuaded
+      support agents to make unauthorized changes to PS5 accounts — a help-desk social-engineering takeover.
+      The December 22 notice, shown in the PlayStation App and sent by email, recommends switching to
+      a passkey and avoiding sites that promise free virtual currency for personal details. The lure exploits
+      support trust: the attacker poses as the account holder to get agents to alter passwords or recovery
+      details.'
+    url: https://cybersecuritynews.com/playstation-account-security-alert
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-9e402bb441-PlayStation-account-security-alert.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - social engineering
+    - account takeover
+    rationale: Help-desk impersonation enabling consumer account takeover, aimed at the large PS5 user
+      base; fits the help-desk social-engineering focus.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bb66b7d05a8f
+    cluster_key: after-agents-attackers-engineer-into-owners-ps5-social-sony-support-unauthorized-warns
+    coverage:
+    - title: Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers
+      url: https://cybersecuritynews.com/playstation-account-security-alert
+      source: Cybersecurity News
+      published: '2026-12-23T14:12:55+00:00'
+    published: '2026-12-23T14:12:55+00:00'
+  policy:
+  - id: 17fdf1ac268c
+    rank: 1
+    title: MoneyGram agrees to $5 million NY DFS settlement after 2024 cyberattack
+    summary: MoneyGram agreed to a $5 million settlement with New York’s Department of Financial Services
+      after a 2024 cyberattack. The regulator said the payment company had violated several cybersecurity
+      regulations before the attack.
+    url: https://therecord.media/moneygram-new-york-state-5-million-settlement
+    image: http://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg
+    sources:
+    - The Record
+    labels:
+    - settlement
+    - Enforcement
+    - banking
+    rationale: Regulator settlement creates a financial and compliance precedent for cybersecurity failures
+      preceding a breach.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 17fdf1ac268c
+    cluster_key: 2024-after-agrees-cyberattack-dfs-million-moneygram-settlement
+    coverage:
+    - title: MoneyGram agrees to $5 million settlement after 2024 cyberattack
+      url: https://therecord.media/moneygram-new-york-state-5-million-settlement
+      source: The Record
+      published: '2026-12-23T21:25:00+00:00'
+    published: '2026-12-23T21:25:00+00:00'
+  - id: 512f96101617
+    rank: 2
+    title: Mumbai Cyber Police bust ₹139.80 crore digital arrest fraud network, four arrested
+    summary: Mumbai’s North Cyber Police dismantled an interstate “digital arrest” fraud network linked
+      to 4,445 complaints and ₹139.80 crore in suspected fraudulent transactions, and arrested four people.
+    url: https://the420.in/mumbai-digital-arrest-fraud-network-busted
+    image: https://the420.in/wp-content/uploads/2026/12/Cyber-crime-header-375x375-1.webp
+    sources:
+    - The 420.in
+    labels:
+    - law enforcement
+    - Fraud
+    - Impersonation
+    rationale: Concrete law-enforcement action against a large digital-arrest fraud network, with arrests
+      and quantified victim impact.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 512f96101617
+    cluster_key: 139-arrest-arrested-bust-crore-cyber-digital-four-fraud-mumbai-network-police
+    coverage:
+    - title: Mumbai Cyber Police Bust ₹139.80 Crore Digital Arrest Fraud Network, Four Arrested - The420
+      url: https://the420.in/mumbai-digital-arrest-fraud-network-busted
+      source: The 420.in
+      published: '2026-12-24T10:43:04+05:30'
+    published: '2026-12-24T10:43:04+05:30'
+  - id: 542625bddb91
+    rank: 3
+    title: Suspected scam compound boss extradited to US from Japan
+    summary: Chinese national Su Yuanmiao appeared in a U.S. federal court after being extradited from
+      Japan to face charges, in the first U.S. prosecution of a suspected leader of Southeast Asia’s scam-compound
+      industry.
+    url: https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us
+    image: http://cms.therecord.media/uploads/Su_Yuanmiao_dec_2026_a2447a0761.jpg
+    sources:
+    - The Record
+    labels:
+    - law enforcement
+    - scam centers
+    - Fraud
+    rationale: First U.S. extradition of an alleged Southeast Asian scam-compound leader; significant
+      enforcement precedent.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 542625bddb91
+    cluster_key: boss-compound-extradited-from-japan-scam-suspected
+    coverage:
+    - title: Suspected scam compound boss extradited to US from Japan
+      url: https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us
+      source: The Record
+      published: '2026-12-23T15:20:00+00:00'
+    published: '2026-12-23T15:20:00+00:00'
+  - id: 53496d360ccb
+    rank: 4
+    title: Man pleads guilty to laundering crypto stolen in $190 million heist
+    summary: A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million tied to the
+      August 2022 Nomad Bridge cryptocurrency heist, one of the largest DeFi hacks, which involved about
+      $190 million.
+    url: https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/23/laundering-crypto-hacker.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - law enforcement
+    - cryptocurrency
+    - Fraud
+    rationale: Guilty plea in a major DeFi heist money-laundering case; concrete enforcement outcome.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 53496d360ccb
+    cluster_key: 190-crypto-guilty-heist-laundering-man-million-pleads-stolen
+    coverage:
+    - title: Man pleads guilty to laundering crypto stolen in $190 million heist
+      url: https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist
+      source: BleepingComputer
+      published: '2026-12-23T08:30:49+00:00'
+    published: '2026-12-23T08:30:49+00:00'
+  security_tools:
+  - id: f18b1eb77aad
+    rank: 1
+    title: bettercap v2.43.0 released
+    summary: bettercap v2.43.0 is the latest release of the open-source network attack and reconnaissance
+      framework, often called the Swiss Army knife for network MITM work. It supports 802.11 Wi-Fi, BLE,
+      HID, CAN-bus, IPv4 and IPv6, letting testers intercept, inspect and manipulate traffic during authorized
+      engagements.
+    url: https://kitploit.com/en/posts/bettercap-fd42060b71ff1117
+    image: https://assets.kitploit.com/production/public/tools/42/6b968de5f9cb7903a593423010fd50fe2691c6f89161d69c6aee1fcae960707a.png
+    sources:
+    - KitPloit
+    - GitHub
+    labels:
+    - security tools
+    - Pentesting
+    - recon
+    rationale: Major release of a widely used, well-known offensive/network MITM framework that testers
+      can download and run today.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f18b1eb77aad
+    cluster_key: bettercap-released
+    coverage:
+    - title: bettercap v2.43.0
+      url: https://kitploit.com/en/posts/bettercap-fd42060b71ff1117
+      source: KitPloit
+      published: '2026-12-23T09:51:21+00:00'
+    - title: infisical v0.167.31
+      url: https://kitploit.com/en/posts/infisical-f46ebd9e5e458acb
+      source: KitPloit
+      published: '2026-12-23T17:52:30+00:00'
+    - title: Releases · Ostorlab/agent_asteroid
+      url: https://github.com/Ostorlab/agent_asteroid/releases
+      source: GitHub
+      published: '2026-12-24T07:04:23.839146+00:00'
+    published: '2026-12-23T09:51:21+00:00'
+  - id: 5e3d6dc34eb0
+    rank: 2
+    title: ESP32Marauder v1.22.0 released
+    summary: ESP32Marauder v1.22.0 is a new build of the open-source suite of WiFi and Bluetooth offensive
+      and defensive tools for ESP32 boards. It turns inexpensive microcontroller hardware into a portable
+      wireless testing device for authorized red-team and wireless security assessments.
+    url: https://kitploit.com/en/posts/esp32marauder-3b2304a679eb5646
+    image: https://assets.kitploit.com/production/public/tools/200/7374e8eb4c473e2a83fb935af6c7e956970cd52bcc8f79d8e9b3bf6b8f4fc0fd.png
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - red team
+    - Pentesting
+    rationale: Concrete, runnable wireless security tool release that practitioners can flash and use
+      for authorized testing.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5e3d6dc34eb0
+    cluster_key: esp32marauder-released
+    coverage:
+    - title: ESP32Marauder v1.22.0
+      url: https://kitploit.com/en/posts/esp32marauder-3b2304a679eb5646
+      source: KitPloit
+      published: '2026-12-24T05:54:39+00:00'
+    published: '2026-12-24T05:54:39+00:00'
+  - id: 8f026aefd95b
+    rank: 3
+    title: 'cryptogrep: audit cryptographic API usage in code without building it'
+    summary: cryptogrep, from Trail of Bits, is an open-source tool that finds and audits use of cryptographic
+      APIs across a codebase without requiring the project to be built. It gives code reviewers a runnable
+      way to inventory crypto calls and flag weak or non-compliant usage.
+    url: https://kitploit.com/en/tools/github/trailofbits/cryptogrep
+    image: https://assets.kitploit.com/production/public/tools/67733/e9c9a2bf2b43ceaa4766af48dba2ead91a5f1bb2aed258152c3070f70428e4c1-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - developer tools
+    rationale: Open-source static analysis utility from an established security firm; clonable and runnable
+      for crypto auditing.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8f026aefd95b
+    cluster_key: api-audit-building-code-cryptographic-cryptogrep-usage-without
+    coverage:
+    - title: cryptogrep
+      url: https://kitploit.com/en/tools/github/trailofbits/cryptogrep
+      source: KitPloit
+      published: '2026-12-23T20:08:01+00:00'
+    published: '2026-12-23T20:08:01+00:00'
+  - id: 54c80a31dd51
+    rank: 4
+    title: 'vizbin: visualize arbitrary byte streams to spot structure in binaries and firmware'
+    summary: vizbin (scottvr/vizbin) renders arbitrary byte streams as images across multiple widths and
+      projections — entropy, byte-class, delta and bitplane — to expose hidden structure in unknown binaries,
+      firmware and memory dumps. It gives reverse engineers a runnable visual triage aid for unfamiliar
+      data.
+    url: https://kitploit.com/en/tools/github/scottvr/vizbin
+    image: https://assets.kitploit.com/production/public/tools/67737/c14d4d86823848713c98d2d6eef0bdabd9f24fd7cbb4cf67196d3fc713689180-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - reverse engineering
+    rationale: Open-source reverse-engineering utility with inspectable code, directly usable by malware
+      and firmware analysts.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 54c80a31dd51
+    cluster_key: and-arbitrary-binaries-byte-firmware-spot-streams-structure-visualize-vizbin
+    coverage:
+    - title: vizbin
+      url: https://kitploit.com/en/tools/github/scottvr/vizbin
+      source: KitPloit
+      published: '2026-12-23T19:06:48+00:00'
+    published: '2026-12-23T19:06:48+00:00'
+  - id: ab9882eca2ca
+    rank: 5
+    title: 'NemoClaw v0.1.2: run AI agents more securely inside NVIDIA OpenShell'
+    summary: NemoClaw v0.1.2 is an open-source tool for running AI agents such as Hermes, LangChain Deep
+      Agents and OpenClaw more securely inside NVIDIA OpenShell with managed inference. It gives teams
+      a runnable isolation and runtime layer for agent tooling.
+    url: https://kitploit.com/en/posts/nemoclaw-d240fc55a2a671ae
+    image: https://assets.kitploit.com/production/public/tools/12628/21e09f79b8b1fdba7a3f30a8b9ab8c308bdb4adc0def5ea46cd8cd5cf5fe3a99.png
+    sources:
+    - KitPloit
+    labels:
+    - AI agents
+    - security tools
+    - AI security
+    rationale: New open-source runtime for securing agent workloads; concrete software that can be installed
+      and tested.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ab9882eca2ca
+    cluster_key: agents-inside-more-nemoclaw-nvidia-openshell-run-securely
+    coverage:
+    - title: NemoClaw v0.1.2
+      url: https://kitploit.com/en/posts/nemoclaw-d240fc55a2a671ae
+      source: KitPloit
+      published: '2026-12-23T21:53:13+00:00'
+    published: '2026-12-23T21:53:13+00:00'
+  - id: 734c96e9a3a1
+    rank: 6
+    title: xalgorix v4.6.246 released with multi-architecture scan binaries
+    summary: xalgorix shipped v4.6.246, a new release of its open-source scanning tool, with darwin and
+      linux binaries (amd64/arm64), a manifest and SHA256SUMS. The notes fix scan bookkeeping so a resumed
+      scan stays in its own queue's folder instead of falling back to another target's newest scan directory.
+    url: https://github.com/xalgorix/xalgorix/releases/tag/v4.6.246
+    image: https://opengraph.githubassets.com/d5c38ab638dae779129adaac91059cca1f6e59ef8d20b837c5f9e55f69982108/xalgorix/xalgorix/releases/tag/v4.6.246
+    sources:
+    - GitHub
+    labels:
+    - security tools
+    - recon
+    rationale: Concrete cross-platform scanner release with downloadable assets and inspectable fixes.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 734c96e9a3a1
+    cluster_key: 246-architecture-binaries-multi-released-scan-with-xalgorix
+    coverage:
+    - title: Release v4.6.246 · xalgorix/xalgorix
+      url: https://github.com/xalgorix/xalgorix/releases/tag/v4.6.246
+      source: GitHub
+      published: '2026-12-24T07:04:23.839146+00:00'
+    published: '2026-12-24T07:04:23.839146+00:00'
+  supply_chain:
+  - id: 0b38bf337763
+    rank: 1
+    title: PyPI package pyxcp compromised in two malicious releases
+    summary: Socket reported that two malicious releases of the PyPI package pyxcp were published on December
+      9, 2026. pyxcp is a Python implementation of the Universal Measurement and Calibration Protocol
+      (XCP) used in automotive and embedded systems to communicate with ECUs, and Socket says the maintainer's
+      GitHub repositories were also hit by multiple waves of malicious activity. Developers and build
+      teams should check lockfiles and environments for pyxcp, remove the affected releases, and review
+      install and CI hosts for compromise.
+    url: https://socket.dev/blog/pyxcp-compromise
+    image: https://cdn.sanity.io/images/cgdhsj6q/production/2b5e8238df55bd3c4d0f8b2e11a6b8cb791712eb-1672x941.png?w=1000&q=95&fit=max&auto=format
+    sources:
+    - Socket Threat Intel
+    labels:
+    - pypi
+    - supply-chain
+    - malicious-package
+    - github
+    - embedded
+    rationale: Direct PyPI package compromise affecting automotive and embedded developers, with concrete
+      removal and credential-rotation steps.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0b38bf337763
+    cluster_key: compromised-malicious-package-pypi-pyxcp-releases-two
+    coverage:
+    - title: pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub
+      url: https://socket.dev/blog/pyxcp-compromise
+      source: Socket Threat Intel
+      published: '2026-12-23T21:14:55+00:00'
+    published: '2026-12-23T21:14:55+00:00'
+  - id: 717a63acfbb9
+    rank: 2
+    title: DigiCert and Barnes & Noble sites hit by third-party script card skimmer
+    summary: BleepingComputer reports that hackers compromised third-party scripts used by companies including
+      DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's
+      checkout page. Merchants and site operators running the same third-party code should audit their
+      pages, remove injected scripts, and review checkout traffic; customers should watch card statements.
+      The report adds a card-skimming mechanism and DigiCert as a victim to the previously published Barnes
+      & Noble third-party breach.
+    url: https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - card-skimming
+    - third-party-script
+    - supply-chain
+    - data breach
+    rationale: Third-party script card skimming affects checkout data and widens the previously published
+      Barnes & Noble incident with DigiCert.
+    is_update: true
+    supersedes: e7bdee80c5c2
+    what_changed: New reporting says the breach involved compromised third-party scripts and that the
+      same malicious code stole payment card data from DigiCert's checkout page, adding DigiCert as a
+      victim.
+    cluster: e7bdee80c5c2
+    cluster_key: and-barnes-card-digicert-hit-noble-party-script-sites-skimmer-third
+    coverage:
+    - title: DigiCert, Barnes & Noble sites compromised to steal credit cards
+      url: https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards
+      source: BleepingComputer
+      published: '2026-12-23T17:40:49+00:00'
+    published: '2026-12-23T17:40:49+00:00'
+  - id: 133d714a65d1
+    rank: 3
+    title: Six malicious Chrome extensions target Rust players and steal Steam sessions
+    summary: Socket's Threat Research Team identified six malicious Chrome extensions that pose as companion
+      tools for the game Rust. They steal Steam session cookies and use a fake account verification process
+      to trick players into handing over their digital inventories. Rust and Steam players should remove
+      the extensions, reset Steam sessions, review trades and inventory activity, and enable Steam Guard.
+    url: https://socket.dev/blog/rust-steam-chrome-extensions
+    image: https://cdn.sanity.io/images/cgdhsj6q/production/ed5fd02809ff5fe330eca57851048166a144cd3c-1672x941.png?w=1000&q=95&fit=max&auto=format
+    sources:
+    - Socket Threat Intel
+    labels:
+    - Browser Security
+    - malicious apps
+    - infostealer
+    - Credential Theft
+    rationale: Malicious browser extensions in a major registry steal Steam sessions, a concrete removal
+      target for Rust players.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 133d714a65d1
+    cluster_key: and-chrome-extensions-malicious-players-rust-sessions-six-steal-steam-target
+    coverage:
+    - title: 6 Malicious Chrome Extensions Pose as Rust Game Companions to Steal Steam Sessions
+      url: https://socket.dev/blog/rust-steam-chrome-extensions
+      source: Socket Threat Intel
+      published: '2026-12-23T18:30:17+00:00'
+    published: '2026-12-23T18:30:17+00:00'
+  threats:
+  - id: 97e5f269bf26
+    rank: 1
+    title: Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets
+    summary: A cluster of nine news sites in the UAE, Turkey, Argentina, Venezuela, Nigeria and Georgia
+      — including Khaleej Times — was observed serving the Coruna and DarkSword exploit chains to iPhones.
+      The sites can silently load the iPhone exploit-delivery code in the background, and the report ties
+      the activity to the ten media brands reached in November’s Optimizely supply-chain attack.
+    url: https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    labels:
+    - Apple
+    - malware
+    - third-party-script
+    - Supply Chain
+    rationale: This materially expands the previously published Coruna/DarkSword campaign from hijacked
+      Optimizely landing pages to a wider cluster of news sites serving iPhone exploit chains, so it belongs
+      in Active Threats as an update.
+    is_update: true
+    supersedes: 759f611bf708
+    what_changed: The campaign expanded to at least nine news sites in six countries, including Khaleej
+      Times, serving Coruna/DarkSword exploit chains to iPhones, adding to the ten media brands reached
+      in the November Optimizely supply-chain attack.
+    cluster: 759f611bf708
+    cluster_key: and-crypto-darksword-deploy-hackers-iphone-messages-news-passwords-sites-steal-wallets
+    coverage:
+    - title: Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets
+      url: https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html
+      source: The Hacker News
+      published: '2026-12-23T11:41:17+00:00'
+    - title: Hackers Turn Popular News Websites Into Traps That Can Steal Data From iPhones
+      url: https://cybersecuritynews.com/steal-data-from-iphones
+      source: Cybersecurity News
+      published: '2026-12-23T14:27:23+00:00'
+    published: '2026-12-23T11:41:17+00:00'
+  - id: 5e5ea3318825
+    rank: 2
+    title: New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords
+    summary: Researchers disclosed WA Sync, malware used in a large WhatsApp account-theft operation targeting
+      small and medium businesses in the Asia-Pacific, particularly Southeast Asia. A single corrupted
+      agent or small group is taking over corporate WhatsApp accounts, sending fake invoices to customers
+      and stealing email, cloud and bank account credentials. WA Sync collects WhatsApp Web sessions,
+      browser cookies and saved passwords, so defenders should review linked devices, reset sessions and
+      rotate exposed credentials.
+    url: https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - malware
+    - Credential Theft
+    - account takeover
+    - token theft
+    rationale: It documents a specific, active malware campaign abusing WhatsApp accounts to defraud business
+      contacts, with concrete credential-theft tradecraft defenders can act on.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5e5ea3318825
+    cluster_key: and-browser-cookies-malware-new-passwords-saved-sessions-steals-sync-web-whatsapp
+    coverage:
+    - title: New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords
+      url: https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html
+      source: The Hacker News
+      published: '2026-12-23T16:50:51+00:00'
+    published: '2026-12-23T16:50:51+00:00'
+  - id: b505d36edff8
+    rank: 3
+    title: MOTT Botnet Targets Exposed Android Devices in 83 Countries
+    summary: An open attacker server exposed a botnet tracked as MOTT that targets Android phones and
+      TV boxes left exposed to the internet, across 83 countries. The finding gives defenders a concrete
+      botnet campaign to hunt for on internet-facing Android devices.
+    url: https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes
+    image: https://assets.infosecurity-magazine.com/webpage/og/d6b45a3f-9ecc-4235-ac51-5932cc2b35bd.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - botnet
+    - Android
+    - malware
+    rationale: This is a newly exposed botnet campaign with a clear target profile and international scope,
+      fitting Active Threats rather than a generic report.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b505d36edff8
+    cluster_key: android-botnet-countries-devices-exposed-mott-targets
+    coverage:
+    - title: MOTT Botnet Targets Exposed Android Devices in 83 Countries
+      url: https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes
+      source: Infosecurity Magazine
+      published: '2026-12-23T15:00:00+00:00'
+    published: '2026-12-23T15:00:00+00:00'
+  - id: dc03a5199b46
+    rank: 4
+    title: '''SyncPress'' Campaign Kicks Off WordPress Attackapalooza'
+    summary: Dark Reading reports a single campaign, SyncPress, combines credential-stealing malware,
+      ClickFix attacks and payment skimming to profit from compromised WordPress admins, visitors and
+      shoppers. The mix of credential theft, social-engineering ClickFix lures and card skimming makes
+      it a broad WordPress attack campaign.
+    url: https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza
+    image: https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale
+    sources:
+    - Dark Reading
+    labels:
+    - WordPress
+    - ClickFix
+    - card-skimming
+    - Credential Theft
+    - malware
+    rationale: It describes a specific active WordPress campaign using several monetization and infection
+      techniques, giving defenders a concrete pattern to hunt.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: dc03a5199b46
+    cluster_key: attackapalooza-campaign-kicks-off-syncpress-wordpress
+    coverage:
+    - title: '''SyncPress'' Campaign Kicks Off WordPress Attackapalooza'
+      url: https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza
+      source: Dark Reading
+      published: '2026-12-23T17:05:31+00:00'
+    published: '2026-12-23T17:05:31+00:00'
+  vulnerabilities:
+  - id: 9f5f95c05601
+    rank: 1
+    title: Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
+    summary: Microsoft warned that Windows 11 and Windows Server carry an unpatched flaw in SMB signing,
+      the protection meant to stop file-sharing traffic from being tampered with in transit. An attacker
+      able to intercept a session signed with the AES-GMAC algorithm could forge session traffic and read,
+      change or delete any files the signed-in user can access — without holding an account on the server.
+      No fix is available yet; administrators should limit SMB exposure to untrusted networks and watch
+      for anomalous file-share activity.
+    url: https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - Windows
+    - Microsoft
+    - vulnerability
+    rationale: Unpatched flaw in a core Windows protocol affecting very widely deployed Windows 11 and
+      Windows Server systems; no exploitation reported, so it ranks below the actively exploited KEV entries.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9f5f95c05601
+    cluster_key: and-defeats-flaw-microsoft-server-signing-smb-that-unpatched-warns-windows-windows
+    coverage:
+    - title: Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
+      url: https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html
+      source: The Hacker News
+      published: '2026-12-24T06:32:03+00:00'
+    - title: Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code
+      url: https://thehackernews.com/2026/12/grafana-patches-critical-sql.html
+      source: The Hacker News
+      published: '2026-12-23T15:43:25+00:00'
+    published: '2026-12-24T06:32:03+00:00'
+  - id: e33ea3480178
+    rank: 2
+    title: DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers
+    summary: A flaw in DNSSEC validation allowed three widely used DNS resolvers — BIND, Knot Resolver
+      and PowerDNS Recursor — to return forged addresses for nonexistent names and mark those answers
+      as authenticated. The attacker needed only a DNSSEC-signed domain of their own to make a vulnerable
+      resolver serve forged answers for nonexistent names in the parent zone above it, without intercepting
+      traffic. Operators running any of these resolvers should check with the vendors for updated releases
+      and apply them.
+    url: https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - vulnerability
+    - patch
+    rationale: Validation bypass in three major DNS resolver implementations underpinning internet infrastructure;
+      serious and widely deployed, though no in-the-wild exploitation is reported.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e33ea3480178
+    cluster_key: answers-attackers-authenticating-dns-dnssec-flaw-forged-into-let-major-resolvers-trick
+    coverage:
+    - title: DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers
+      url: https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html
+      source: The Hacker News
+      published: '2026-12-23T12:56:04+00:00'
+    published: '2026-12-23T12:56:04+00:00'
+  - id: 3a705fdb5e90
+    rank: 3
+    title: 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability
+    summary: The Linux kernel project published 548 CVEs in a single day, 71% more than in the previous
+      two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that lets an unprivileged
+      local user read kernel memory on systems that allow that user to create the namespaces and virtual
+      network devices the attack requires. The fix is already in the stable kernels, so Linux administrators
+      should update to current stable releases.
+    url: https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    labels:
+    - Linux kernel
+    - Linux
+    - vulnerability
+    - patch
+    rationale: Volume-plus-specifics kernel disclosure affecting widely deployed Linux systems, with fixes
+      already in stable kernels; both candidates describe the same mass CVE publication.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3a705fdb5e90
+    cluster_key: 548-cves-day-kernel-kernel-land-led-linux-local-old-one-year
+    coverage:
+    - title: 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability
+      url: https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html
+      source: The Hacker News
+      published: '2026-12-23T12:16:48+00:00'
+    - title: 552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More
+      url: https://cybersecuritynews.com/552-linux-kernel-vulnerabilities
+      source: Cybersecurity News
+      published: '2026-12-23T17:22:49+00:00'
+    published: '2026-12-23T12:16:48+00:00'
