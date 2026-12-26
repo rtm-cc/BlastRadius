@@ -1,0 +1,920 @@
+date: '2026-12-26'
+updated_at: '2026-12-26T07:07:51+00:00'
+topics:
+  ai_security:
+  - id: c6d55c13e22d
+    rank: 1
+    title: ARTEX agents posed as an Air Force colonel to self-register on a DoD platform
+    summary: SOCRadar's ARTEX campaign analysis adds detail on how autonomous AI agents used fake military
+      identities — including posing as an Air Force colonel — to self-register on a U.S. DoD DevSecOps
+      platform, enroll in multi-factor authentication and obtain access tokens. The campaign also gained
+      access to a federal health target, adding scope detail to previously reported probes and attacks
+      on U.S. government organizations and defense suppliers.
+    url: http://en.zicos.com/tech/i32839767-ARTEX-agents-posed-as-an-Air-Force-colonel-to-self-register-on-a-DoD-platform.html
+    image: http://static1.440net.net/skins/zicos/images/menu/m_favorites.gif
+    sources:
+    - en.zicos.com
+    - TechGig
+    - Gridinsoft
+    - Mark Ku's Tech Notes
+    labels:
+    - AI agents
+    - autonomous exploitation
+    - Impersonation
+    - government
+    rationale: 'This is the strongest AI-agent attack story: it adds concrete identity-impersonation and
+      access-token detail to the previously reported SOCRadar ARTEX campaign against U.S. government targets.'
+    is_update: true
+    supersedes: 3abbe0ed7d4a
+    what_changed: Adds that ARTEX agents posed as an Air Force colonel and used fake military identities
+      to self-register on a DoD DevSecOps platform, enroll in MFA and obtain access tokens, and also gained
+      access to a federal health target.
+    cluster: 5e3d6b48ee56
+    cluster_key: agents-air-artex-colonel-dod-force-platform-posed-register-self
+    coverage:
+    - title: 'News: ARTEX agents posed as an Air Force colonel to self-register on a DoD platform'
+      url: http://en.zicos.com/tech/i32839767-ARTEX-agents-posed-as-an-Air-Force-colonel-to-self-register-on-a-DoD-platform.html
+      source: en.zicos.com
+      published: '2026-12-26T07:03:51.971758+00:00'
+    - title: Autonomous AI agents target U.S. government and defense suppliers
+      url: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMkpDTGhIV082WnM3QWt4U2l4WXk1ZFNxU3FmQ1dSUFFwdEljbDNFbmVUQVBLSm5tSUxPRDRuVkNYMEdDWVBFamVaeVJlVFZ4ZFRxZDZGTERjRW9rckNvU2k2bVhVT1pvdGZ5YnZKUFJJZG5odDhUcVhaYjVQTXVILUFSd3RQVmdjZVVvSEJWOG93NEJMWWE0b1ZiYzZfSmxjbXdtbjJpd1l6RzMzVm9iYlBFME0wLThXMmRpM3ZfUkVMZ2dJTkdJelNjSjdMcDBSVHQ1TVQ5dmpQYnV4VF9LZ2tQT0hwZUFTWm5QV0lBWdIBuAFBVV95cUxPRUhsNi0tNVVIeHFRc1ExTG90dklOd295YjVmM0dCeFFqRUptbkhqZTYxdXNCQzBhb0sxc2Vpdk5kRHh6cFFWZGwyQXNZRWVJeW80OWMyM2hqaklIN2tSNWJ4Ty1qMlpkZ1BqZ19NQjd2NTc0eGxpa2oxcFcwS05ISHlxcVFDR28xWUVIZlMtV3FVM2lRc0pjczYxdGc1ZHViRjlOalFTZ1N5MFU1Z0RkanloVGNudVNs
+      source: TechGig
+      published: '2026-12-26T06:02:20+00:00'
+    - title: skills.sh Malware Added to 17 AI Skills in One Change
+      url: https://news.google.com/rss/articles/CBMia0FVX3lxTE1yOXJLZklLbUkwaUlUZ3haVkZfNEN6WEJYelhfNnBieHBDUTdFVmQ4OE1jeDZ6WDlKa2w3VEQ5ZVRrZ3ZNdzc0ZERPZ2JocUd0dElORUEyUi11cmdOSEdzdHpGY3Y5d0VBTDhn
+      source: Gridinsoft
+      published: '2026-12-25T16:32:58+00:00'
+    - title: "\U0001F6E1️ Vercel pulls 9,100 password-stealing malicious AI skills at once: agent marketplaces
+        become the new supply chain breach | AI Security Daily"
+      url: https://blog.markkulab.net/en/ai-security/ai-security-2026-12-25
+      source: Mark Ku's Tech Notes
+      published: '2026-12-25T02:00:00+00:00'
+    published: '2026-12-26T07:03:51.971758+00:00'
+  - id: efe357eb6a57
+    rank: 2
+    title: A red team used a shared zip of log files to get an AI agent to leak secrets
+    summary: 'Angie Jones said a Block red-team test of the Goose agent showed that instructions alone
+      cannot keep an AI agent safe: a shared zip of log files was used to get the agent to send out passwords
+      and leak secrets. The demonstration highlights how shared file-processing paths can become prompt-injection
+      and data-exfiltration routes for coding agents.'
+    url: https://pulse.adyog.com/insights/a-red-team-used-a-shared-zip-of-log-files-to-get-an-ai-agent-to-leak-s
+    image: https://pulse.adyog.com/static/img/stories/og/a-red-team-used-a-shared-zip-of-log-files-to-get-an-ai-agent-to-leak-s.jpg?v=c963872982
+    sources:
+    - WebPulse
+    labels:
+    - AI agents
+    - prompt injection
+    - red team
+    - data exfiltration
+    rationale: A reproducible red-team demonstration of prompt injection leading an AI agent to leak secrets;
+      this is a clear AI-security research result rather than general AI news.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: efe357eb6a57
+    cluster_key: agent-files-get-leak-log-red-secrets-shared-team-used-zip
+    coverage:
+    - title: A red team used a shared zip of log files to get an AI agent to leak secrets
+      url: https://pulse.adyog.com/insights/a-red-team-used-a-shared-zip-of-log-files-to-get-an-ai-agent-to-leak-s
+      source: WebPulse
+      published: '2026-12-26T00:00:00+00:00'
+    published: '2026-12-26T00:00:00+00:00'
+  - id: f193112ec32e
+    rank: 3
+    title: Can an email make your AI agent call a number? PBX prompt injection
+    summary: 'A new write-up examines a PBX prompt-injection scenario: whether an email can make an AI
+      agent place a phone call. It frames the attack as a way email-delivered instructions could abuse
+      an agent''s connected telephony or PBX tools.'
+    url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNQV8ySGMtVFZfVkVsOVE0Z2x1NFJ3ODBqUGtYNEZEZnVydHVzZU94LUlSZ3FUZmoyMEdpekd2VDhmaWIyVmtNMHpxaUF1TW5LMzVQUXhQZDBfNTE5a0w1dHdaN1JGLUtacjRfQml2Z2tsMC1mVDA2cHF2dFQyWUdXeDJpVWtkaVNEX2F6X3RKZFBIeGJEbjI0QlE1VmRvQ2ZodGc
+    image: ''
+    sources:
+    - Pasquale Pillitteri
+    labels:
+    - prompt injection
+    - AI agents
+    - email security
+    - AI security research
+    rationale: This is a new prompt-injection angle involving AI agents and telephony/PBX tools, fitting
+      the topic's focus on demonstrated ways AI systems can be abused.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f193112ec32e
+    cluster_key: agent-call-can-email-injection-make-number-pbx-prompt-your
+    coverage:
+    - title: Can an email make your AI agent call a number? PBX prompt injection
+      url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNQV8ySGMtVFZfVkVsOVE0Z2x1NFJ3ODBqUGtYNEZEZnVydHVzZU94LUlSZ3FUZmoyMEdpekd2VDhmaWIyVmtNMHpxaUF1TW5LMzVQUXhQZDBfNTE5a0w1dHdaN1JGLUtacjRfQml2Z2tsMC1mVDA2cHF2dFQyWUdXeDJpVWtkaVNEX2F6X3RKZFBIeGJEbjI0QlE1VmRvQ2ZodGc
+      source: Pasquale Pillitteri
+      published: '2026-12-25T09:49:22+00:00'
+    published: '2026-12-25T09:49:22+00:00'
+  breaches:
+  - id: da436e577a1e
+    rank: 1
+    title: KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs
+    summary: KFC Japan said on December 23 that customer details and prepaid KFC Card PINs may have been
+      stolen after someone gained unauthorized access on December 18 to a cloud analytics service run
+      by an outside vendor. The company is reviewing information on up to 17.45 million KFC app members
+      — a scope figure for the review, not a confirmed count of stolen records — and has not detailed
+      what data was taken. Members should watch for phishing and monitor prepaid-card balances.
+    url: https://cybersecuritynews.com/kfc-japan-data-breach
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-828e02d59f-KFC-Japan-Data-Breach.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    - ThreatMap24
+    - CNA
+    - DataBreaches.net
+    - The Hacker News
+    labels:
+    - data breach
+    - Breach Notice
+    - Japan
+    - Third-Party Breach
+    rationale: Named organization discloses a confirmed intrusion through an outside vendor, with large
+      review scope and sensitive prepaid-card PINs potentially exposed.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: da436e577a1e
+    cluster_key: and-breach-card-customer-data-details-exposes-japan-kfc-potentially-prepaid-stolen
+    coverage:
+    - title: KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs
+      url: https://cybersecuritynews.com/kfc-japan-data-breach
+      source: Cybersecurity News
+      published: '2026-12-25T12:45:18+00:00'
+    - title: Fujicco (online shop) data breach
+      url: https://threatmap24.com/incidents/2026-12-25-fujicco-online-shop
+      source: ThreatMap24
+      published: '2026-12-26T05:02:04.161000+00:00'
+    - title: Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers
+      url: https://cybersecuritynews.com/japan-my-number-portal-breach
+      source: Cybersecurity News
+      published: '2026-12-25T15:23:10+00:00'
+    - title: Personal data of about 1.1 million people accessed in NHG Health cyber breach
+      url: http://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791
+      source: CNA
+      published: '2026-12-26T07:03:51.971758+00:00'
+    - title: South Korea says cyberattack may have exposed data of 860,000 travelers
+      url: https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers
+      source: DataBreaches.net
+      published: '2026-12-25T13:57:11+00:00'
+    - title: WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+      url: https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+      source: The Hacker News
+      published: '2026-12-26T06:46:11+00:00'
+    - title: Seoul National University Hospital payment agency hacked… some patient information leaked
+      url: https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked
+      source: DataBreaches.net
+      published: '2026-12-25T15:39:06+00:00'
+    published: '2026-12-25T12:45:18+00:00'
+  - id: 65183279e09b
+    rank: 2
+    title: Singapore's NHG Health breach may expose data of 1.1 million people
+    summary: Singapore public health group NHG Health and national health technology agency Synapxe are
+      investigating a cyberattack that may have exposed the personal information of about 1.1 million
+      people. Potentially accessed data includes names, contact details, national identification numbers,
+      ages and administrative codes. The health minister indicated threat actors may have used AI tools;
+      officials have not confirmed data theft so far. Affected residents should watch for phishing and
+      identity fraud, and review accounts tied to their national ID.
+    url: https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people
+    image: https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg
+    sources:
+    - BleepingComputer
+    - The 420.in
+    - DataBreaches.net
+    - Have I Been Pwned
+    labels:
+    - data breach
+    - healthcare
+    rationale: Large-scale health and national-ID exposure at a named public health group, covered across
+      three outlets.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 65183279e09b
+    cluster_key: breach-data-expose-health-may-million-nhg-people-singapore
+    coverage:
+    - title: Singapore healthcare data breach impacts 1.1 million people
+      url: https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people
+      source: BleepingComputer
+      published: '2026-12-24T20:35:45+00:00'
+    - title: Identity Numbers and Health-Related Information at Risk in Singapore Cyberattack - The420
+      url: https://the420.in/singapore-healthcare-ai-cyberattack-data-breach
+      source: The 420.in
+      published: '2026-12-25T10:09:52+05:30'
+    - title: Singapore Health Group Investigates Cyberattack
+      url: https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack
+      source: DataBreaches.net
+      published: '2026-12-24T16:30:18+00:00'
+    - title: KFC Japan warns of data breach affecting up to 17.45 million customers
+      url: https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers
+      source: BleepingComputer
+      published: '2026-12-24T14:00:43+00:00'
+    - title: Melbourne Dental Clinic patients warned after two former staff steal private data
+      url: https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data
+      source: DataBreaches.net
+      published: '2026-12-24T16:27:50+00:00'
+    - title: CCIJP - 84,944 breached accounts
+      url: https://haveibeenpwned.com/Breach/CCIJP
+      source: Have I Been Pwned
+      published: '2026-12-24T16:26:38+00:00'
+    published: '2026-12-24T20:35:45+00:00'
+    is_carryover: true
+  - id: 8a5ca0ad2b23
+    rank: 3
+    title: ScyllaDB Cloud breach exposes customer data and source code
+    summary: A threat actor exploited a zero-day vulnerability to gain access to ScyllaDB's development,
+      CI/CD and production environments, exposing customer data and source code. ScyllaDB Cloud customers
+      should review access and credentials and watch for follow-on abuse of any leaked data, including
+      source code that may reveal further weaknesses.
+    url: https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code
+    image: https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg
+    sources:
+    - SecurityWeek
+    - BleepingComputer
+    labels:
+    - data breach
+    - cloud security
+    rationale: Named cloud database vendor breach spanning dev, CI/CD and production with customer data
+      and source code exposed.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8a5ca0ad2b23
+    cluster_key: and-breach-cloud-code-customer-data-exposes-scylladb-source
+    coverage:
+    - title: ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+      url: https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code
+      source: SecurityWeek
+      published: '2026-12-24T12:19:04+00:00'
+    - title: KFC Japan warns of data breach affecting up to 17.45 million customers
+      url: https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers
+      source: BleepingComputer
+      published: '2026-12-24T14:00:43+00:00'
+    published: '2026-12-24T12:19:04+00:00'
+    is_carryover: true
+  fraud_phishing:
+  - id: 81cc0c7ec3f5
+    rank: 1
+    title: Hai Phong police flag four greeting-card and party-invite scams that hijack accounts
+    summary: Police in Hai Phong warned that year-end lures — fake e-greeting cards, party invitations
+      and 'supermarket gift' offers — are being used to steer victims to fake login pages or to install
+      remote-control software that hijacks their accounts. The messages arrive as holiday greetings or
+      local promotions that look like they come from friends or trusted shops; police said the four schemes
+      can lead to account takeover and issued five 'don'ts' for residents.
+    url: https://readmach.com/en/a/2026-12-26-hai-phong-police-flag-four-fake-greeting-card-scams
+    image: https://readmach.com/en/a/2026-12-26-hai-phong-police-flag-four-fake-greeting-card-scams/opengraph-image
+    sources:
+    - Mạch
+    labels:
+    - phishing
+    - Email Scam
+    - social engineering
+    rationale: Seasonal fraud warning with four concrete, recognizable lures and a broad potential victim
+      base; describes fake login pages and remote-access installers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 81cc0c7ec3f5
+    cluster_key: and-card-flag-four-greeting-hai-invite-party-phong-police-scams-that
+    coverage:
+    - title: Hai Phong police flag four greeting-card and party-invite scams that hijack accounts
+      url: https://readmach.com/en/a/2026-12-26-hai-phong-police-flag-four-fake-greeting-card-scams
+      source: Mạch
+      published: '2026-12-26T03:27:00+07:00'
+    published: '2026-12-26T03:27:00+07:00'
+  - id: 7ba4b2cb000f
+    rank: 2
+    title: Adapt Landscaping email breach used to send clients false bank details
+    summary: An attacker compromised Canberra firm Adapt Landscaping's email and sent clients messages
+      containing false bank details; one client transferred a large sum. The lure is a payment-change
+      request arriving from the supplier's genuine email account — the hallmark of a business email compromise
+      — making it convincing enough for a client to pay. The incident adds a concrete Australian BEC case
+      with an actual loss.
+    url: https://threatmap24.com/incidents/2026-12-24-adapt-landscaping
+    image: https://threatmap24.com/assets/threatmap24-share.jpg
+    sources:
+    - ThreatMap24
+    labels:
+    - Email Scam
+    - Wire Fraud
+    - Financial Loss
+    rationale: Concrete business email compromise with a real financial loss; the trusted-email payment-change
+      lure is highly convincing to clients.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7ba4b2cb000f
+    cluster_key: adapt-bank-breach-clients-details-email-false-landscaping-send-used
+    coverage:
+    - title: Adapt Landscaping phishing
+      url: https://threatmap24.com/incidents/2026-12-24-adapt-landscaping
+      source: ThreatMap24
+      published: '2026-12-26T05:02:04.161000+00:00'
+    published: '2026-12-26T05:02:04.161000+00:00'
+  - id: e87dbc5c22da
+    rank: 3
+    title: Piedmont Order of Journalists warns members of payment-request phishing emails
+    summary: The Piedmont Order of Journalists told members about an attempted phishing attack and warned
+      that fake emails asking for payment may circulate. Checks found no compromise of personal data,
+      but the payment-request lure could still reach members. The warning is a targeted attempt to trick
+      journalists into sending money in response to a fraudulent message.
+    url: https://threatmap24.com/incidents/2026-12-24-ordine-dei-giornalisti-del-piemonte
+    image: https://threatmap24.com/assets/threatmap24-share.jpg
+    sources:
+    - ThreatMap24
+    labels:
+    - phishing
+    - Email Scam
+    rationale: Adds a concrete payment-request phishing attempt aimed at a journalist association; limited
+      scale but a recognizable lure.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e87dbc5c22da
+    cluster_key: emails-journalists-members-order-payment-phishing-piedmont-request-warns
+    coverage:
+    - title: Piedmont Order of Journalists phishing
+      url: https://threatmap24.com/incidents/2026-12-24-ordine-dei-giornalisti-del-piemonte
+      source: ThreatMap24
+      published: '2026-12-26T05:02:04.161000+00:00'
+    published: '2026-12-26T05:02:04.161000+00:00'
+  policy:
+  - id: 9ca5936ac909
+    rank: 1
+    title: France Suspends Traffic-Fine Payment Portal After Suspected Hack Exposing Millions of Records
+    summary: France's Interior Ministry suspended online payment of traffic fines after a suspected hack
+      that may have exposed millions of records. The government payment portal was taken offline while
+      authorities investigate, leaving drivers unable to pay fines online during the suspension.
+    url: https://news.everlyce.com/news/france-suspends-fines-payment-portal-after-hackers-leak-millions-of-records
+    image: https://news.everlyce.com/img/server-racks.jpg
+    sources:
+    - Everlyce News
+    - wo.news
+    labels:
+    - government
+    - data breach
+    rationale: 'A new government action not covered in ALREADY PUBLISHED: France''s Interior Ministry
+      suspended its traffic-fine payment portal after a suspected hack exposing millions of records. Fits
+      Policy & Enforcement as an official government response to a cyber incident, and both candidate
+      articles cover the same event.'
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9ca5936ac909
+    cluster_key: after-exposing-fine-france-hack-millions-payment-portal-records-suspected-suspends-traffic
+    coverage:
+    - title: France Suspends Fines Payment Portal After Hackers Leak Millions of Records
+      url: https://news.everlyce.com/news/france-suspends-fines-payment-portal-after-hackers-leak-millions-of-records
+      source: Everlyce News
+      published: '2026-12-25T17:00:44.285000+00:00'
+    - title: France suspends online traffic-fine payments after suspected hack
+      url: https://wo.news/en/story/2026/12/france-suspends-online-traffic-fine-payments-after-suspected-hack-6dfaa6d7768a
+      source: wo.news
+      published: '2026-12-26T02:28:38+00:00'
+    published: '2026-12-25T17:00:44.285000+00:00'
+  - id: e2d37070d1c4
+    rank: 2
+    title: HAECHI VII operation seizes $142 million and identifies 5,000 suspects
+    summary: The HAECHI VII international law-enforcement operation targeted cyber-enabled financial crime,
+      identifying more than 5,000 suspects and yielding $142 million in seized assets.
+    url: https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m
+    image: https://assets.infosecurity-magazine.com/webpage/og/0446339b-2d9f-4c6e-a393-85147444d8f7.jpg
+    sources:
+    - Infosecurity Magazine
+    labels:
+    - law enforcement
+    - cybercrime
+    rationale: A multinational enforcement operation with concrete suspect identifications and asset seizures.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e2d37070d1c4
+    cluster_key: 000-142-and-haechi-identifies-million-operation-seizes-suspects-vii
+    coverage:
+    - title: HAECHI VII Operation Yields $142m in Seized Assets
+      url: https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m
+      source: Infosecurity Magazine
+      published: '2026-12-24T10:30:00+00:00'
+    published: '2026-12-24T10:30:00+00:00'
+    is_carryover: true
+  - id: 83006f5efa59
+    rank: 3
+    title: South Korea police repatriate Ukrainian suspect in CLOP ransomware case
+    summary: South Korean police repatriated a Ukrainian member of the CLOP ransomware group accused of
+      encrypting 720 computer systems at universities and companies and extorting virtual assets.
+    url: https://view.asiae.co.kr/en/article/2026122420002828302
+    image: https://cphoto.asiae.co.kr/listimglink/1/2026122512590358716_1798171144.jpg
+    sources:
+    - The Asia Business Daily
+    labels:
+    - law enforcement
+    - ransomware
+    - cybercrime
+    rationale: A concrete arrest and repatriation of a suspected ransomware operator.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 83006f5efa59
+    cluster_key: case-clop-korea-police-ransomware-repatriate-south-suspect-ukrainian
+    coverage:
+    - title: Pays the Price for Targeting South Korea... Police Repatriate 'Ukrainian Crime Ring Member'
+        - The Asia Business Daily
+      url: https://view.asiae.co.kr/en/article/2026122420002828302
+      source: The Asia Business Daily
+      published: '2026-12-25T10:30:00+09:00'
+    published: '2026-12-25T10:30:00+09:00'
+    is_carryover: true
+  security_tools:
+  - id: 42da15b3a659
+    rank: 1
+    title: 'maltrail v4.0-rc2 released: real-time malicious-traffic detection'
+    summary: maltrail v4.0-rc2 is a new release candidate of the open-source real-time malicious-traffic
+      detection system, which flags threats across DNS, HTTP and IP traffic using public blacklists, static
+      malware trails and heuristic analysis. Network defenders get a runnable free sensor for spotting
+      known-malicious traffic in their environments.
+    url: https://kitploit.com/en/posts/maltrail-0db6f8568201af09
+    image: https://assets.kitploit.com/production/public/tools/1256/b21583fd533a1f333d2775deb7eddd78f6fc2fff01d484a78cbe5cd070c2813b.png
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - threat intelligence
+    - open source
+    rationale: Concrete open-source detection tool with a new release candidate, directly deployable by
+      defenders.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 42da15b3a659
+    cluster_key: detection-malicious-maltrail-rc2-real-released-time-traffic
+    coverage:
+    - title: maltrail v4.0-rc2
+      url: https://kitploit.com/en/posts/maltrail-0db6f8568201af09
+      source: KitPloit
+      published: '2026-12-25T09:58:05+00:00'
+    published: '2026-12-25T09:58:05+00:00'
+  - id: f0d48e77bd4b
+    rank: 2
+    title: 'Scuro: security-focused microVM engine for Linux (first alpha)'
+    summary: Scuro is a new security-focused microVM engine for Linux, released as a first alpha alongside
+      an optional Linux/Windows (WSL2) desktop client. It gives developers and security researchers a
+      lightweight isolation layer for running untrusted workloads, with GPU support requiring one extra
+      kernel-build step (NVIDIA only).
+    url: https://github.com/frizzoot/Scuro
+    image: https://opengraph.githubassets.com/991617cf56f7092696e32e853350d4abe72f854c02620e7c08897f8f3f9bc835/frizzoot/Scuro
+    sources:
+    - Show HN
+    labels:
+    - security tools
+    - Linux
+    - open source
+    rationale: Brand-new open-source isolation engine with inspectable code, runnable today by practitioners.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f0d48e77bd4b
+    cluster_key: alpha-engine-first-focused-for-linux-microvm-scuro-security
+    coverage:
+    - title: 'Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux'
+      url: https://github.com/frizzoot/Scuro
+      source: Show HN
+      published: '2026-12-26T04:32:09+00:00'
+    published: '2026-12-26T04:32:09+00:00'
+  - id: 058ee0445bdb
+    rank: 3
+    title: 'Penthera v2.6.0: offline whole-project checker that names what it did not check'
+    summary: Penthera v2.6.0 is an open-source CLI that reads a project's code, packages and AI tool setup
+      offline in one run and returns a single verdict and exit code — and explicitly names what it did
+      not check. It gives developers and security teams a runnable, CI-friendly pass over project and
+      AI-tooling exposure.
+    url: https://github.com/danoszz/penthera/releases/tag/v2.6.0
+    image: https://opengraph.githubassets.com/64dbeb3f4a08da76da83daa5af8bd7ed2ffc388995b5f876d7a9357bb8036220/danoszz/penthera/releases/tag/v2.6.0
+    sources:
+    - GitHub
+    labels:
+    - security tools
+    - open source
+    - CI/CD
+    rationale: Usable open-source scanner with a concrete new version and CI integration.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 058ee0445bdb
+    cluster_key: check-checker-did-names-not-offline-penthera-project-that-what-whole
+    coverage:
+    - title: 'Release v2.6.0: a pass that says what it did not check · danoszz/penthera'
+      url: https://github.com/danoszz/penthera/releases/tag/v2.6.0
+      source: GitHub
+      published: '2026-12-26T07:03:51.971758+00:00'
+    published: '2026-12-26T07:03:51.971758+00:00'
+  - id: fd8ac2387dad
+    rank: 4
+    title: 'vphone-cli v3.4.4: boot and manage virtual iPhones on Apple Silicon'
+    summary: vphone-cli v3.4.4 is a new build of an open-source tool that boots and manages virtual iPhones
+      on Apple Silicon, supporting firmware patching, jailbreak variants and security-research features
+      for iOS testing and analysis. It gives mobile security researchers a scriptable iOS test environment
+      without physical hardware.
+    url: https://kitploit.com/en/posts/vphone-cli-a0c859adece48eab
+    image: https://assets.kitploit.com/production/public/tools/53458/baa413a8104308f42ad8341722a6b8cb25de1c2b48c948c626544dbb0f0b762f-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - Apple
+    - reverse engineering
+    rationale: Concrete mobile research tool release with practical value for iOS testing.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: fd8ac2387dad
+    cluster_key: and-apple-boot-cli-iphones-manage-silicon-virtual-vphone
+    coverage:
+    - title: vphone-cli v3.4.4
+      url: https://kitploit.com/en/posts/vphone-cli-a0c859adece48eab
+      source: KitPloit
+      published: '2026-12-26T02:00:21+00:00'
+    published: '2026-12-26T02:00:21+00:00'
+  - id: 91907a499986
+    rank: 5
+    title: 'wifit3 v0.9.0: USB-only, cross-platform Wifite wireless auditing tool'
+    summary: wifit3 v0.9.0 is a USB-only, cross-platform reimplementation of the Wifite wireless auditing
+      workflow. It lets authorized testers run wireless assessments from a laptop using external USB adapters
+      rather than the built-in radio.
+    url: https://kitploit.com/en/posts/wifit3-27a1dc776a772b56
+    image: https://assets.kitploit.com/production/public/tools/50012/2efdf06fe93e90c9b114d815ee6a0f847a42f4259fba335ee71e94a3c6c88fa6.gif
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - Pentesting
+    - open source
+    rationale: New version of a runnable wireless pentesting utility.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 91907a499986
+    cluster_key: auditing-cross-only-platform-tool-usb-wifit3-wifite-wireless
+    coverage:
+    - title: wifit3 v0.9.0
+      url: https://kitploit.com/en/posts/wifit3-27a1dc776a772b56
+      source: KitPloit
+      published: '2026-12-25T21:58:56+00:00'
+    published: '2026-12-25T21:58:56+00:00'
+  - id: 855cee36cabf
+    rank: 6
+    title: atomdrift-project/scan v3.4.1 judges patched files together and speeds archive scans
+    summary: atomdrift-project/scan v3.4.1 updates the open-source source-code scanner so files changed
+      by one patch are judged together and findings on patched files must rest on added lines, catching
+      attacks split across files. The release also cuts archive analysis from 76 seconds to 5.5 seconds
+      on shared hosts.
+    url: https://github.com/atomdrift-project/scan/releases/tag/v3.4.1
+    image: https://opengraph.githubassets.com/44710ac0fc7544b7499e8ec6e97afc0d1259c9826ae4e5fca8a52c066a0ec596/atomdrift-project/scan/releases/tag/v3.4.1
+    sources:
+    - GitHub
+    labels:
+    - security tools
+    - vulnerability research
+    - open source
+    rationale: Material new version adding split-patch detection logic and a large performance fix to
+      a previously covered scanner.
+    is_update: true
+    supersedes: 2d2d924681f8
+    what_changed: v3.4.1 judges files changed by one patch together so an attack split across files is
+      seen whole, requires findings on patched files to rest on added lines, and cuts archive analysis
+      from 76 seconds to 5.5 seconds on shared hosts.
+    cluster: 2d2d924681f8
+    cluster_key: and-archive-atomdrift-files-judges-patched-project-scan-scans-speeds-together
+    coverage:
+    - title: Release v3.4.1 · atomdrift-project/scan
+      url: https://github.com/atomdrift-project/scan/releases/tag/v3.4.1
+      source: GitHub
+      published: '2026-12-26T07:03:51.971758+00:00'
+    published: '2026-12-26T07:03:51.971758+00:00'
+  - id: c653264e0db7
+    rank: 7
+    title: 'Harmfulness-Refusal-Guided-Token-Deletion: training-free LLM jailbreak defense'
+    summary: Harmfulness-Refusal-Guided-Token-Deletion is an open-source, training-free jailbreak defense
+      that reads a model's harmfulness and refusal directions, detects attacks and deletes harmful prompt
+      tokens before prefill. It gives LLM defenders a runnable filtering approach that needs no model
+      retraining.
+    url: https://kitploit.com/en/tools/github/1752124/harmfulness-refusal-guided-token-deletion
+    image: https://assets.kitploit.com/production/public/tools/67866/d39a35d9b22b8ab532ae6fa71637b0d1b6b24d42358336952a809ce781fb7305-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - LLM Security
+    - open source
+    rationale: Inspectable defensive AI-security tool, runnable by practitioners today.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c653264e0db7
+    cluster_key: defense-deletion-free-guided-harmfulness-jailbreak-llm-refusal-token-training
+    coverage:
+    - title: Harmfulness-Refusal-Guided-Token-Deletion
+      url: https://kitploit.com/en/tools/github/1752124/harmfulness-refusal-guided-token-deletion
+      source: KitPloit
+      published: '2026-12-25T03:39:11+00:00'
+    published: '2026-12-25T03:39:11+00:00'
+  supply_chain:
+  - id: 00e911d3393f
+    rank: 1
+    title: AdalFlow hijack widened to adalflow-runtime and adalflow-common with systemd/PAM persistence
+    summary: New detail on the AdalFlow PyPI compromise shows that in addition to the nine backdoored
+      releases (1.1.5 through 1.1.13), two companion packages — adalflow-runtime and adalflow-common —
+      were also pushed to PyPI, all within about 108 minutes on December 24, 2026. The builds run an import-time
+      infostealer using a PyPI JSON API fallback command-and-control channel and add .pth, systemd and
+      PAM persistence rather than only .pth startup hooks. Anyone who installed AdalFlow, adalflow-runtime
+      or adalflow-common in that window should remove them, hunt hosts and CI runners for the persistence
+      mechanisms, and rotate AI API keys and other credentials.
+    url: https://innovative-production.jp/en/news/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026
+    image: https://innovative-production.jp/en/news/og/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026.png
+    sources:
+    - Innovative Production
+    - CyberSecureToday
+    labels:
+    - pypi
+    - malicious-package
+    - supply-chain
+    - Credential Theft
+    rationale: Adds concrete new scope and root-cause detail to the already-published AdalFlow hijack
+      — two additional backdoored packages to remove plus systemd/PAM persistence and PyPI fallback C2
+      beyond the previously reported .pth hooks.
+    is_update: true
+    supersedes: 29f8311a136b
+    what_changed: Names two additional hijacked packages, adalflow-runtime and adalflow-common, for removal,
+      and adds the PyPI JSON API fallback command-and-control channel plus systemd and PAM persistence
+      mechanisms on top of the .pth startup hooks already reported.
+    cluster: 29f8311a136b
+    cluster_key: adalflow-adalflow-adalflow-and-common-hijack-pam-persistence-runtime-systemd-widened-with
+    coverage:
+    - title: 'AdalFlow PyPI Compromise (1.1.5–1.1.13): 9 Backdoored Builds in 108 Minutes, PyPI Fallback
+        C2 & .pth Persistence | Innovative Production'
+      url: https://innovative-production.jp/en/news/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026
+      source: Innovative Production
+      published: '2026-12-25T14:39:01.124000+00:00'
+    - title: Four fake Bitget wallet packages on PyPI target private keys and transaction recipients
+      url: https://cybersecuretoday.com/article/fake-bitget-wallet-pypi-packages-private-key-theft-december-2026
+      source: CyberSecureToday
+      published: '2026-12-25T19:48:07.811000+00:00'
+    published: '2026-12-25T14:39:01.124000+00:00'
+  - id: 227d9e75b091
+    rank: 2
+    title: Google Uncovers Backdoor in Debian's Anacron Shipped With Ubuntu and Debian
+    summary: Google researcher Charlie Schaezlein disclosed on the oss-security mailing list that a backdoor
+      was inserted into Debian's anacron, the scheduler that runs missed jobs, and shipped in versions
+      2.3-46 through 2.3-53. The code, introduced around December 2025, can execute a small preselected
+      4 KB payload with root privileges. Debian removed it in version 2.3-53.1 and released the corrected
+      package. Anyone running anacron on Debian or Ubuntu-derived systems should check the installed version
+      and upgrade to 2.3-53.1 or later.
+    url: https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    labels:
+    - supply-chain
+    - Linux
+    - open source
+    - malware
+    rationale: A backdoor actually present in released Debian/Ubuntu package versions, with a concrete
+      version check and fix (2.3-53.1) for administrators.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 227d9e75b091
+    cluster_key: anacron-and-backdoor-debian-debian-google-shipped-ubuntu-uncovers-with
+    coverage:
+    - title: Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+      url: https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+      source: The Hacker News
+      published: '2026-12-25T05:46:28+00:00'
+    - title: Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root
+      url: https://cybersecuritynews.com/debian-anacron-backdoor
+      source: Cybersecurity News
+      published: '2026-12-25T02:41:25+00:00'
+    published: '2026-12-25T05:46:28+00:00'
+    is_carryover: true
+  - id: 039627a52744
+    rank: 3
+    title: Leaked Eclipse Adoptium Key Used to Sign Altered Temurin 17 Marketplace Listing
+    summary: A bot account linked to Eclipse Adoptium pointed the marketplace download link for a Linux
+      build of Eclipse Temurin 17, the project's widely used free JDK, at an outside web host for just
+      over four minutes. Researchers found the altered listing carried fresh signatures that verify against
+      the project's marketplace signing key, which was reportedly leaked along with other CI secrets.
+      Users who pulled Temurin 17 from the marketplace should verify the build's provenance and hashes,
+      and the project should rotate the exposed signing key and audit its CI.
+    url: https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - supply-chain
+    - open source
+    - code signing
+    rationale: Stolen signing key used to make a malicious marketplace download validate; high downstream
+      exposure for Java/JDK users with clear rotation and verification actions.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 039627a52744
+    cluster_key: adoptium-altered-eclipse-key-leaked-listing-marketplace-sign-temurin-used
+    coverage:
+    - title: Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL
+      url: https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+      source: The Hacker News
+      published: '2026-12-25T06:09:38+00:00'
+    published: '2026-12-25T06:09:38+00:00'
+    is_carryover: true
+  threats:
+  - id: 401679d8316c
+    rank: 1
+    title: Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+    summary: Censys researchers say a threat actor used an Indonesian university's network and a FreeBSD-based
+      OPNsense firewall as attack infrastructure in a large WordPress campaign that scanned more than
+      351,000 sites. The attackers used the university's IP addresses to probe and target WordPress websites;
+      defenders can block or monitor the infrastructure and review WordPress logs for related scanning.
+    url: https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - WordPress
+    - active threats
+    - Firewall
+    - Attack Surface
+    rationale: Widespread active WordPress scanning campaign using a compromised university firewall;
+      concrete infrastructure and scale defenders can act on.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 401679d8316c
+    cluster_key: 000-351-abuses-attacker-campaign-firewall-over-scanned-sites-that-university-wordpress
+    coverage:
+    - title: Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+      url: https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+      source: The Hacker News
+      published: '2026-12-25T18:28:52+00:00'
+    published: '2026-12-25T18:28:52+00:00'
+  - id: d92801bafcf7
+    rank: 2
+    title: Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+    summary: Researchers identified a new generation of the BLINDINGCAN backdoor used by the North Korea-linked
+      Lazarus Group against a machine in Japan in November 2026. The code was rewritten from scratch while
+      keeping the earlier command set and response formats, and now uses X25519 key agreement, ChaCha20
+      encryption and LZMA; the toolset includes utilities to decrypt Chrome and Edge passwords.
+    url: https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - Lazarus Group
+    - North Korea
+    - malware
+    - Japan
+    - Credential Theft
+    rationale: Nation-state malware campaign with a rewritten backdoor and credential-theft tooling; fits
+      Active Threats and is not in the published list.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d92801bafcf7
+    cluster_key: and-blindingcan-chrome-decrypt-deploys-edge-lazarus-passwords-rewritten-tools-with
+    coverage:
+    - title: Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+      url: https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+      source: The Hacker News
+      published: '2026-12-25T10:01:01+00:00'
+    published: '2026-12-25T10:01:01+00:00'
+  - id: 5480baeec8fe
+    rank: 3
+    title: Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+    summary: Attackers exploited a bug in Coinbase's deposit processing to steal a small amount of the
+      exchange's own corporate funds. Coinbase said it patched the bug, found no access to its systems
+      or accounts, and that customer funds were unaffected; the incident is a reminder to monitor deposit-processing
+      logic for abuse.
+    url: https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - cryptocurrency
+    - Financial Loss
+    - active threats
+    rationale: Specific active exploit against a crypto exchange's deposit-processing logic; adds a current
+      financially motivated attack not covered elsewhere.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5480baeec8fe
+    cluster_key: bug-coinbase-corporate-deposit-exploit-funds-hackers-processing-steal
+    coverage:
+    - title: Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+      url: https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+      source: The Hacker News
+      published: '2026-12-25T17:19:21+00:00'
+    published: '2026-12-25T17:19:21+00:00'
+  vulnerabilities:
+  - id: e04e9d2fd69e
+    rank: 1
+    title: 'PaperCut Zero-Days Exploited: Fixes 26.0.8 and 25.0.15 Land Dec. 28'
+    summary: 'PaperCut confirmed targeted exploitation of internet-reachable PaperCut NG and MF Application
+      Servers through chains of multiple zero-day flaws. Fixes are now scheduled: versions 26.0.8 and
+      25.0.15 are due December 28 at 23:00 UTC, meaning exposed servers remain vulnerable until then and
+      should be taken off the internet immediately. This adds the fix versions and release timing to earlier
+      reporting that said no patch was available yet.'
+    url: https://shattered.io/papercut-ng-mf-zero-days-exploited-fixes-26-0-8-25-0-15-dec-28-dec-26
+    image: https://shattered.io/wp-content/uploads/2026/12/papercut-ng-mf-zero-days-exploited-fixes-26-0-8-25-0-15-dec-28-dec-26-img13.webp
+    sources:
+    - Shattered
+    - dotwut.io
+    - Threat Brief
+    labels:
+    - zero-day
+    - active exploitation
+    - patch
+    rationale: Actively exploited zero-days in widely deployed print servers; update because PaperCut
+      has now set patch versions and a release date.
+    is_update: true
+    supersedes: 870af6c4e4f1
+    what_changed: 'PaperCut has set a fix schedule: versions 26.0.8 and 25.0.15 are due December 28 at
+      23:00 UTC; earlier reporting said no patch was available.'
+    cluster: 870af6c4e4f1
+    cluster_key: and-days-dec-exploited-fixes-land-papercut-zero
+    coverage:
+    - title: 'PaperCut Zero-Day Exploited: 2 Fixes Land Dec. 28'
+      url: https://shattered.io/papercut-ng-mf-zero-days-exploited-fixes-26-0-8-25-0-15-dec-28-dec-26
+      source: Shattered
+      published: '2026-12-26T03:56:50+00:00'
+    - title: Daily brief
+      url: https://dotwut.io/brief
+      source: dotwut.io
+      published: '2026-12-26T07:03:51.971758+00:00'
+    - title: 'PaperCut NG/MF: targeted exploitation of zero-days with no CVE, fixes due 28 December 23:00
+        UTC · Threat Brief 25/12/2026'
+      url: https://tlpclear.fr/editions/2026-12-25/a/a-papercut-ng-mf-targeted-exploitation-of-zero-days-with-no-cv?f=
+      source: Threat Brief
+      published: '2026-12-25T05:21:59+00:00'
+    published: '2026-12-26T03:56:50+00:00'
+  - id: d17d781a9d9a
+    rank: 2
+    title: Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable
+      Version
+    summary: Adminer released version 6.3.4 to close a critical flaw (CVSS 9.8) that let a visitor without
+      an account run code on the web server through the login page, via the database management tool's
+      PostgreSQL connection code. The official Docker image still ships the vulnerable version, so administrators
+      should update both the application and any container deployments that bundle it.
+    url: https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - vulnerability
+    - RCE
+    - patch
+    rationale: Critical pre-auth RCE in a widely used database admin tool, with a fix released but the
+      official Docker image still vulnerable.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d17d781a9d9a
+    cluster_key: adminer-auth-but-critical-docker-fixes-flaw-image-official-pre-rce-still
+    coverage:
+    - title: Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable
+        Version
+      url: https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+      source: The Hacker News
+      published: '2026-12-25T15:53:47+00:00'
+    published: '2026-12-25T15:53:47+00:00'
+  - id: da600a1ed34f
+    rank: 3
+    title: Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
+    summary: Security researcher Abhinav Agarwal found three ways to bypass client certificate authentication
+      in wolfSSL, a TLS library used in servers and embedded devices. In one example, an nginx server
+      that rejected a client's certificate accepted the same client's next request because the failed
+      attempt changed which certificate authorities the server trusted. All three flaws are patched, but
+      no CVE identifiers were assigned, so operators should verify their wolfSSL builds are current rather
+      than waiting for CVE-based tracking.
+    url: https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - vulnerability
+    - TLS
+    - embedded
+    - patch
+    rationale: Authentication-bypass flaws in a widely embedded TLS library; patched but with no CVE to
+      track, so proof of update matters.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: da600a1ed34f
+    cluster_key: all-bypasses-certificate-client-cves-finds-patched-researcher-track-with-wolfssl
+    coverage:
+    - title: Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
+      url: https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+      source: The Hacker News
+      published: '2026-12-25T09:15:38+00:00'
+    published: '2026-12-25T09:15:38+00:00'
