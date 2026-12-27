@@ -1,0 +1,966 @@
+date: '2026-12-27'
+updated_at: '2026-12-27T07:07:29+00:00'
+topics:
+  ai_security:
+  - id: 171a88b23745
+    rank: 1
+    title: Orlando Health confirms AI-powered ARTEX cyberattack forced IT systems offline
+    summary: Florida healthcare system Orlando Health confirmed that recent disruptions were caused by
+      an AI-powered ARTEX cyberattack that forced the organization to take IT systems offline. It is a
+      named victim confirmation for the ARTEX agentic offensive framework, which earlier reporting tied
+      to autonomous AI-driven intrusions, and it shows the operational impact of the campaign falling
+      on a healthcare provider.
+    url: https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg
+    sources:
+    - BleepingComputer
+    - hacked.com
+    labels:
+    - AI Exploitation
+    - healthcare
+    - active threats
+    rationale: A specific new victim confirming an AI-powered ARTEX intrusion; not the same as the earlier
+      ARTEX campaign and campaign-analysis cards already published, so it is treated as a fresh incident
+      rather than an update.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 171a88b23745
+    cluster_key: artex-confirms-cyberattack-forced-health-offline-orlando-powered-systems
+    coverage:
+    - title: Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+      url: https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack
+      source: BleepingComputer
+      published: '2026-12-26T16:49:38+00:00'
+    - title: PointClickCare confirms security incident after Christmas outage
+      url: https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records
+      source: hacked.com
+      published: '2026-12-26T07:45:29.547000+00:00'
+    published: '2026-12-26T16:49:38+00:00'
+  - id: 8e6595fba885
+    rank: 2
+    title: North Korean hackers used Gemini, ChatGPT, Claude and Grok for a year
+    summary: The Next Web reports that North Korea-linked hackers used Gemini, ChatGPT, Claude and Grok
+      over roughly a year to support their operations, while related coverage links the activity to a
+      $400 million cryptocurrency theft. The reporting adds to evidence that state-backed groups are folding
+      general-purpose LLMs into real attack workflows rather than only research.
+    url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmZ3Y3gwck9HOTBUU3lKd0VtUVYyMkIyNlZxWmhMSEtFMHBQQkF1emtCNlYxeFM0TU1NU3VycXpNWmV5NVA2NnlNdEJoN0JHeW9GanEwRWJKMG8tRmVYNGpYYTJ2WUpyVXl3MC1hMW90TzRPY1IxY2FmdndsbGV6VGpzTWZhQQ
+    image: ''
+    sources:
+    - The Next Web
+    - MedyaPress
+    labels:
+    - North Korea
+    - AI
+    - cybercrime
+    rationale: Covers state-linked attackers using commercial LLMs in real operations; the two candidate
+      headlines describe the same North Korea-AI-crypto story and are collapsed into one card with the
+      more descriptive lead.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8e6595fba885
+    cluster_key: and-chatgpt-claude-for-gemini-grok-hackers-korean-north-used-year
+    coverage:
+    - title: North Korean hackers used Gemini, ChatGPT, Claude, and Grok for a year
+      url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmZ3Y3gwck9HOTBUU3lKd0VtUVYyMkIyNlZxWmhMSEtFMHBQQkF1emtCNlYxeFM0TU1NU3VycXpNWmV5NVA2NnlNdEJoN0JHeW9GanEwRWJKMG8tRmVYNGpYYTJ2WUpyVXl3MC1hMW90TzRPY1IxY2FmdndsbGV6VGpzTWZhQQ
+      source: The Next Web
+      published: '2026-12-26T13:36:12+00:00'
+    - title: North Korean hackers exploit AI in $400 million crypto theft
+      url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTFwcktsUHk3VlBSTXJkc29MZzRaUlV5WU5wb0VsTFdmWG1WdlhqeWVrOGRzZW1XOFdUWS00RWZLczNTZzFWR0RKS3otcEpmTHU0ZmRaVWdHS0didTZNY1lBdWFuajZlQklXUmZGcktzLXZZVHZnaU5Va0UtaWVZdFZIdDNZek1OamRZ
+      source: MedyaPress
+      published: '2026-12-26T19:19:05+00:00'
+    published: '2026-12-26T13:36:12+00:00'
+  - id: 873140e4eb50
+    rank: 3
+    title: Google publishes five CVE records for flaws in its AI agent network
+    summary: Google published five CVE records on 23 December 2026 for security flaws in its AI agent
+      network, according to AI Matter. In affected versions, a caller holding permission for only some
+      tools could use a tool it was not permitted to use, an authorization flaw in how agent tools are
+      scoped. Organizations running multi-tool agent deployments should review tool-permission boundaries.
+    url: https://aimatter.in/2026/12/26/google-published-records-for-five-flaws-in-its-ai
+    image: https://aimatter.in/share/2026-12-26-google-published-records-for-five-flaws-in-its-ai.png
+    sources:
+    - AI Matter
+    labels:
+    - AI agents
+    - Google
+    - privilege escalation
+    rationale: A concrete vulnerability disclosure in Google's AI agent tooling with a reproducible authorization-boundary
+      issue; not previously covered on the board.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 873140e4eb50
+    cluster_key: agent-cve-five-flaws-for-google-its-network-publishes-records
+    coverage:
+    - title: Google published records for five flaws in its AI agent network
+      url: https://aimatter.in/2026/12/26/google-published-records-for-five-flaws-in-its-ai
+      source: AI Matter
+      published: '2026-12-26T16:35:56+00:00'
+    published: '2026-12-26T16:35:56+00:00'
+  - id: 7a35e75f512e
+    rank: 4
+    title: JFrog points to fal.ai as likely target of malicious Hugging Face test repositories
+    summary: Cybersecurity News reports on JFrog's 23 December findings about more than 40 Hugging Face
+      repositories used to test attacks on AI infrastructure, saying several clues point to fal.ai as
+      the likely intended target and that the repositories centered on LoRA adapter files. JFrog did not
+      confirm that fal.ai was breached or that credentials were stolen. The report adds target identification
+      to the earlier account of the same campaign.
+    url: https://cybersecuritynews.com/hugging-face-ai-models-attacks
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-f2521c5bf9-Attackers-Use-Hugging-Face-AI-Models-to-Target-Cloud-Servers-and-Sensitive-Credentials.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - AI security
+    - supply chain
+    rationale: 'Re-surfaces the 25 December Hugging Face test-repository story only because this report
+      contains materially new detail: fal.ai named as likely target and the LoRA-adapter focus; marked
+      as an update to the earlier card.'
+    is_update: true
+    supersedes: a23f53cad219
+    what_changed: 'Adds target identification: JFrog says several clues point to fal.ai as the likely
+      target and that the repositories focused on LoRA adapter files, while confirming no breach or credential
+      theft was confirmed.'
+    cluster: a23f53cad219
+    cluster_key: face-fal-hugging-jfrog-likely-malicious-points-repositories-target-test
+    coverage:
+    - title: Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials
+      url: https://cybersecuritynews.com/hugging-face-ai-models-attacks
+      source: Cybersecurity News
+      published: '2026-12-27T05:50:22+00:00'
+    published: '2026-12-27T05:50:22+00:00'
+  breaches:
+  - id: 19dba0755129
+    rank: 1
+    title: Fujicco reports data theft affecting approximately 2.43 million customer database entries
+    summary: Japanese food company Fujicco confirmed unauthorized access and data leakage in its online
+      and telephone ordering database, with an initial estimate of about 2.43 million customer database
+      entries affected — a record count, not confirmed unique people. The company says additional account
+      data may have been accessed without confirmed extraction; customers should watch for phishing and
+      credential-reuse attempts.
+    url: https://cyberunfold.com/news/fujicco-reports-data-theft-affecting-approximately-243-million-customer-database-entries
+    image: https://cyberunfold.com/images/categories/files-0.png
+    sources:
+    - CyberUnfold
+    - DataBreaches.net
+    - CIO Monitor
+    - CybersecurityBeat
+    labels:
+    - data breach
+    - Breach Notice
+    rationale: Large-scale confirmed data theft at a named food company, with about 2.43 million customer
+      database entries affected.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 19dba0755129
+    cluster_key: affecting-approximately-customer-data-database-entries-fujicco-million-reports-theft
+    coverage:
+    - title: Fujicco reports data theft affecting approximately 2.43 million customer database entries
+        | CyberUnfold
+      url: https://cyberunfold.com/news/fujicco-reports-data-theft-affecting-approximately-243-million-customer-database-entries
+      source: CyberUnfold
+      published: '2026-12-26T03:45:41+00:00'
+    - title: 'JPN: My Number data from 300,000 accounts possibly leaked in cyberattack'
+      url: https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack
+      source: DataBreaches.net
+      published: '2026-12-26T17:13:17+00:00'
+    - title: 'Rogers Data Breach: Internal Support Tool Exposes Customer Data in 3 Provinces'
+      url: https://ciomonitor.com/articles/3-provinces-affected-as-rogers-discloses-internal-support-breach
+      source: CIO Monitor
+      published: '2026-12-27T02:52:27.550701+00:00'
+    - title: A misused session key opened NHG Health records for 1.1 million people
+      url: https://cybersecuritybeat.com/2026/12/26/a-misused-session-key-opened-nhg-health-records-for-1-1-million-people
+      source: CybersecurityBeat
+      published: '2026-12-26T23:15:33+00:00'
+    published: '2026-12-26T03:45:41+00:00'
+  - id: a6ab6d00793a
+    rank: 2
+    title: Nexi confirms hackers stole card data and CVV codes in breach affecting 42,000 transactions
+    summary: Italian payments group Nexi says attackers gained unauthorized access to one of its systems
+      and stole payment card data linked to approximately 42,000 transactions, including card security
+      codes (CVVs) in a limited number of cases and contact details in fewer cases. Nexi detected the
+      intrusion on December 10, 2026, contained it, and issued a breach notice on December 21; cardholders
+      should review statements and watch for fraud.
+    url: https://cybersecuritynews.com/nexi-data-breach
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261226-5784174389-Nexi-data-breach.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    - The Hacker News
+    - BleepingComputer
+    labels:
+    - data breach
+    - Breach Notice
+    rationale: Confirmed card-data breach at a major payments processor, with CVVs exposed in some cases;
+      cardholders need to monitor accounts.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a6ab6d00793a
+    cluster_key: 000-affecting-and-breach-card-codes-confirms-cvv-data-hackers-nexi-stole
+    coverage:
+    - title: Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions
+      url: https://cybersecuritynews.com/nexi-data-breach
+      source: Cybersecurity News
+      published: '2026-12-26T13:22:23+00:00'
+    - title: Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
+      url: https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+      source: The Hacker News
+      published: '2026-12-26T08:47:44+00:00'
+    - title: WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+      url: https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+      source: The Hacker News
+      published: '2026-12-26T06:46:11+00:00'
+    - title: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+      url: https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals
+      source: BleepingComputer
+      published: '2026-12-26T15:32:34+00:00'
+    published: '2026-12-26T13:22:23+00:00'
+  - id: 797652098d16
+    rank: 3
+    title: Blackboard takes learning platform offline worldwide over security incident
+    summary: Blackboard took its learning platform offline worldwide on December 26, 2026 while investigating
+      a security incident affecting its LMS. The shutdown cut universities off from course materials during
+      study weeks before exams, including KU Leuven, Antwerp and Hasselt in Belgium; the company has not
+      said whether data was accessed.
+    url: https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - cyberattack
+    - education
+    rationale: Global LMS outage at a named education platform during exam preparation; security incident
+      confirmed.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 797652098d16
+    cluster_key: blackboard-incident-learning-offline-over-platform-security-takes-worldwide
+    coverage:
+    - title: Blackboard takes its learning platform offline worldwide over security incident, cutting
+        off universities
+      url: https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities
+      source: DataBreaches.net
+      published: '2026-12-26T13:17:20+00:00'
+    published: '2026-12-26T13:17:20+00:00'
+  - id: 1fc0b47e06f7
+    rank: 4
+    title: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+    summary: Coinbase confirmed that threat actors exploited a vulnerability in its platform on Christmas
+      Day to steal corporate funds, following reports of more than $86 million in suspicious cryptocurrency
+      withdrawals. The exchange said the bug was patched and customer funds were unaffected; the widened
+      reported impact is a material update to earlier coverage.
+    url: https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals
+    image: https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - cyberattack
+    - cryptocurrency
+    - Financial Loss
+    rationale: Material update on the previously published Coinbase deposit-processing exploit, adding
+      confirmation and an $80M+ reported withdrawal figure.
+    is_update: true
+    supersedes: 5480baeec8fe
+    what_changed: Coinbase confirmed the Christmas Day exploit, and reports now cite over $80 million
+      — and more than $86 million in suspicious withdrawals — tied to the incident, a significant scale-up
+      from the earlier 'small amount' description.
+    cluster: 5480baeec8fe
+    cluster_key: after-christmas-coinbase-confirms-crypto-day-exploit-million-withdrawals
+    coverage:
+    - title: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+      url: https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals
+      source: BleepingComputer
+      published: '2026-12-26T15:32:34+00:00'
+    published: '2026-12-26T15:32:34+00:00'
+  fraud_phishing:
+  - id: 0f8a3ab68837
+    rank: 1
+    title: Fake NCSC 'safety protocol' Android app lets scammers read bank cards during bank-impersonation
+      calls
+    summary: 'Callers posing as bank staff tell victims their account is at risk and send them to a lookalike
+      of the Dutch NCSC website to install a ''safety protocol'' app. Security analyst Jeroen Gui took
+      the Android app apart and found it abuses the phone''s NFC reader: holding a bank card against the
+      handset lets the scammers read its data. The convincing bank-impersonation call plus an official-looking
+      regulator site makes the lure hard to question.'
+    url: https://codingdelta.com/news/stories/458-fake-ncsc-app-lets-thieves-use-your-bank-card-from-a-distance
+    image: https://codingdelta.com/og-image.png
+    sources:
+    - Coding Delta
+    labels:
+    - Fraud
+    - Impersonation
+    - phishing
+    - social engineering
+    - Android
+    rationale: Concrete, convincing bank-impersonation scam that turns a fake NCSC safety check into remote
+      bank-card theft.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0f8a3ab68837
+    cluster_key: android-app-bank-cards-during-fake-lets-ncsc-protocol-read-safety-scammers
+    coverage:
+    - title: Fake NCSC app lets thieves use your bank card from a distance
+      url: https://codingdelta.com/news/stories/458-fake-ncsc-app-lets-thieves-use-your-bank-card-from-a-distance
+      source: Coding Delta
+      published: '2026-12-27T06:09:25+01:00'
+    published: '2026-12-27T06:09:25+01:00'
+  - id: 9b0738480605
+    rank: 2
+    title: Nepali 'Ncell New Year' page offers Rs 3,000 cash for WhatsApp shares
+    summary: A Nepali-language giveaway page on hawui[.]buzz uses Ncell's logo and a 'Happy New Year!'
+      greeting to promise Rs 3,000 in cash to everyone, illustrated with a woman holding a phone, fireworks
+      and a temple. It asks visitors for their mobile number, pretends to check it, and tells them to
+      share the offer on WhatsApp. The share-to-unlock mechanic and use of a real carrier's branding make
+      it a recognizable holiday giveaway scam likely to spread through family and friend groups.
+    url: https://scamarchive.org/scams/share-to-unlock-prize-scam/fake-ncell-new-year-3000-rupee-cash-gift-page-in-nepali-on-hawui-buzz-that-asks-you-to-share-it-on-whatsapp
+    image: https://scamarchive.org/images/share-to-unlock-prize-scam/fake-ncell-new-year-3000-rupee-cash-gift-page-in-nepali-on-hawui-buzz-that-asks-you-to-share-it-on-whatsapp.jpg
+    sources:
+    - scamarchive.org
+    labels:
+    - Fraud
+    - Consumer Scam
+    - social engineering
+    rationale: Timely, widely shareable carrier-branded giveaway lure with concrete page details and a
+      clear WhatsApp propagation mechanism.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9b0738480605
+    cluster_key: 000-cash-for-ncell-nepali-new-offers-page-shares-whatsapp-year
+    coverage:
+    - title: Fake Ncell New Year 3,000-rupee cash gift page in Nepali on hawui[.]buzz that asks you to
+        share it on WhatsApp
+      url: https://scamarchive.org/scams/share-to-unlock-prize-scam/fake-ncell-new-year-3000-rupee-cash-gift-page-in-nepali-on-hawui-buzz-that-asks-you-to-share-it-on-whatsapp
+      source: scamarchive.org
+      published: '2026-12-27T07:04:06.599070+00:00'
+    published: '2026-12-27T07:04:06.599070+00:00'
+  - id: 6f4f1d5f686a
+    rank: 3
+    title: Telegram channel claims $182,000 phishing loss
+    summary: A Telegram channel post claims a victim lost $182,000 in a phishing scam and wished the attacker
+      a Merry Christmas. The report gives no lure text, impersonated brand or technical detail, so it
+      is a single claimed loss rather than a documented campaign. It is included as evidence that holiday-season
+      phishing is still drawing large losses, but it provides no indicators for defenders to act on.
+    url: https://www.dwc.news/posts/telegram-channel-reports-182k-phishing-loss-261226
+    image: https://www.dwc.news/news-covers/responsive/d493bcf0a37cbfb1e3286262-800.webp
+    sources:
+    - DWC News
+    labels:
+    - phishing
+    - Fraud
+    rationale: Only remaining phishing-specific candidate; a claimed high-value loss, though thinly sourced
+      and lacking lure details.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6f4f1d5f686a
+    cluster_key: 000-182-channel-claims-loss-phishing-telegram
+    coverage:
+    - title: Telegram reports $182K phishing scam | DWC News
+      url: https://www.dwc.news/posts/telegram-channel-reports-182k-phishing-loss-261226
+      source: DWC News
+      published: '2026-12-26T03:25:08.466000+00:00'
+    published: '2026-12-26T03:25:08.466000+00:00'
+  policy:
+  - id: 5967a523ecf2
+    rank: 1
+    title: France's online fines portal stays offline as payment deadlines are not extended
+    summary: France's amendes.gouv.fr traffic-fine payment portal has been offline since 24 December after
+      a claimed data theft, and authorities have not extended payment deadlines, so late-payment penalties
+      continue to apply. The Interior Ministry says it has not established that its own systems were breached,
+      while fines can still be paid by phone or in person. The clarification updates earlier reporting
+      on the scope and consequences of the suspected hack.
+    url: https://tech.kijimag.com/en/news/frances-fines-portal-stays-offline-after-a-hack-claim-and-the-late-payment
+    image: https://tech.kijimag.com/media/01masv2m0zvjxm8wte073pw7wz-share-1200.b03766c1e9.jpg
+    sources:
+    - Kiji Tech
+    - Civitas Times
+    labels:
+    - policy
+    - government
+    rationale: Adds official clarification that the Interior Ministry has not established a breach of
+      its own systems and confirms that payment deadlines were not extended, affecting what drivers must
+      do.
+    is_update: true
+    supersedes: 9ca5936ac909
+    what_changed: The Interior Ministry says it has not established that its own systems were breached;
+      the portal remains offline since 24 December and payment deadlines were not extended, so late-payment
+      penalties continue.
+    cluster: 9ca5936ac909
+    cluster_key: are-deadlines-extended-fines-france-not-offline-online-payment-portal-stays
+    coverage:
+    - title: France's fines portal stays offline after a hack claim, and the late-payment penalty keeps
+        running
+      url: https://tech.kijimag.com/en/news/frances-fines-portal-stays-offline-after-a-hack-claim-and-the-late-payment
+      source: Kiji Tech
+      published: '2026-12-26T13:19:32+00:00'
+    - title: France suspends online fine payments after a claimed data theft
+      url: https://civitastimes.com/en/countries/2026/12/france-suspends-online-fine-payments-after-claimed-data-leak-dec2026
+      source: Civitas Times
+      published: '2026-12-26T17:51:03+00:00'
+    published: '2026-12-26T13:19:32+00:00'
+  - id: 7cfca578f9bc
+    rank: 2
+    title: INTERPOL's HAECHI VII seized $142 million and identified 5,760 suspects
+    summary: INTERPOL's HAECHI VII operation, run across 48 jurisdictions between July and November 2026,
+      identified 5,760 suspects and seized about $142 million in assets in a crackdown on cyber-enabled
+      financial crime, according to a release dated 21 December. The updated suspect count raises the
+      earlier reported figure of 5,000 and adds detail on the operation's timing and geographic scope.
+    url: https://protect.computer/news/2026-12-26-interpol-haechi-vii-142-million-seized
+    image: https://protect.computer/images/news/2026-12-26-interpol-haechi-vii-142-million-seized.jpg
+    sources:
+    - Protect.Computer — Simple Security for Everyone
+    - WTM News
+    labels:
+    - interpol
+    - law enforcement
+    - cybercrime
+    rationale: Updates the previously published HAECHI VII item with a corrected and higher suspect count
+      and additional details on the operation's dates and jurisdiction count.
+    is_update: true
+    supersedes: e2d37070d1c4
+    what_changed: The suspect count was updated from 5,000 to 5,760, with reporting specifying that the
+      operation ran between July and November 2026 across 48 jurisdictions.
+    cluster: e2d37070d1c4
+    cluster_key: 142-760-and-haechi-identified-interpol-million-seized-suspects-vii
+    coverage:
+    - title: INTERPOL's HAECHI VII Seizes $142M and Names 5,760 Suspects
+      url: https://protect.computer/news/2026-12-26-interpol-haechi-vii-142-million-seized
+      source: Protect.Computer — Simple Security for Everyone
+      published: '2026-12-26T05:47:00+00:00'
+    - title: INTERPOL-led fraud crackdown seizes $142 million and identifies 5,760 suspects
+      url: https://wtm-news.com/interpol-led-fraud-crackdown-seizes-142-million-and-identifies-5760-suspects
+      source: WTM News
+      published: '2026-12-26T13:35:45+00:00'
+    published: '2026-12-26T05:47:00+00:00'
+  - id: 83006f5efa59
+    rank: 3
+    title: South Korea police repatriate Ukrainian suspect in CLOP ransomware case
+    summary: South Korean police repatriated a Ukrainian member of the CLOP ransomware group accused of
+      encrypting 720 computer systems at universities and companies and extorting virtual assets.
+    url: https://view.asiae.co.kr/en/article/2026122420002828302
+    image: https://cphoto.asiae.co.kr/listimglink/1/2026122512590358716_1798171144.jpg
+    sources:
+    - The Asia Business Daily
+    labels:
+    - law enforcement
+    - ransomware
+    - cybercrime
+    rationale: A concrete arrest and repatriation of a suspected ransomware operator.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 83006f5efa59
+    cluster_key: case-clop-korea-police-ransomware-repatriate-south-suspect-ukrainian
+    coverage:
+    - title: Pays the Price for Targeting South Korea... Police Repatriate 'Ukrainian Crime Ring Member'
+        - The Asia Business Daily
+      url: https://view.asiae.co.kr/en/article/2026122420002828302
+      source: The Asia Business Daily
+      published: '2026-12-25T10:30:00+09:00'
+    published: '2026-12-25T10:30:00+09:00'
+    is_carryover: true
+  security_tools:
+  - id: 0750108a0075
+    rank: 1
+    title: Kali Linux 2026.4 released with five new hacking tools, GNOME 51 and kernel 7.2.15
+    summary: Kali Linux 2026.4 is the year-end release of the offensive security distribution, adding
+      five new tools to its repositories along with 148 package updates and the GNOME 51 desktop. The
+      main Kali kernel moves from Linux 7.1.5 to 7.2.15, Raspberry Pi images get a separate kernel update,
+      and Kali NetHunter adds support for round smartwatch screens across its apps. It gives pentesters
+      and security researchers a refreshed, ready-to-run toolkit they can upgrade into today.
+    url: https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51
+    image: https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg
+    sources:
+    - BleepingComputer
+    - Cybersecurity News
+    labels:
+    - security tools
+    - Linux
+    - Pentesting
+    rationale: Major release of a widely used security distribution with five new tools and a kernel/desktop
+      refresh; concrete, downloadable software.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0750108a0075
+    cluster_key: 2026-and-five-gnome-hacking-kali-kernel-linux-new-released-tools-with
+    coverage:
+    - title: Kali Linux 2026.4 released with 5 new tools, GNOME 51
+      url: https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51
+      source: BleepingComputer
+      published: '2026-12-26T14:31:40+00:00'
+    - title: Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates
+      url: https://cybersecuritynews.com/kali-linux-2026-4-release
+      source: Cybersecurity News
+      published: '2026-12-27T02:25:06+00:00'
+    published: '2026-12-26T14:31:40+00:00'
+  - id: 0e7e0a7459c5
+    rank: 2
+    title: 'Open Suite 20261226: open-source web security testing suite update'
+    summary: Open Suite is an open-source web security testing suite, shipped as Linux AppImages, macOS
+      disk images and a Windows zip. The 20261226 build improves workflow usability — a right click on
+      a request works wherever requests are listed, and a scan task's Logger panel is updated — giving
+      testers a downloadable, inspectable proxy-and-scanning environment.
+    url: https://github.com/open-web-security/open-suite/releases/tag/20261226-133020
+    image: https://opengraph.githubassets.com/9457466e7c5f71b8c3b084f2e67fb947dbbe34455d51b051c0edf17331b86403/open-web-security/open-suite/releases/tag/20261226-133020
+    sources:
+    - GitHub
+    labels:
+    - Web Security
+    - security tools
+    - open source
+    rationale: New release of an inspectable web testing suite with cross-platform builds, usable by pentesters
+      today.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0e7e0a7459c5
+    cluster_key: 20261226-open-open-security-source-suite-suite-testing-update-web
+    coverage:
+    - title: Release Open Suite 20261226-133020 · open-web-security/open-suite
+      url: https://github.com/open-web-security/open-suite/releases/tag/20261226-133020
+      source: GitHub
+      published: '2026-12-27T07:04:06.599070+00:00'
+    published: '2026-12-27T07:04:06.599070+00:00'
+  - id: 04b247b303a7
+    rank: 3
+    title: 'VulnRadar v4.1.0: vulnerability scanner grades now reflect real findings'
+    summary: VulnRadar v4.1.0 is a new release of the open-source vulnerability scanning project. The
+      release notes say grades now follow what a scan actually found, whole-site scans report what they
+      left out, and an API key can do more — with no breaking changes and nothing to run by hand to upgrade.
+    url: https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.1.0
+    image: https://opengraph.githubassets.com/ccfd7404d9fcc2a16154c16003d5ae66f62776d869f3f76b73e0c0de0c383c4f/VulnRadar/vulnradar.dev/releases/tag/v4.1.0
+    sources:
+    - GitHub
+    labels:
+    - security tools
+    - vulnerability
+    - open source
+    rationale: Versioned release of a vulnerability scanner with user-visible scoring and API improvements.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 04b247b303a7
+    cluster_key: findings-grades-now-real-reflect-scanner-vulnerability-vulnradar
+    coverage:
+    - title: Release v4.1.0 · VulnRadar/vulnradar.dev
+      url: https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.1.0
+      source: GitHub
+      published: '2026-12-27T07:04:06.599070+00:00'
+    published: '2026-12-27T07:04:06.599070+00:00'
+  - id: f34fdb73096c
+    rank: 4
+    title: 'KAMSTRIKE: modular offensive framework for IP cameras, CCTV, NVRs and DVRs'
+    summary: KAMSTRIKE is a modular offensive framework for IP cameras, CCTV, NVRs and DVRs, listed on
+      KitPloit. It combines asynchronous port scanning, vendor fingerprinting, CVE exploit checks, default-credential
+      spraying and RTSP/ONVIF media discovery for authorized testing of surveillance and embedded video
+      devices.
+    url: https://kitploit.com/en/tools/github/karim852/kamstrike
+    image: https://assets.kitploit.com/production/public/tools/68043/b6506748010c358542eb6c35af47bee2d2385c6b987216cc907e523cdade8fff-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Pentesting
+    - security tools
+    rationale: Concrete, modular red-team tool targeting surveillance/embedded devices, runnable by testers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f34fdb73096c
+    cluster_key: and-cameras-cctv-dvrs-for-framework-kamstrike-modular-nvrs-offensive
+    coverage:
+    - title: KAMSTRIKE
+      url: https://kitploit.com/en/tools/github/karim852/kamstrike
+      source: KitPloit
+      published: '2026-12-26T15:02:16+00:00'
+    published: '2026-12-26T15:02:16+00:00'
+  - id: 76e0695ff2f7
+    rank: 5
+    title: 'HardenAudit-Linux: POSIX-sh hardening audit with Lynis baseline and CIS checks'
+    summary: HardenAudit-Linux is a read-only Linux hardening auditor written in POSIX shell that runs
+      the Lynis baseline plus roughly 140 CIS-style checks over accounts, sudo, ports, containers, services
+      and end-of-life software. It emits offline HTML, CSV and JSON reports, giving administrators a runnable,
+      non-invasive way to baseline host hardening.
+    url: https://kitploit.com/en/tools/github/karim852/hardenaudit-linux
+    image: https://assets.kitploit.com/production/public/tools/68045/80a46e709604a68f9580db9fa3d550c0dc6cd8df8effeed5d68a385a694f91a1-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Linux
+    - security tools
+    - open source
+    rationale: Distinct from the earlier vigil tool; a read-only, portable hardening auditor administrators
+      can run directly.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 76e0695ff2f7
+    cluster_key: and-audit-baseline-checks-cis-hardenaudit-hardening-linux-lynis-posix-with
+    coverage:
+    - title: HardenAudit-Linux
+      url: https://kitploit.com/en/tools/github/karim852/hardenaudit-linux
+      source: KitPloit
+      published: '2026-12-26T16:02:16+00:00'
+    published: '2026-12-26T16:02:16+00:00'
+  - id: bb6b26c931a4
+    rank: 6
+    title: 'Pentest-Swarm-AI v0.4.7: autonomous AI pentesting swarm for web and API targets'
+    summary: Pentest-Swarm-AI v0.4.7 is a new build of an autonomous AI pentesting swarm that coordinates
+      recon, exploit and report agents against web apps and REST/GraphQL APIs. Findings are verified with
+      non-LLM oracles and the tool can generate working proofs of concept.
+    url: https://kitploit.com/en/posts/pentest-swarm-ai-41a2d5ac604fb383
+    image: https://assets.kitploit.com/production/public/tools/61132/13ef2754f40977be1c306ae60b3cdcf6e73497851c6577131726a70ca3876ac8-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - AI agents
+    - Pentesting
+    - security tools
+    rationale: Versioned, distinct AI pentesting framework with concrete verification via non-LLM oracles.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bb6b26c931a4
+    cluster_key: and-api-autonomous-for-pentest-pentesting-swarm-swarm-targets-web
+    coverage:
+    - title: Pentest-Swarm-AI v0.4.7
+      url: https://kitploit.com/en/posts/pentest-swarm-ai-41a2d5ac604fb383
+      source: KitPloit
+      published: '2026-12-26T10:01:28+00:00'
+    published: '2026-12-26T10:01:28+00:00'
+  - id: c905e7e42c8a
+    rank: 7
+    title: 'httpsapsan: on-device Android HTTP(S) traffic inspector with capture, decrypt and replay'
+    summary: httpsapsan is an open-source HTTP(S) traffic inspector for Android that captures, decrypts,
+      edits, mocks and replays app requests entirely on the phone with no computer required. It exports
+      to Postman and HAR to help testers find security issues, with a root-optional setup and an SSL-pinning
+      bypass in a beta premium tier.
+    url: https://kitploit.com/en/tools/github/flesh91/httpsapsan
+    image: https://assets.kitploit.com/production/public/tools/68041/ea7e3e59d84cb08be2a4ae122203751f486f4c38e4878af1355007c09b378534-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - Android
+    - security tools
+    - Web Security
+    rationale: New, distinct mobile app testing tool (differs from the earlier gingersnap) with inspectable
+      source and captured traffic export.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c905e7e42c8a
+    cluster_key: and-android-capture-decrypt-device-http-httpsapsan-inspector-replay-traffic-with
+    coverage:
+    - title: httpsapsan
+      url: https://kitploit.com/en/tools/github/flesh91/httpsapsan
+      source: KitPloit
+      published: '2026-12-27T02:44:18+00:00'
+    published: '2026-12-27T02:44:18+00:00'
+  supply_chain:
+  - id: 71e12cb626df
+    rank: 1
+    title: Malicious npm package epismo flagged for malicious code (MAL-2026-22359)
+    summary: Corgea published a critical malware advisory, GHSA-h7vp-6jqg-xxgm (MAL-2026-22359), for the
+      npm package 'epismo', listed as containing malicious code. Developers and build teams should check
+      package manifests, lockfiles and container images for epismo, remove it, and rotate any credentials
+      or tokens exposed on hosts and CI runners where it was installed.
+    url: https://corgea.com/advisories/malware/GHSA-h7vp-6jqg-xxgm
+    image: https://corgea.com/screenshot.svg
+    sources:
+    - Corgea
+    labels:
+    - malicious-package
+    - npm
+    rationale: Concrete malicious npm package advisory naming the package and the check required, matching
+      the registry-malware focus of the Supply Chain topic.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 71e12cb626df
+    cluster_key: 2026-22359-code-epismo-flagged-for-mal-malicious-malicious-npm-package
+    coverage:
+    - title: 'GHSA-h7vp-6jqg-xxgm malware advisory: critical-sev… | Corgea'
+      url: https://corgea.com/advisories/malware/GHSA-h7vp-6jqg-xxgm
+      source: Corgea
+      published: '2026-12-26T18:42:23+00:00'
+    published: '2026-12-26T18:42:23+00:00'
+  - id: 00e911d3393f
+    rank: 2
+    title: AdalFlow hijack widened to adalflow-runtime and adalflow-common with systemd/PAM persistence
+    summary: New detail on the AdalFlow PyPI compromise shows that in addition to the nine backdoored
+      releases (1.1.5 through 1.1.13), two companion packages — adalflow-runtime and adalflow-common —
+      were also pushed to PyPI, all within about 108 minutes on December 24, 2026. The builds run an import-time
+      infostealer using a PyPI JSON API fallback command-and-control channel and add .pth, systemd and
+      PAM persistence rather than only .pth startup hooks. Anyone who installed AdalFlow, adalflow-runtime
+      or adalflow-common in that window should remove them, hunt hosts and CI runners for the persistence
+      mechanisms, and rotate AI API keys and other credentials.
+    url: https://innovative-production.jp/en/news/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026
+    image: https://innovative-production.jp/en/news/og/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026.png
+    sources:
+    - Innovative Production
+    - CyberSecureToday
+    labels:
+    - pypi
+    - malicious-package
+    - supply-chain
+    - Credential Theft
+    rationale: Adds concrete new scope and root-cause detail to the already-published AdalFlow hijack
+      — two additional backdoored packages to remove plus systemd/PAM persistence and PyPI fallback C2
+      beyond the previously reported .pth hooks.
+    is_update: true
+    supersedes: 29f8311a136b
+    what_changed: Names two additional hijacked packages, adalflow-runtime and adalflow-common, for removal,
+      and adds the PyPI JSON API fallback command-and-control channel plus systemd and PAM persistence
+      mechanisms on top of the .pth startup hooks already reported.
+    cluster: 29f8311a136b
+    cluster_key: adalflow-adalflow-adalflow-and-common-hijack-pam-persistence-runtime-systemd-widened-with
+    coverage:
+    - title: 'AdalFlow PyPI Compromise (1.1.5–1.1.13): 9 Backdoored Builds in 108 Minutes, PyPI Fallback
+        C2 & .pth Persistence | Innovative Production'
+      url: https://innovative-production.jp/en/news/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026
+      source: Innovative Production
+      published: '2026-12-25T14:39:01.124000+00:00'
+    - title: Four fake Bitget wallet packages on PyPI target private keys and transaction recipients
+      url: https://cybersecuretoday.com/article/fake-bitget-wallet-pypi-packages-private-key-theft-december-2026
+      source: CyberSecureToday
+      published: '2026-12-25T19:48:07.811000+00:00'
+    published: '2026-12-25T14:39:01.124000+00:00'
+    is_carryover: true
+  - id: 227d9e75b091
+    rank: 3
+    title: Google Uncovers Backdoor in Debian's Anacron Shipped With Ubuntu and Debian
+    summary: Google researcher Charlie Schaezlein disclosed on the oss-security mailing list that a backdoor
+      was inserted into Debian's anacron, the scheduler that runs missed jobs, and shipped in versions
+      2.3-46 through 2.3-53. The code, introduced around December 2025, can execute a small preselected
+      4 KB payload with root privileges. Debian removed it in version 2.3-53.1 and released the corrected
+      package. Anyone running anacron on Debian or Ubuntu-derived systems should check the installed version
+      and upgrade to 2.3-53.1 or later.
+    url: https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    labels:
+    - supply-chain
+    - Linux
+    - open source
+    - malware
+    rationale: A backdoor actually present in released Debian/Ubuntu package versions, with a concrete
+      version check and fix (2.3-53.1) for administrators.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 227d9e75b091
+    cluster_key: anacron-and-backdoor-debian-debian-google-shipped-ubuntu-uncovers-with
+    coverage:
+    - title: Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+      url: https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+      source: The Hacker News
+      published: '2026-12-25T05:46:28+00:00'
+    - title: Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root
+      url: https://cybersecuritynews.com/debian-anacron-backdoor
+      source: Cybersecurity News
+      published: '2026-12-25T02:41:25+00:00'
+    published: '2026-12-25T05:46:28+00:00'
+    is_carryover: true
+  threats:
+  - id: 796614e20b80
+    rank: 1
+    title: 'Polish Parish Websites Hit by Ransomware Attack: Provider Explains What Data Was on the Server'
+    summary: Tech-Studio, the hosting provider for Polish parish websites, confirmed that attackers accessed
+      some hosting accounts in a Christmas Eve ransomware attack, but said no sacramental registers or
+      parishioner records were stored on the compromised server. The provider's findings give parishes
+      and hosting customers a concrete incident to check for.
+    url: https://www.securhub.pl/en/blog/2026-12-27-polish-parish-websites-hit-by-ransomware-attack-provider-explains
+    image: https://www.securhub.pl/img/news/2026-12-27-atak-na-polskie-parafie-dostawca-wyjasnia-jakie-dane-byly-na-serwerze.webp
+    sources:
+    - SecurHUB
+    labels:
+    - ransomware
+    - active threats
+    rationale: Concrete ransomware attack on Polish parish websites with provider incident findings, rather
+      than a generic threat roundup.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 796614e20b80
+    cluster_key: attack-data-explains-hit-parish-polish-provider-ransomware-the-was-websites-what
+    coverage:
+    - title: 'Polish Parish Websites Hit by Ransomware Attack: Provider Explains What Data Was on the
+        Server'
+      url: https://www.securhub.pl/en/blog/2026-12-27-polish-parish-websites-hit-by-ransomware-attack-provider-explains
+      source: SecurHUB
+      published: '2026-12-27T06:32:00+01:00'
+    published: '2026-12-27T06:32:00+01:00'
+  - id: 401679d8316c
+    rank: 2
+    title: Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+    summary: Censys researchers say a threat actor used an Indonesian university's network and a FreeBSD-based
+      OPNsense firewall as attack infrastructure in a large WordPress campaign that scanned more than
+      351,000 sites. The attackers used the university's IP addresses to probe and target WordPress websites;
+      defenders can block or monitor the infrastructure and review WordPress logs for related scanning.
+    url: https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - WordPress
+    - active threats
+    - Firewall
+    - Attack Surface
+    rationale: Widespread active WordPress scanning campaign using a compromised university firewall;
+      concrete infrastructure and scale defenders can act on.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 401679d8316c
+    cluster_key: 000-351-abuses-attacker-campaign-firewall-over-scanned-sites-that-university-wordpress
+    coverage:
+    - title: Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+      url: https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+      source: The Hacker News
+      published: '2026-12-25T18:28:52+00:00'
+    published: '2026-12-25T18:28:52+00:00'
+    is_carryover: true
+  - id: d92801bafcf7
+    rank: 3
+    title: Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+    summary: Researchers identified a new generation of the BLINDINGCAN backdoor used by the North Korea-linked
+      Lazarus Group against a machine in Japan in November 2026. The code was rewritten from scratch while
+      keeping the earlier command set and response formats, and now uses X25519 key agreement, ChaCha20
+      encryption and LZMA; the toolset includes utilities to decrypt Chrome and Edge passwords.
+    url: https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - Lazarus Group
+    - North Korea
+    - malware
+    - Japan
+    - Credential Theft
+    rationale: Nation-state malware campaign with a rewritten backdoor and credential-theft tooling; fits
+      Active Threats and is not in the published list.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d92801bafcf7
+    cluster_key: and-blindingcan-chrome-decrypt-deploys-edge-lazarus-passwords-rewritten-tools-with
+    coverage:
+    - title: Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+      url: https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+      source: The Hacker News
+      published: '2026-12-25T10:01:01+00:00'
+    published: '2026-12-25T10:01:01+00:00'
+    is_carryover: true
+  vulnerabilities:
+  - id: bbac34fcbf8c
+    rank: 1
+    title: Apple patches CVE-2026-114015 TLS flaw in iOS, iPadOS and macOS 27.3.1
+    summary: Apple fixed CVE-2026-114015, a certificate-validation flaw in the BoringSSL TLS code behind
+      connection checks, which could let an attacker on an untrusted network intercept an iPhone's or
+      Mac's encrypted traffic. The fix shipped December 21, 2026 in iOS 27.3.1, iPadOS 27.3.1 and macOS
+      Golden Gate 27.3.1, with separate updates for older supported devices. No in-the-wild exploitation
+      reported; the flaw was demonstrated in the lab as a zero-click AirDrop attack. Users should update
+      all Apple devices, especially before joining public Wi-Fi.
+    url: https://cybersecuritynews.com/apple-tls-vulnerability
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261226-36f04ca680-Apple-TLS-vulnerability.png/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - Apple
+    - TLS
+    - patch
+    - security update
+    rationale: A patched critical-grade flaw in widely deployed Apple software with a clear user action
+      (update iOS/iPadOS/macOS). The macOS 27.3.1 patch and the traffic-interception impact are new relative
+      to the earlier AirDrop-focused card, so it runs as an update.
+    is_update: true
+    supersedes: 6be05654e6c3
+    what_changed: Adds macOS Golden Gate 27.3.1 (plus separate updates for older supported devices) to
+      the fix list and frames the flaw as TLS traffic interception on untrusted Wi-Fi, not only the zero-click
+      AirDrop lab demonstration.
+    cluster: 6be05654e6c3
+    cluster_key: 114015-2026-and-apple-cve-flaw-ios-ipados-macos-patches-tls
+    coverage:
+    - title: Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi
+      url: https://cybersecuritynews.com/apple-tls-vulnerability
+      source: Cybersecurity News
+      published: '2026-12-26T03:31:32+00:00'
+    published: '2026-12-26T03:31:32+00:00'
+  - id: bba77fd0ce39
+    rank: 2
+    title: AI-accelerated flaw discovery is forcing faster mobile OS update cadence
+    summary: WIRED reports that Apple, Google and other mobile OS makers are changing how they ship security
+      updates because AI tools are accelerating the discovery of software flaws. The practical takeaway
+      for users and administrators is more frequent, mid-cycle patches instead of a once-a-year rhythm,
+      and a need to budget for more routine update cycles on phones and tablets.
+    url: https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now
+    image: https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg
+    sources:
+    - WIRED Security
+    labels:
+    - security update
+    - patch
+    - AI
+    - Apple
+    rationale: A broad, relevant patching-trend story that rounds out the topic to the minimum item count;
+      no specific vulnerability or CVE, so it sits below the two actionable updates.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bba77fd0ce39
+    cluster_key: accelerated-cadence-discovery-faster-flaw-forcing-mobile-update
+    coverage:
+    - title: You’ll Need to Update Your Phone More Often Now
+      url: https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now
+      source: WIRED Security
+      published: '2026-12-26T10:00:00+00:00'
+    published: '2026-12-26T10:00:00+00:00'
+  - id: e04e9d2fd69e
+    rank: 3
+    title: 'PaperCut Zero-Days Exploited: Fixes 26.0.8 and 25.0.15 Land Dec. 28'
+    summary: 'PaperCut confirmed targeted exploitation of internet-reachable PaperCut NG and MF Application
+      Servers through chains of multiple zero-day flaws. Fixes are now scheduled: versions 26.0.8 and
+      25.0.15 are due December 28 at 23:00 UTC, meaning exposed servers remain vulnerable until then and
+      should be taken off the internet immediately. This adds the fix versions and release timing to earlier
+      reporting that said no patch was available yet.'
+    url: https://shattered.io/papercut-ng-mf-zero-days-exploited-fixes-26-0-8-25-0-15-dec-28-dec-26
+    image: https://shattered.io/wp-content/uploads/2026/12/papercut-ng-mf-zero-days-exploited-fixes-26-0-8-25-0-15-dec-28-dec-26-img13.webp
+    sources:
+    - Shattered
+    - dotwut.io
+    - Threat Brief
+    labels:
+    - zero-day
+    - active exploitation
+    - patch
+    rationale: Actively exploited zero-days in widely deployed print servers; update because PaperCut
+      has now set patch versions and a release date.
+    is_update: true
+    supersedes: 870af6c4e4f1
+    what_changed: 'PaperCut has set a fix schedule: versions 26.0.8 and 25.0.15 are due December 28 at
+      23:00 UTC; earlier reporting said no patch was available.'
+    cluster: 870af6c4e4f1
+    cluster_key: and-days-dec-exploited-fixes-land-papercut-zero
+    coverage:
+    - title: 'PaperCut Zero-Day Exploited: 2 Fixes Land Dec. 28'
+      url: https://shattered.io/papercut-ng-mf-zero-days-exploited-fixes-26-0-8-25-0-15-dec-28-dec-26
+      source: Shattered
+      published: '2026-12-26T03:56:50+00:00'
+    - title: Daily brief
+      url: https://dotwut.io/brief
+      source: dotwut.io
+      published: '2026-12-26T07:03:51.971758+00:00'
+    - title: 'PaperCut NG/MF: targeted exploitation of zero-days with no CVE, fixes due 28 December 23:00
+        UTC · Threat Brief 25/12/2026'
+      url: https://tlpclear.fr/editions/2026-12-25/a/a-papercut-ng-mf-targeted-exploitation-of-zero-days-with-no-cv?f=
+      source: Threat Brief
+      published: '2026-12-25T05:21:59+00:00'
+    published: '2026-12-26T03:56:50+00:00'
+    is_carryover: true
