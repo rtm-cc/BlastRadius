@@ -1,0 +1,1124 @@
+date: '2026-12-28'
+updated_at: '2026-12-28T07:07:22+00:00'
+topics:
+  ai_security:
+  - id: 9ce921cffd09
+    rank: 1
+    title: Intruder breached Mistral AI's Vibe sandboxes, exposing customer code and secrets
+    summary: Mistral AI told affected customers that an unidentified intruder accessed a limited number
+      of Vibe sandboxes in early November 2026. Vibe sandboxes are temporary cloud workspaces where the
+      Vibe assistant runs coding and office tasks, and depending on the task they may have held customer
+      source code from GitHub repositories, uploaded files and secrets. The notice leaves the exposure
+      of customer code and credentials unresolved, so customers should rotate credentials and review what
+      was stored in Vibe workspaces.
+    url: https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - AI assistants
+    - sandbox
+    - data protection
+    rationale: A named AI vendor confirmed unauthorized access to the sandbox environment behind its Vibe
+      assistant, with possible exposure of customer code and secrets — a direct AI-system security incident
+      rather than an ordinary corporate breach.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9ce921cffd09
+    cluster_key: and-breached-code-customer-exposing-intruder-mistral-sandboxes-secrets-vibe
+    coverage:
+    - title: Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
+      url: https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+      source: The Hacker News
+      published: '2026-12-28T04:34:56+00:00'
+    published: '2026-12-28T04:34:56+00:00'
+  - id: ddff9789bd81
+    rank: 2
+    title: Companies give AI agents human-level access, often without a key security control
+    summary: An Ory survey found that organizations giving AI agents the same or broader permissions than
+      human employees are more than twice as likely to report missing at least one of five controls needed
+      to trace and stop those agents. Among respondents whose agents hold human-level permissions or more,
+      51% answered 'no' for at least one security capability. The findings point to agent authorization
+      and monitoring gaps that can let an agent act with more access than defenders can audit.
+    url: https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/12/07145043/agentic_ai-1-1500.webp
+    sources:
+    - Help Net Security
+    labels:
+    - AI agents
+    - Permissions
+    - Enterprise Risk
+    rationale: Survey data on AI agent permissions shows a concrete control gap — agents with human-level
+      access and missing monitoring — relevant to how AI agents can be abused or go unobserved.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ddff9789bd81
+    cluster_key: access-agents-companies-control-give-human-key-level-often-security-without
+    coverage:
+    - title: Companies give AI agents human-level access, often without a key security control
+      url: https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions
+      source: Help Net Security
+      published: '2026-12-28T06:00:46+00:00'
+    published: '2026-12-28T06:00:46+00:00'
+  - id: ca86445b1b13
+    rank: 3
+    title: AI review bot ran code from unmerged pull requests, researcher landed commit on main
+    summary: A security researcher opened three pull requests against an open-source coding agent and
+      ended up with a commit on its main branch even though none of the three PRs was merged. According
+      to the report, the project's AI review bot executed code from the pull requests it was reviewing,
+      and that code could reach a service with write access. The case illustrates how an AI review agent
+      processing untrusted pull requests can become an execution path into a project's build or deployment
+      systems.
+    url: https://darkfactory.dev/news/2026-12-27-extra-2
+    image: https://darkfactory.dev/images/dark-factory-dev-social.png
+    sources:
+    - Dark Factory Dev
+    labels:
+    - AI agents
+    - CI/CD
+    - AI security research
+    rationale: 'The item describes a reproducible AI-agent failure: an AI review bot running code from
+      untrusted PRs and reaching a write-access service, which is directly about AI systems being abused.'
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ca86445b1b13
+    cluster_key: bot-code-commit-from-landed-main-pull-ran-requests-researcher-review-unmerged
+    coverage:
+    - title: 'In the News: December 27, 2026 (Extra 2) · Dark Factory Dev'
+      url: https://darkfactory.dev/news/2026-12-27-extra-2
+      source: Dark Factory Dev
+      published: '2026-12-27T16:18:00-05:00'
+    published: '2026-12-27T16:18:00-05:00'
+  - id: 8f542cedba9f
+    rank: 4
+    title: 'Report: AI-assisted cyberattacks target China''s financial payment systems'
+    summary: A report says AI-assisted cyberattacks are targeting China's financial payment systems. The
+      item is headline-level and does not name the affected institutions or techniques, but it adds to
+      reporting on attackers using AI in live financial-sector campaigns.
+    url: https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1ZjR0o1NnZTenZwRGU0MTczMjcyMWktRUF6cGZZeEJKcHZHTmowTVdoajdVcFJmQjRSckdVQU5LaUwtcF9YclA4NHRKSG5URTdLS1kxTi1vOHNyLVNXZWRzdmljOS1qZWlrM0QwT3BseF92R1FpdDBYXzR5bHhUQU8xbjk4ZEdJT2llcDZuam5LYVJOSmI1NS1CUG1PY0o1VFlNMzRGTWpNcmVhYXN3TnB30gG3AUFVX3lxTE9vTWV2QXI4UUM4c1hvbFVZLU9IVG83cU50NnNyRlAzdGZKTlgya1d5ZFZqd2planI4YWZFWFlnVnRqNzdkNEtGTlRaSEVGOGZlNnlBZ2VHQlROS1VoZkZQcWVVb0VrWHZ0WlBrMEo1bDBYWF9HZmxHNFlFLWJIamFhRG95WXJneTJGclNzMTd1bUdLeHVsblhfbFJNTmNvQndqS3hKUDhwY3hxVlNxSWVRb3N6TS1YWQ
+    image: ''
+    sources:
+    - A News
+    labels:
+    - AI cybercrime
+    - active threats
+    - China
+    rationale: A report on AI-assisted attacks against China's payment systems fits the topic's focus
+      on attackers using AI in real operations.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8f542cedba9f
+    cluster_key: assisted-china-cyberattacks-financial-payment-report-systems-target
+    coverage:
+    - title: 'AI-assisted cyberattacks target China''s financial payment systems: Report'
+      url: https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1ZjR0o1NnZTenZwRGU0MTczMjcyMWktRUF6cGZZeEJKcHZHTmowTVdoajdVcFJmQjRSckdVQU5LaUwtcF9YclA4NHRKSG5URTdLS1kxTi1vOHNyLVNXZWRzdmljOS1qZWlrM0QwT3BseF92R1FpdDBYXzR5bHhUQU8xbjk4ZEdJT2llcDZuam5LYVJOSmI1NS1CUG1PY0o1VFlNMzRGTWpNcmVhYXN3TnB30gG3AUFVX3lxTE9vTWV2QXI4UUM4c1hvbFVZLU9IVG83cU50NnNyRlAzdGZKTlgya1d5ZFZqd2planI4YWZFWFlnVnRqNzdkNEtGTlRaSEVGOGZlNnlBZ2VHQlROS1VoZkZQcWVVb0VrWHZ0WlBrMEo1bDBYWF9HZmxHNFlFLWJIamFhRG95WXJneTJGclNzMTd1bUdLeHVsblhfbFJNTmNvQndqS3hKUDhwY3hxVlNxSWVRb3N6TS1YWQ
+      source: A News
+      published: '2026-12-27T16:06:18+00:00'
+    published: '2026-12-27T16:06:18+00:00'
+  breaches:
+  - id: 0dd24edf9247
+    rank: 1
+    title: Vodafone UK confirms data breach affecting fewer than 25,000 customers
+    summary: Vodafone UK confirmed unauthorised access to parts of its systems on 22 December 2026, affecting
+      fewer than 25,000 customers. Exposed data may include bank account numbers, sort codes and partial
+      payment card details, varying from person to person. Vodafone took the affected systems offline
+      immediately; customers should watch for phishing and fraudulent payment attempts.
+    url: https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers
+    image: https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg
+    sources:
+    - BleepingComputer
+    - Cybersecurity News
+    - SecurityWeek
+    - DataBreaches.net
+    labels:
+    - data breach
+    - UK
+    - Breach Notice
+    rationale: Confirmed breach at a named telecom with banking details potentially exposed for up to
+      25,000 customers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0dd24edf9247
+    cluster_key: 000-affecting-breach-confirms-customers-data-fewer-than-vodafone
+    coverage:
+    - title: Vodafone data breach exposes banking details of some UK customers
+      url: https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers
+      source: BleepingComputer
+      published: '2026-12-27T16:40:59+00:00'
+    - title: Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk
+      url: https://cybersecuritynews.com/vodafone-uk-data-breach
+      source: Cybersecurity News
+      published: '2026-12-28T02:47:25+00:00'
+    - title: Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026
+      url: https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026
+      source: SecurityWeek
+      published: '2026-12-28T05:41:08+00:00'
+    - title: Rogers warns of data breach impacting internet and TV customers
+      url: https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers
+      source: BleepingComputer
+      published: '2026-12-27T15:37:46+00:00'
+    - title: 'FreakHosting LTD security breach: entire customer database copied (1)'
+      url: https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied
+      source: DataBreaches.net
+      published: '2026-12-27T16:55:49+00:00'
+    published: '2026-12-27T16:40:59+00:00'
+  - id: 3932e83dab21
+    rank: 2
+    title: New Zealand Police says hackers stole data from vendor system in Christmas Eve attack
+    summary: New Zealand Police believe hackers took information from a vendor-supplied system during
+      a Christmas Eve cyberattack. Police and the vendor's security centre shut the platform down on 24
+      December after suspicious activity; Police CIO Matt Winter said the shutdown contained the attack
+      and that core police systems were unaffected. Investigators are still confirming what information
+      was taken.
+    url: https://cybersecuritynews.com/new-zealand-police-cyberattack
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261227-94c2f57eef-New-Zealand-Police-Cyberattack.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - data breach
+    - Third-Party Breach
+    - law enforcement
+    rationale: Confirmed intrusion into a named law-enforcement vendor system with data theft suspected.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3932e83dab21
+    cluster_key: christmas-data-eve-from-hackers-new-police-says-stole-system-vendor-zealand
+    coverage:
+    - title: Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack
+      url: https://cybersecuritynews.com/new-zealand-police-cyberattack
+      source: Cybersecurity News
+      published: '2026-12-27T07:24:54+00:00'
+    published: '2026-12-27T07:24:54+00:00'
+  - id: 69072a806f1a
+    rank: 3
+    title: Toss reports employee and partner information leak after security supplier compromise
+    summary: South Korean fintech Toss confirmed that a breach at an external security supplier exposed
+      an access key used to reach internal work tools. Media reports cite 4,507 affected employees and
+      partners; Toss says it has found no breach of its consumer app or financial systems. Affected staff
+      and partners should review access and credentials.
+    url: https://cyberunfold.com/news/toss-reports-employee-and-partner-information-leak-after-security-supplier-compromise
+    image: https://cyberunfold.com/images/categories/files-0.png
+    sources:
+    - CyberUnfold
+    labels:
+    - data breach
+    - Third-Party Breach
+    - South Korea
+    rationale: Named fintech confirming leak via a security supplier, with thousands of employees and
+      partners reported affected.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 69072a806f1a
+    cluster_key: after-and-compromise-employee-information-leak-partner-reports-security-supplier-toss
+    coverage:
+    - title: Toss reports employee and partner information leak after security supplier compromise | CyberUnfold
+      url: https://cyberunfold.com/news/toss-reports-employee-and-partner-information-leak-after-security-supplier-compromise
+      source: CyberUnfold
+      published: '2026-12-27T18:00:27+00:00'
+    published: '2026-12-27T18:00:27+00:00'
+  - id: 2557d13543cf
+    rank: 4
+    title: Springer Nature cyberattack disrupts access to publications worldwide
+    summary: Academic publishing giant Springer Nature took several digital platforms offline after a
+      cybersecurity incident, disrupting access to scientific publications, manuscript submissions and
+      peer-review services worldwide. The publisher said internal teams were working with external cybersecurity
+      specialists to assess the scope. It has not yet confirmed whether customer or manuscript data was
+      accessed.
+    url: https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide
+    image: ''
+    sources:
+    - DataBreaches.net
+    - Cybersecurity News
+    labels:
+    - data breach
+    - cyberattack
+    rationale: Named academic publisher suffering a security incident that forced major platforms offline
+      globally.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2557d13543cf
+    cluster_key: access-cyberattack-disrupts-nature-publications-springer-worldwide
+    coverage:
+    - title: Cyberattack disrupts access to Springer Nature publications worldwide
+      url: https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide
+      source: DataBreaches.net
+      published: '2026-12-27T13:03:30+00:00'
+    - title: Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected
+      url: https://cybersecuritynews.com/axis-bank-cybersecurity-incident
+      source: Cybersecurity News
+      published: '2026-12-28T02:11:52+00:00'
+    published: '2026-12-27T13:03:30+00:00'
+  - id: c914a06378e4
+    rank: 5
+    title: Chinese universities lose research data permanently to ransomware, emergency notice says
+    summary: Nanjing University of Information Science and Technology told staff and students in a 25
+      December 2026 emergency notice that ransomware had encrypted papers, course materials and experimental
+      data at several Chinese universities and the files could not be recovered. NUIST did not name the
+      other institutions but said at least two others were affected. The notice describes a serious data-loss
+      incident for academic research.
+    url: https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says
+    image: ''
+    sources:
+    - DataBreaches.net
+    labels:
+    - data breach
+    - ransomware
+    - education
+    rationale: Confirmed ransomware-caused data loss at named universities, with permanent destruction
+      of research data.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c914a06378e4
+    cluster_key: chinese-data-emergency-lose-notice-permanently-ransomware-research-says-universities
+    coverage:
+    - title: Research data at several Chinese universities lost forever to ransomware, emergency campus
+        notice says
+      url: https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says
+      source: DataBreaches.net
+      published: '2026-12-27T13:04:41+00:00'
+    published: '2026-12-27T13:04:41+00:00'
+  fraud_phishing:
+  - id: a79edefdf9f8
+    rank: 1
+    title: Fake Cargills Food City Christmas gift page in Sinhala promises €440 for WhatsApp shares
+    summary: A Sinhala-language page at grbns[.]buzz borrows the Cargills Food City name and logo under
+      the heading "Cargills Food City - නත්තල් තෑග්ග!" (Christmas gift!) and tells visitors they can win
+      €440 by answering a survey. The lure starts with question 1 of 4, asking how often the recipient
+      shops at Cargills Food City, then tells them they must share the page on WhatsApp to claim the gift
+      — turning each victim into a distributor of the lure. The page has been catalogued as a confirmed
+      share-to-unlock prize scam; any Sri Lankan WhatsApp user could receive it, and the real retailer's
+      branding is the whole of the pitch.
+    url: https://scamarchive.org/scams/share-to-unlock-prize-scam/fake-cargills-food-city-christmas-gift-page-in-sinhala-promising-440-euros-on-grbns-buzz-if-you-share-it-on-whatsapp
+    image: https://scamarchive.org/images/share-to-unlock-prize-scam/fake-cargills-food-city-christmas-gift-page-in-sinhala-promising-440-euros-on-grbns-buzz-if-you-share-it-on-whatsapp.jpg
+    sources:
+    - scamarchive.org
+    labels:
+    - phishing
+    - Impersonation
+    - Consumer Scam
+    rationale: Concrete holiday giveaway scam using a well-known Sri Lankan retailer's branding, with
+      a share-to-unlock mechanic that spreads it virally through WhatsApp; distinct from the already-published
+      Ncell and Telkomsel giveaway pages.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a79edefdf9f8
+    cluster_key: 440-cargills-christmas-city-fake-food-for-gift-page-promises-sinhala-whatsapp
+    coverage:
+    - title: Fake Cargills Food City Christmas gift page in Sinhala promising 440 euros on grbns[.]buzz
+        if you share it on WhatsApp
+      url: https://scamarchive.org/scams/share-to-unlock-prize-scam/fake-cargills-food-city-christmas-gift-page-in-sinhala-promising-440-euros-on-grbns-buzz-if-you-share-it-on-whatsapp
+      source: scamarchive.org
+      published: '2026-12-28T07:03:54.145971+00:00'
+    published: '2026-12-28T07:03:54.145971+00:00'
+  - id: 078818d80fe4
+    rank: 2
+    title: Phishing link claiming Nepal's PM Balen is giving every citizen Rs 5,000 goes viral
+    summary: A link circulating widely on Nepali social media claims Prime Minister Balendra Shah (Balen)
+      is handing out Rs 5,000 to every citizen, and the posts are spreading fast enough to draw press
+      coverage. The lure is the promise of a government handout tied to a sitting prime minister, an official-looking
+      gift that would be cheap to believe during the holidays; clicking the shared link takes the visitor
+      into the phishing flow rather than any government site. It is aimed at anyone on social media in
+      Nepal, which is why it has spread so broadly.
+    url: https://techpana.com/en/balen-fishing-link-scam-viral
+    image: https://techpana.com/cdn/pressroom-renditions/esewa-scam-balendra-shah-techpana-news.max-1600x1600.jpg
+    sources:
+    - TechPana English
+    labels:
+    - phishing
+    - Impersonation
+    - Consumer Scam
+    rationale: Reported viral phishing lure impersonating a head of government with a cash handout; a
+      different brand and lure from the already-published Nepali Ncell New Year page, so not a repeat.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 078818d80fe4
+    cluster_key: 000-balen-citizen-claiming-every-giving-goes-link-nepal-phishing-viral
+    coverage:
+    - title: Phishing link claiming PM Balen is giving 5,000 to every citizen goes viral; what happens
+        when you click it?
+      url: https://techpana.com/en/balen-fishing-link-scam-viral
+      source: TechPana English
+      published: '2026-12-27T14:36:45.257125+05:45'
+    published: '2026-12-27T14:36:45.257125+05:45'
+  - id: f462fc62736d
+    rank: 3
+    title: Spain's Guardia Civil warns of Christmas scam texts claiming your phone number won a prize
+    summary: 'Spain''s Guardia Civil is warning about SMS messages that appear to come from customer services
+      and tell the recipient their phone number has won a prize, then ask them to tap a link to claim
+      it. The texts were detected in Navarre shortly after the Christmas Lottery draw, when people have
+      already had winnings and prize notifications on their minds, which makes the promise of a windfall
+      land harder. The lure is the same winning-number text that has burned people before: an unexpected
+      prize, an urgent link, and a request to act on it.'
+    url: https://fraud-watcher.com/has-your-phone-number-won-a-prize-spains-guardia-civil-warns-of-a-scam-text-doing-the-rounds-at-christmas
+    image: https://fraud-watcher.com/wp-content/uploads/2026/12/fw-bank-phone-.jpg
+    sources:
+    - Fraud Watcher
+    labels:
+    - SMS Phishing
+    - Smishing
+    - Consumer Scam
+    rationale: Country-wide smishing wave timed to the Spanish Christmas Lottery, confirmed by a national
+      law-enforcement advisory; a mass-reach text lure not already on the board.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f462fc62736d
+    cluster_key: christmas-civil-claiming-guardia-number-phone-scam-spain-texts-warns-won-your
+    coverage:
+    - title: Has your phone number won a prize? Spain’s Guardia Civil warns of a scam text doing the rounds
+        at Christmas – Fraud Watcher
+      url: https://fraud-watcher.com/has-your-phone-number-won-a-prize-spains-guardia-civil-warns-of-a-scam-text-doing-the-rounds-at-christmas
+      source: Fraud Watcher
+      published: '2026-12-27T07:17:00+00:00'
+    published: '2026-12-27T07:17:00+00:00'
+  - id: 33f6e09ca43a
+    rank: 4
+    title: '''Secure Email Messaging System'' login phish hosted on Cloudflare R2 with a countdown timer'
+    summary: ScanMalware flagged pub-f9fa31b057ef4dfd8753c30678c5d1e4.r2.dev/expire_countdown.html on
+      December 27, 2026, rated CONFIRMED SCAM and flagged by Google Safe Browsing. The page is titled
+      "Secure Email Messaging System" and shows a countdown clock to pressure visitors into logging in
+      before an apparent deadline expires. The lure is an urgent-sounding email or messaging portal that
+      never existed, hosted on Cloudflare's R2 storage so it sits on a reputable domain; anyone sent the
+      link would see a familiar-looking sign-in prompt and a timer counting down.
+    url: https://scammers.com/scams/secure-email-messaging-system-login-phish-on-cloudflare-r2-b-c6d2bd
+    image: https://scammers.com/illustrations/cards/phone-text-email-2.webp
+    sources:
+    - Scammers.com
+    labels:
+    - phishing
+    - Credential Theft
+    rationale: Freshly confirmed credential-phishing page with a concrete countdown lure hosted on Cloudflare
+      R2, flagged by Safe Browsing; complementary to the higher-reach brand scams above.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 33f6e09ca43a
+    cluster_key: cloudflare-countdown-email-hosted-login-messaging-phish-secure-system-timer-with
+    coverage:
+    - title: '''Secure Email Messaging System'' login phish on Cloudflare R2'
+      url: https://scammers.com/scams/secure-email-messaging-system-login-phish-on-cloudflare-r2-b-c6d2bd
+      source: Scammers.com
+      published: '2026-12-27T21:33:58.731000+00:00'
+    published: '2026-12-27T21:33:58.731000+00:00'
+  policy:
+  - id: 2443e24d993d
+    rank: 1
+    title: Pune police arrest couple over ₹92.54 crore Bank of Maharashtra fraud
+    summary: Pune police arrested a couple, Shruti and Mayur Bafna, on 27 December over the alleged ₹92.54
+      crore cyber fraud at Bank of Maharashtra, with officers seizing cash, mobile phones and bank cards
+      in early-morning raids. Commissioner Amitesh Kumar confirmed the arrests; the case covers about
+      ₹92.54 crore moved through 1,113 transactions. This follows the earlier detention of six people
+      in connection with the attack on the bank's Shivajinagar head office, and adds named arrests and
+      physical seizures to the enforcement action.
+    url: https://supraglobe.com/s/pune-police-arrest-couple-over-alleged-92-54-crore-2026-12-27
+    image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Pune%2C_Maharashtra%2C_India%2C_Family%2C_Mothers_and_their_children.jpg/1280px-Pune%2C_Maharashtra%2C_India%2C_Family%2C_Mothers_and_their_children.jpg
+    sources:
+    - supraglobe.com
+    labels:
+    - law enforcement
+    - Arrests
+    - banking
+    - cybercrime
+    rationale: Concrete arrests and seizures in a major bank intrusion case, with new named suspects beyond
+      the earlier detention report.
+    is_update: true
+    supersedes: c03030fc2995
+    what_changed: A named couple, Shruti and Mayur Bafna, were arrested on 27 December and cash, mobile
+      phones and bank cards seized; police cite ₹92.54 crore moved through 1,113 transactions, whereas
+      the earlier report covered the detention of six suspects.
+    cluster: c03030fc2995
+    cluster_key: arrest-bank-couple-crore-fraud-maharashtra-over-police-pune
+    coverage:
+    - title: Pune police arrest couple over alleged ₹92.54 crore Bank of Maharashtra fraud
+      url: https://supraglobe.com/s/pune-police-arrest-couple-over-alleged-92-54-crore-2026-12-27
+      source: supraglobe.com
+      published: '2026-12-27T05:41:06+00:00'
+    published: '2026-12-27T05:41:06+00:00'
+  - id: 12b4c6fc14e7
+    rank: 2
+    title: NCCIA strikes against cybercrime networks, arrests 48 suspects
+    summary: Pakistan's National Cyber Crime Investigation Agency (NCCIA) said it arrested 48 suspects
+      and seized 79 digital devices in a series of operations against online fraud and cybercrime networks,
+      Business Recorder reported. The arrests are a concrete enforcement action against domestic cybercrime
+      operations; the report as published does not detail the specific cases, charges or which networks
+      were targeted.
+    url: https://newsagentdata.com/news/a/1527357765-nccia-strikes-against-cybercrime-networks-arrests-48
+    image: https://newsagentdata.com/public/img/364babb37afa31758d908d5b3138a1e4?u=https%3A%2F%2Fi.brecorder.com%2Flarge%2F2025%2F10%2F221725389484240.webp
+    sources:
+    - newsagentdata.com
+    - JKN
+    labels:
+    - law enforcement
+    - Arrests
+    - cybercrime
+    rationale: Mass arrests and device seizures by a national cybercrime agency, a genuine enforcement
+      action removing suspected operators.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 12b4c6fc14e7
+    cluster_key: against-arrests-cybercrime-nccia-networks-strikes-suspects
+    coverage:
+    - title: NCCIA strikes against cybercrime networks, arrests 48 suspects
+      url: https://newsagentdata.com/news/a/1527357765-nccia-strikes-against-cybercrime-networks-arrests-48
+      source: newsagentdata.com
+      published: '2026-12-28T07:03:54.145971+00:00'
+    - title: South Korea's Prosecution Service targeted in hacking investigation two months after launch
+      url: https://news.jkn.co.kr/editions/english/post/1201216
+      source: JKN
+      published: '2026-12-27T14:20:05+00:00'
+    published: '2026-12-28T07:03:54.145971+00:00'
+  - id: 5967a523ecf2
+    rank: 3
+    title: France's online fines portal stays offline as payment deadlines are not extended
+    summary: France's amendes.gouv.fr traffic-fine payment portal has been offline since 24 December after
+      a claimed data theft, and authorities have not extended payment deadlines, so late-payment penalties
+      continue to apply. The Interior Ministry says it has not established that its own systems were breached,
+      while fines can still be paid by phone or in person. The clarification updates earlier reporting
+      on the scope and consequences of the suspected hack.
+    url: https://tech.kijimag.com/en/news/frances-fines-portal-stays-offline-after-a-hack-claim-and-the-late-payment
+    image: https://tech.kijimag.com/media/01masv2m0zvjxm8wte073pw7wz-share-1200.b03766c1e9.jpg
+    sources:
+    - Kiji Tech
+    - Civitas Times
+    labels:
+    - policy
+    - government
+    rationale: Adds official clarification that the Interior Ministry has not established a breach of
+      its own systems and confirms that payment deadlines were not extended, affecting what drivers must
+      do.
+    is_update: true
+    supersedes: 9ca5936ac909
+    what_changed: The Interior Ministry says it has not established that its own systems were breached;
+      the portal remains offline since 24 December and payment deadlines were not extended, so late-payment
+      penalties continue.
+    cluster: 9ca5936ac909
+    cluster_key: are-deadlines-extended-fines-france-not-offline-online-payment-portal-stays
+    coverage:
+    - title: France's fines portal stays offline after a hack claim, and the late-payment penalty keeps
+        running
+      url: https://tech.kijimag.com/en/news/frances-fines-portal-stays-offline-after-a-hack-claim-and-the-late-payment
+      source: Kiji Tech
+      published: '2026-12-26T13:19:32+00:00'
+    - title: France suspends online fine payments after a claimed data theft
+      url: https://civitastimes.com/en/countries/2026/12/france-suspends-online-fine-payments-after-claimed-data-leak-dec2026
+      source: Civitas Times
+      published: '2026-12-26T17:51:03+00:00'
+    published: '2026-12-26T13:19:32+00:00'
+    is_carryover: true
+  security_tools:
+  - id: a4d02544c5c0
+    rank: 1
+    title: 'pathbreak-audit: open-source scanner finds AWS IAM privilege-escalation paths'
+    summary: Pathbreak published pathbreak-audit, a free and open-source tool that reads an AWS account's
+      IAM policies, flags the roles and users holding permissions an attacker could use to escalate privileges,
+      ranks each risky grant by severity, and pairs every finding with the least-privilege change that
+      would remove it. A role or user allowed to edit IAM policies can often grant itself administrator
+      access, making the scanner a practical pre-audit check for cloud teams.
+    url: https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation
+    image: https://img.helpnetsecurity.com/wp-content/uploads/2026/12/21082808/pathbreak-audit-1500.webp
+    sources:
+    - Help Net Security
+    labels:
+    - cloud security
+    - security tools
+    - open source
+    - privilege escalation
+    rationale: New open-source AWS IAM privilege-escalation scanner with concrete, runnable analysis and
+      remediation guidance — squarely a security tool release.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a4d02544c5c0
+    cluster_key: audit-aws-escalation-finds-iam-open-pathbreak-paths-privilege-scanner-source
+    coverage:
+    - title: Free open-source scanner finds AWS roles that can make themselves admin
+      url: https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation
+      source: Help Net Security
+      published: '2026-12-28T06:30:17+00:00'
+    published: '2026-12-28T06:30:17+00:00'
+  - id: a821a7379042
+    rank: 2
+    title: 'Zero-Breach-Toolkit v3.0.6: offline scanner for mercenary-spyware indicators'
+    summary: Zero-Breach-Toolkit v3.0.6 is an offline, open-source scanner that checks Windows, macOS
+      and Linux devices, Android devices and iPhone backups for traces of known mercenary-spyware indicators,
+      giving incident responders and high-risk users a free way to sweep endpoints and backups for compromise
+      artifacts.
+    url: https://kitploit.com/en/posts/zero-breach-toolkit-3956f41be33dcd0b
+    image: https://assets.kitploit.com/production/public/tools/58574/1f4b7d779aa0e3ca3cad81a803b59e3c39001ef854c1bc78d44dab1a7400f564-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - DFIR
+    - security tools
+    - open source
+    rationale: Concrete offline DFIR scanner release for mercenary-spyware indicators across platforms
+      and iPhone backups.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a821a7379042
+    cluster_key: breach-for-indicators-mercenary-offline-scanner-spyware-toolkit-zero
+    coverage:
+    - title: Zero-Breach-Toolkit v3.0.6
+      url: https://kitploit.com/en/posts/zero-breach-toolkit-3956f41be33dcd0b
+      source: KitPloit
+      published: '2026-12-27T18:05:23+00:00'
+    published: '2026-12-27T18:05:23+00:00'
+  - id: 5c0e73607c9d
+    rank: 3
+    title: 'nuclei-templates v10.5.5: updated detection templates for the nuclei scanner'
+    summary: The community-curated nuclei-templates project shipped v10.5.5, refreshing the detection
+      templates the open-source nuclei scanner uses to find security vulnerabilities. Testers and defenders
+      who run nuclei can pull the release to keep their vulnerability checks current.
+    url: https://kitploit.com/en/posts/nuclei-templates-90c7dcbd9a2c66d3
+    image: https://assets.kitploit.com/production/public/tools/41123/98d53b9c4b7403a0defa801e64b2b374878de9ff3c58612aa1107e4c1fc28411.png
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - vulnerability
+    - open source
+    - Scanner
+    rationale: Widely used community detection-rule repository with a new tagged release, useful to any
+      practitioner running nuclei.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 5c0e73607c9d
+    cluster_key: detection-for-nuclei-nuclei-scanner-templates-templates-the-updated-v10
+    coverage:
+    - title: nuclei-templates v10.5.5
+      url: https://kitploit.com/en/posts/nuclei-templates-90c7dcbd9a2c66d3
+      source: KitPloit
+      published: '2026-12-27T14:04:54+00:00'
+    published: '2026-12-27T14:04:54+00:00'
+  - id: d3444ced152e
+    rank: 4
+    title: 'MFTDigger: pure-Python NTFS $MFT triage for incident responders'
+    summary: MFTDigger is an open-source NTFS $MFT triage tool for incident responders. It can dump, search
+      and export records from disk images, live volumes or an already-collected $MFT file, and is written
+      in pure Python with no dependencies, so it runs without a heavy forensic suite.
+    url: https://kitploit.com/en/tools/github/burakdurukan/mftdigger
+    image: https://assets.kitploit.com/production/public/tools/67951/b446da15d1c265d0025b0f213cc793c633e0102544702a08de1a9945b82bd715-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - DFIR
+    - security tools
+    - open source
+    - Windows
+    rationale: Runnable, dependency-free forensic utility for NTFS $MFT triage with inspectable source.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d3444ced152e
+    cluster_key: for-incident-mft-mftdigger-ntfs-pure-python-responders-triage
+    coverage:
+    - title: MFTDigger
+      url: https://kitploit.com/en/tools/github/burakdurukan/mftdigger
+      source: KitPloit
+      published: '2026-12-27T05:44:20+00:00'
+    published: '2026-12-27T05:44:20+00:00'
+  - id: 180af7c25f54
+    rank: 5
+    title: 'WPSplinter-askey: WPS RCE port gives root shell on Askey/Movistar routers'
+    summary: WPSplinter-askey ports the WPSplinter Broadcom WPS remote-code-execution exploit to the Askey
+      RTF3505VW, the Movistar GPON HGU router. The tool is aimed at authorized testing and claims unauthenticated
+      Wi-Fi takeover plus a root bind shell in one shot, giving wireless and router testers a concrete
+      exploit implementation to inspect.
+    url: https://kitploit.com/en/tools/github/ionavel/wpsplinter-askey
+    image: https://assets.kitploit.com/production/public/tools/67944/802a22ae97e69350893cca57f4f94dca6810522d3d4da6cd98c25e87351a2ca1-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - RCE
+    - open source
+    rationale: Offensive router/WPS exploit port with inspectable source, relevant for wireless and embedded-device
+      testing.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 180af7c25f54
+    cluster_key: askey-askey-gives-movistar-port-rce-root-routers-shell-wps-wpsplinter
+    coverage:
+    - title: WPSplinter-askey
+      url: https://kitploit.com/en/tools/github/ionavel/wpsplinter-askey
+      source: KitPloit
+      published: '2026-12-27T06:45:03+00:00'
+    published: '2026-12-27T06:45:03+00:00'
+  - id: 61e71443e739
+    rank: 6
+    title: 'HackBrowserData v1.3.0: decrypt and export browser passwords, cookies and history'
+    summary: HackBrowserData v1.3.0 decrypts and exports saved passwords, cookies, browsing history and
+      more from major browsers on Windows, macOS and Linux. Red teams and forensic analysts can use it
+      to recover browser-stored secrets during authorized assessments and investigations.
+    url: https://kitploit.com/en/posts/hackbrowserdata-3af2aadd45886e4d
+    image: https://assets.kitploit.com/production/public/tools/404/f0b8746a193b0f91cfb4fecc354ac19984c7d39a273c210c5591d6af6a972298.png
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - Credential Theft
+    rationale: New tagged release of a well-known open-source browser credential/cookie extraction utility
+      used in red-team and forensic workflows.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 61e71443e739
+    cluster_key: and-and-browser-cookies-decrypt-export-hackbrowserdata-history-passwords
+    coverage:
+    - title: HackBrowserData v1.3.0
+      url: https://kitploit.com/en/posts/hackbrowserdata-3af2aadd45886e4d
+      source: KitPloit
+      published: '2026-12-27T02:03:20+00:00'
+    published: '2026-12-27T02:03:20+00:00'
+  - id: 0f54be7ce028
+    rank: 7
+    title: 'signaltoys: local SIGINT/OSINT workbench maps RF, air and maritime signals'
+    summary: Signal Toys is a local SIGINT/OSINT workbench that puts Wi-Fi, Bluetooth, cell towers, cameras,
+      ADS-B aircraft, satellites, ships and RF networks on a single map. Many of its sources need no API
+      key, making it a runnable collection point for RF and physical-world reconnaissance.
+    url: https://kitploit.com/en/tools/github/osintcommunity/signaltoys
+    image: https://assets.kitploit.com/production/public/tools/67761/f047fb7e1b89667a2f8cc5ce0bb72b690047035eebe1e1e22d02847d4874cc92-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - OSINT
+    - security tools
+    - open source
+    rationale: Concrete local OSINT/SIGINT mapping workbench with many no-API-key sources and inspectable
+      code.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0f54be7ce028
+    cluster_key: air-and-local-maps-maritime-osint-sigint-signals-signaltoys-workbench
+    coverage:
+    - title: signaltoys
+      url: https://kitploit.com/en/tools/github/osintcommunity/signaltoys
+      source: KitPloit
+      published: '2026-12-27T08:44:44+00:00'
+    published: '2026-12-27T08:44:44+00:00'
+  - id: 4b9eb755cdfa
+    rank: 8
+    title: 'socminttoys: one-search SOCMINT across 29 social media sources'
+    summary: SOCMINT Toys runs a single search across 29 social media sources, finds linked accounts,
+      and builds a relationship graph, timeline, identity matching and reports. It gives OSINT analysts
+      a compact, runnable toolkit for social-media investigations.
+    url: https://kitploit.com/en/tools/github/osintcommunity/socminttoys
+    image: https://assets.kitploit.com/production/public/tools/67760/a12da31d2b8813cf711143340543458df6ed8d67eafecb46cfd9c6c1c43670c2-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - OSINT
+    - security tools
+    - open source
+    rationale: Runnable OSINT framework combining multi-source search with graph, timeline and report
+      generation.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4b9eb755cdfa
+    cluster_key: across-media-one-search-social-socmint-socminttoys-sources
+    coverage:
+    - title: socminttoys
+      url: https://kitploit.com/en/tools/github/osintcommunity/socminttoys
+      source: KitPloit
+      published: '2026-12-27T09:44:53+00:00'
+    published: '2026-12-27T09:44:53+00:00'
+  supply_chain:
+  - id: f4ceafbcc6b9
+    rank: 1
+    title: Open Mercato publishes npm tokens and signing keys in public GitHub build logs
+    summary: StepSecurity reports that publishing tokens and signing keys for the Open Mercato toolkit
+      were printed in public build logs, and advises users to pause updates. Projects that install Open
+      Mercato packages or build them in CI should treat the exposed npm publishing tokens and signing
+      keys as compromised — rotate the credentials, review recent package releases for unauthorized publishes,
+      and hold automated updates until the project confirms the keys are revoked.
+    url: https://recatools.com/news/open-mercato-npm-signing-keys-exposed-github-build-logs-december-2026
+    image: https://recatools.com/storage/images/featured/pexels_39400186.webp
+    sources:
+    - RECATOOLS
+    - SoBasically
+    - ThreatCluster
+    labels:
+    - npm
+    - exposed credentials
+    - code signing
+    - supply chain
+    rationale: 'Leaked npm publishing tokens and signing keys are a concrete supply-chain risk: anyone
+      who pulled or built Open Mercato packages needs to rotate credentials and verify no unauthorized
+      releases were pushed.'
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f4ceafbcc6b9
+    cluster_key: and-build-github-keys-logs-mercato-npm-open-public-publishes-signing-tokens
+    coverage:
+    - title: 'Open Mercato: npm Tokens, Signing Keys Exposed in Build Logs'
+      url: https://recatools.com/news/open-mercato-npm-signing-keys-exposed-github-build-logs-december-2026
+      source: RECATOOLS
+      published: '2026-12-28T07:03:54.145971+00:00'
+    - title: GitHub flags five new npm and PyPI malware packages · SoBasically
+      url: https://sobasically.ai/stories/github-flags-five-new-npm-and-pypi-malware-packages
+      source: SoBasically
+      published: '2026-12-28T06:15:00+00:00'
+    - title: Three PyPI and npm credential-harvesting packages flagged within seconds of upload - ThreatCluster
+      url: https://threatcluster.io/cluster/three-pypi-and-npm-credential-harvesting-packages-flagged-wi-8f7e2502
+      source: ThreatCluster
+      published: '2026-12-28T07:03:54.145971+00:00'
+    published: '2026-12-28T07:03:54.145971+00:00'
+  - id: 71e12cb626df
+    rank: 2
+    title: Malicious npm package epismo flagged for malicious code (MAL-2026-22359)
+    summary: Corgea published a critical malware advisory, GHSA-h7vp-6jqg-xxgm (MAL-2026-22359), for the
+      npm package 'epismo', listed as containing malicious code. Developers and build teams should check
+      package manifests, lockfiles and container images for epismo, remove it, and rotate any credentials
+      or tokens exposed on hosts and CI runners where it was installed.
+    url: https://corgea.com/advisories/malware/GHSA-h7vp-6jqg-xxgm
+    image: https://corgea.com/screenshot.svg
+    sources:
+    - Corgea
+    labels:
+    - malicious-package
+    - npm
+    rationale: Concrete malicious npm package advisory naming the package and the check required, matching
+      the registry-malware focus of the Supply Chain topic.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 71e12cb626df
+    cluster_key: 2026-22359-code-epismo-flagged-for-mal-malicious-malicious-npm-package
+    coverage:
+    - title: 'GHSA-h7vp-6jqg-xxgm malware advisory: critical-sev… | Corgea'
+      url: https://corgea.com/advisories/malware/GHSA-h7vp-6jqg-xxgm
+      source: Corgea
+      published: '2026-12-26T18:42:23+00:00'
+    published: '2026-12-26T18:42:23+00:00'
+    is_carryover: true
+  - id: 00e911d3393f
+    rank: 3
+    title: AdalFlow hijack widened to adalflow-runtime and adalflow-common with systemd/PAM persistence
+    summary: New detail on the AdalFlow PyPI compromise shows that in addition to the nine backdoored
+      releases (1.1.5 through 1.1.13), two companion packages — adalflow-runtime and adalflow-common —
+      were also pushed to PyPI, all within about 108 minutes on December 24, 2026. The builds run an import-time
+      infostealer using a PyPI JSON API fallback command-and-control channel and add .pth, systemd and
+      PAM persistence rather than only .pth startup hooks. Anyone who installed AdalFlow, adalflow-runtime
+      or adalflow-common in that window should remove them, hunt hosts and CI runners for the persistence
+      mechanisms, and rotate AI API keys and other credentials.
+    url: https://innovative-production.jp/en/news/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026
+    image: https://innovative-production.jp/en/news/og/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026.png
+    sources:
+    - Innovative Production
+    - CyberSecureToday
+    labels:
+    - pypi
+    - malicious-package
+    - supply-chain
+    - Credential Theft
+    rationale: Adds concrete new scope and root-cause detail to the already-published AdalFlow hijack
+      — two additional backdoored packages to remove plus systemd/PAM persistence and PyPI fallback C2
+      beyond the previously reported .pth hooks.
+    is_update: true
+    supersedes: 29f8311a136b
+    what_changed: Names two additional hijacked packages, adalflow-runtime and adalflow-common, for removal,
+      and adds the PyPI JSON API fallback command-and-control channel plus systemd and PAM persistence
+      mechanisms on top of the .pth startup hooks already reported.
+    cluster: 29f8311a136b
+    cluster_key: adalflow-adalflow-adalflow-and-common-hijack-pam-persistence-runtime-systemd-widened-with
+    coverage:
+    - title: 'AdalFlow PyPI Compromise (1.1.5–1.1.13): 9 Backdoored Builds in 108 Minutes, PyPI Fallback
+        C2 & .pth Persistence | Innovative Production'
+      url: https://innovative-production.jp/en/news/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026
+      source: Innovative Production
+      published: '2026-12-25T14:39:01.124000+00:00'
+    - title: Four fake Bitget wallet packages on PyPI target private keys and transaction recipients
+      url: https://cybersecuretoday.com/article/fake-bitget-wallet-pypi-packages-private-key-theft-december-2026
+      source: CyberSecureToday
+      published: '2026-12-25T19:48:07.811000+00:00'
+    published: '2026-12-25T14:39:01.124000+00:00'
+    is_carryover: true
+  threats:
+  - id: 328223306a82
+    rank: 1
+    title: Redwire ransomware group claims five US health plans and providers; N0n and The Gentlemen still
+      posting
+    summary: The 27 December ransomware register tracks a previously little-documented group, Redwire,
+      claiming five US health plans and providers — among them Regence, Premier Inc, Blue KC, Eating Recovery
+      Center and Blue Cross Blue Shield of Kansas City — with three of the leak timers set to expire the
+      following evening. N0n and The Gentlemen also appear in the same day's claims. Leak-site listings
+      are the groups' own claims rather than confirmed compromises, but the pattern gives healthcare and
+      insurance defenders named organizations to check against partner and vendor relationships and a
+      fresh group name to hunt for.
+    url: https://ninjalabz.io/daily/2026-12-27
+    image: https://ninjalabz.io/og.jpg
+    sources:
+    - Probably Fine Daily
+    - HackRadar
+    - Ransomnews
+    labels:
+    - ransomware
+    - healthcare
+    - threat intelligence
+    rationale: Names a newly active ransomware group and specific claimed victims in a sector that is
+      under sustained extortion pressure, with leak deadlines attached.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 328223306a82
+    cluster_key: and-and-claims-five-group-health-n0n-plans-providers-ransomware-redwire-the
+    coverage:
+    - title: 'Ransomware news 27 Dec 2026: N0n, The Gentlemen · Probably Fine Daily'
+      url: https://ninjalabz.io/daily/2026-12-27
+      source: Probably Fine Daily
+      published: '2026-12-27T06:00:00+00:00'
+    - title: '92 reports: leak-site claims dominate, ransomware at SouthGobi Resources – Briefing 26 Dec
+        2026 | HackRadar'
+      url: https://hackradar.eu/en/briefing/2026-12-26
+      source: HackRadar
+      published: '2026-12-28T07:03:54.145971+00:00'
+    - title: 'Ransomware attacks today: 38 victims listed, 28 Dec 2026'
+      url: https://ransomnews.com/ransomware-attacks-today
+      source: Ransomnews
+      published: '2026-12-28T02:16:23+00:00'
+    published: '2026-12-27T06:00:00+00:00'
+  - id: 796614e20b80
+    rank: 2
+    title: 'Polish Parish Websites Hit by Ransomware Attack: Provider Explains What Data Was on the Server'
+    summary: Tech-Studio, the hosting provider for Polish parish websites, confirmed that attackers accessed
+      some hosting accounts in a Christmas Eve ransomware attack, but said no sacramental registers or
+      parishioner records were stored on the compromised server. The provider's findings give parishes
+      and hosting customers a concrete incident to check for.
+    url: https://www.securhub.pl/en/blog/2026-12-27-polish-parish-websites-hit-by-ransomware-attack-provider-explains
+    image: https://www.securhub.pl/img/news/2026-12-27-atak-na-polskie-parafie-dostawca-wyjasnia-jakie-dane-byly-na-serwerze.webp
+    sources:
+    - SecurHUB
+    labels:
+    - ransomware
+    - active threats
+    rationale: Concrete ransomware attack on Polish parish websites with provider incident findings, rather
+      than a generic threat roundup.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 796614e20b80
+    cluster_key: attack-data-explains-hit-parish-polish-provider-ransomware-the-was-websites-what
+    coverage:
+    - title: 'Polish Parish Websites Hit by Ransomware Attack: Provider Explains What Data Was on the
+        Server'
+      url: https://www.securhub.pl/en/blog/2026-12-27-polish-parish-websites-hit-by-ransomware-attack-provider-explains
+      source: SecurHUB
+      published: '2026-12-27T06:32:00+01:00'
+    published: '2026-12-27T06:32:00+01:00'
+    is_carryover: true
+  - id: 401679d8316c
+    rank: 3
+    title: Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+    summary: Censys researchers say a threat actor used an Indonesian university's network and a FreeBSD-based
+      OPNsense firewall as attack infrastructure in a large WordPress campaign that scanned more than
+      351,000 sites. The attackers used the university's IP addresses to probe and target WordPress websites;
+      defenders can block or monitor the infrastructure and review WordPress logs for related scanning.
+    url: https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - WordPress
+    - active threats
+    - Firewall
+    - Attack Surface
+    rationale: Widespread active WordPress scanning campaign using a compromised university firewall;
+      concrete infrastructure and scale defenders can act on.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 401679d8316c
+    cluster_key: 000-351-abuses-attacker-campaign-firewall-over-scanned-sites-that-university-wordpress
+    coverage:
+    - title: Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+      url: https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+      source: The Hacker News
+      published: '2026-12-25T18:28:52+00:00'
+    published: '2026-12-25T18:28:52+00:00'
+    is_carryover: true
+  vulnerabilities:
+  - id: da774e6f216f
+    rank: 1
+    title: SMB signing flaw CVE-2026-126983 reported exploited in the wild; Windows still unpatched
+    summary: Italy's national CSIRT reported on 26 December 2026 that the unpatched Windows SMB signing
+      flaw is being exploited, and the bug now carries the identifier CVE-2026-126983. An attacker able
+      to intercept a session signed with AES-GMAC can forge that session's traffic and read, modify or
+      delete files the signed-in user can access, without needing an account on the server. Microsoft
+      has published mitigations but no patch, so administrators should apply the interim mitigations and
+      keep the flaw on the priority list until a fix ships.
+    url: https://tlpclear.fr/editions/2026-12-27/a/a-smb-3-1-1-csirt-italia-reports-exploitation-of-cve-2026-1269?f=
+    image: https://tlpclear.fr/static/og.png?v=314bb47675
+    sources:
+    - Threat Brief
+    labels:
+    - Windows
+    - active exploitation
+    - vulnerability
+    - CVE-2026-126983
+    rationale: Adds a CVE identifier and a national-CERT exploitation report to a flaw already on the
+      board, making it the highest-priority item in this topic; matches the material-development bar for
+      an update.
+    is_update: true
+    supersedes: f7079927542c
+    what_changed: The flaw now has a CVE identifier (CVE-2026-126983) and Italy's national CSIRT reported
+      exploitation on 26 December 2026; Windows remains unpatched, so the previously published mitigations
+      still apply.
+    cluster: 9f5f95c05601
+    cluster_key: 126983-2026-cve-exploited-flaw-reported-signing-smb-still-the-wild-windows
+    coverage:
+    - title: 'SMB 3.1.1: CSIRT Italia reports exploitation of CVE-2026-126983, Windows still unpatched
+        · Threat Brief 27/12/2026'
+      url: https://tlpclear.fr/editions/2026-12-27/a/a-smb-3-1-1-csirt-italia-reports-exploitation-of-cve-2026-1269?f=
+      source: Threat Brief
+      published: '2026-12-27T05:20:42+00:00'
+    published: '2026-12-27T05:20:42+00:00'
+  - id: 80d925fc6792
+    rank: 2
+    title: HaloPSA pre-auth code-execution exploit chain published with working PoC; Halo takes hosted
+      PSA platform offline
+    summary: A researcher published an exploit chain, including working proof-of-concept code, that lets
+      attackers run code on HaloPSA servers without signing in, according to the researcher and the security
+      companies that reviewed the code. HaloPSA is the platform managed service providers and IT teams
+      use for support tickets, billing and client work. Halo responded by taking its entire hosted PSA
+      platform offline; MSPs running self-hosted HaloPSA should restrict reachability of their instances
+      and apply vendor guidance as soon as it is available.
+    url: https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - vulnerability
+    - RCE
+    - authentication bypass
+    rationale: Public, weaponized pre-auth code-execution exploit chain in a platform used by MSPs, with
+      the vendor pulling its hosted service offline.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 80d925fc6792
+    cluster_key: auth-chain-code-execution-exploit-halo-halopsa-poc-pre-published-with-working
+    coverage:
+    - title: Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes
+        Public
+      url: https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
+      source: The Hacker News
+      published: '2026-12-28T03:49:24+00:00'
+    published: '2026-12-28T03:49:24+00:00'
+  - id: 4d44649071d6
+    rank: 3
+    title: ILIAS unauthenticated RCE CVE-2026-80428 reported exploited in the wild
+    summary: VulnCheck reports active exploitation of CVE-2026-80428, an unauthenticated PHP object-injection
+      flaw in the ILIAS learning platform, which is widely deployed by universities in German-speaking
+      Europe. Serialised objects are injected through the LTI authentication endpoint and deserialised
+      by the Shibboleth back-channel logout endpoint, where a gadget chain can lead to remote code execution.
+      Administrators should move to the fixed release and review logs for the LTI and Shibboleth paths.
+      The same Threat Brief also reports a four-day ZeroTier intrusion in which hosted controller keys
+      may have been exposed.
+    url: https://tlpclear.fr/editions/2026-12-27/a/a-zerotier-four-day-intrusion-hosted-controller-keys-possibly?f=
+    image: https://tlpclear.fr/static/og.png?v=314bb47675
+    sources:
+    - Threat Brief
+    labels:
+    - active exploitation
+    - RCE
+    - vulnerability
+    - education
+    - CVE-2026-80428
+    rationale: Exploited unauthenticated RCE in a learning platform heavily used by universities; the
+      candidate brief carries the ILIAS section in its excerpt alongside its ZeroTier lead.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4d44649071d6
+    cluster_key: 2026-80428-cve-exploited-ilias-rce-reported-the-unauthenticated-wild
+    coverage:
+    - title: 'ZeroTier: four-day intrusion, hosted controller keys possibly exposed · Threat Brief 27/12/2026'
+      url: https://tlpclear.fr/editions/2026-12-27/a/a-zerotier-four-day-intrusion-hosted-controller-keys-possibly?f=
+      source: Threat Brief
+      published: '2026-12-27T05:20:42+00:00'
+    published: '2026-12-27T05:20:42+00:00'
+  - id: 16e383edbf2c
+    rank: 4
+    title: Apache ActiveMQ Classic unauthenticated RCE on WebSocket-enabled brokers, fixed in 5.19.13
+      and 6.4.1
+    summary: Apache disclosed a critical flaw in ActiveMQ Classic that lets an attacker run code without
+      logging in on any broker that keeps a WebSocket connector enabled and reachable. Fixed releases
+      5.19.13 and 6.4.1 were already available when the flaw was disclosed over the weekend, alongside
+      11 advisories for Apache Airflow provider packages. Administrators of ActiveMQ Classic should upgrade,
+      and disable or restrict the WebSocket connector wherever it is not needed.
+    url: https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - vulnerability
+    - RCE
+    - patch
+    - open source
+    rationale: Critical unauthenticated remote code execution in a widely deployed open-source message
+      broker, with fixes already published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 16e383edbf2c
+    cluster_key: activemq-and-apache-brokers-classic-enabled-fixed-rce-unauthenticated-websocket
+    coverage:
+    - title: Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+      url: https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+      source: The Hacker News
+      published: '2026-12-28T04:16:20+00:00'
+    - title: Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx
+        Setups
+      url: https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+      source: The Hacker News
+      published: '2026-12-28T05:46:55+00:00'
+    published: '2026-12-28T04:16:20+00:00'
+  - id: b93ee79d545e
+    rank: 5
+    title: 'Vim CVE-2026-160591: opening a crafted text file can run OS commands, patched in 9.2.1608'
+    summary: The Vim project warned that opening a specially crafted text file in a vulnerable version
+      of terminal Vim can run operating-system commands with the privileges of the person who opened it.
+      The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent
+      it. Patch 9.2.1608 fixes CVE-2026-160591, rated 8.5 (High). Users and administrators should update
+      Vim, especially on systems where files from untrusted sources are opened by people or by automated
+      editing jobs.
+    url: https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - vulnerability
+    - patch
+    - CVE-2026-160591
+    rationale: High-severity code-execution flaw in a near-universal editor, patched, but requiring a
+      user to open a crafted file.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b93ee79d545e
+    cluster_key: 160591-2026-can-commands-crafted-cve-file-opening-patched-run-text-vim
+    coverage:
+    - title: Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks
+      url: https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html
+      source: The Hacker News
+      published: '2026-12-28T03:04:29+00:00'
+    published: '2026-12-28T03:04:29+00:00'
