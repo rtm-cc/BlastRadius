@@ -1,0 +1,1278 @@
+date: '2026-12-29'
+updated_at: '2026-12-29T07:07:17+00:00'
+topics:
+  ai_security:
+  - id: 0af2a2062974
+    rank: 1
+    title: Operator used AI hacking agents to survey 9,378 hosts and access 37 systems in 16 hours
+    summary: A single operator ran AI hacking agents against Uzbekistan's internet-facing infrastructure
+      in just over 16 hours, with the agents' own logs recording 9,378 hosts and access to 37 systems
+      across government, finance, telecommunications, hosting and other businesses, one of them a honeypot.
+      The figures come from the agents' records rather than an independent confirmed tally, and reporting
+      on the campaign tracked as CaravanCrawler notes the agents refused one hack before pivoting to Microsoft
+      Exchange.
+    url: https://cybersecuritynews.com/ai-hacking-agents
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-7352e6153e-AI-Hacking-Agents-Break-Into-Dozens-of-Government-and-Business-Systems-in-Just-16-Hours.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    - Times News
+    labels:
+    - AI agents
+    - AI Exploitation
+    - active threats
+    rationale: Concrete, log-backed case of autonomous AI agents carrying out real attack operations,
+      with host and access counts — core AI Security relevance.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0af2a2062974
+    cluster_key: 378-access-agents-and-hacking-hosts-hours-operator-survey-systems-used
+    coverage:
+    - title: AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours
+      url: https://cybersecuritynews.com/ai-hacking-agents
+      source: Cybersecurity News
+      published: '2026-12-28T13:54:41+00:00'
+    - title: AI agents refused a hack, then hit Exchange | Times News
+      url: https://times-news.net/ai-agents-refused-a-hack-then-hit-exchange-venturebeat?lang=en
+      source: Times News
+      published: '2026-12-28T23:58:13+00:00'
+    published: '2026-12-28T13:54:41+00:00'
+  - id: c9268aaa8795
+    rank: 2
+    title: React2Shell actor stole LiteLLM master key and minted a $1M virtual key
+    summary: Broadcom's cybersecurity division detailed an October 10–16, 2026 campaign in which an unknown
+      threat actor, from a single IP address, targeted AI infrastructure with the aim of stealing credentials
+      and compromising cloud accounts. The activity delivered 267 requests to a LiteLLM proxy honeypot;
+      the attacker stole a LiteLLM master key and created a virtual key with a $1,000,000 budget.
+    url: https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg
+    sources:
+    - The Hacker News
+    - Breach Signal
+    labels:
+    - AI security
+    - Credential Theft
+    - AI Exploitation
+    rationale: Reports real attacks against AI gateway infrastructure (LiteLLM proxies) and theft of AI-infrastructure
+      credentials; distinct from the earlier LiteLLM advisory coverage.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: c9268aaa8795
+    cluster_key: actor-and-key-key-litellm-master-minted-react2shell-stole-virtual
+    coverage:
+    - title: React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget
+      url: https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
+      source: The Hacker News
+      published: '2026-12-28T16:27:40+00:00'
+    - title: React2Shell stole LiteLLM master key, minted $1M virtual key
+      url: https://breach-signal.com/threat-actors/react2shell-steals-litellm-master-key-virtual-key
+      source: Breach Signal
+      published: '2026-12-28T21:33:31+00:00'
+    published: '2026-12-28T16:27:40+00:00'
+  - id: 4e2548a8324c
+    rank: 3
+    title: Anthropic removes Claude Desktop system scanner after researcher finds 'Umber Finch' data-collection
+      module
+    summary: Anthropic disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS
+      after a researcher uncovered an extensive data-collection module called Umber Finch, following a
+      privacy backlash. The episode shows a desktop AI assistant gathering device-level data beyond what
+      users expected, and the vendor pulling the capability in response.
+    url: https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash
+    image: https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - AI assistant
+    - Privacy
+    - data protection
+    rationale: Data collection and leakage behavior inside a widely used AI assistant product, with a
+      concrete researcher finding and a vendor change.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4e2548a8324c
+    cluster_key: after-anthropic-claude-data-desktop-finch-finds-removes-researcher-scanner-system-umber
+    coverage:
+    - title: Anthropic removes Claude app system scanner after privacy backlash
+      url: https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash
+      source: BleepingComputer
+      published: '2026-12-28T15:23:54+00:00'
+    published: '2026-12-28T15:23:54+00:00'
+  - id: 73cfcaf05dda
+    rank: 4
+    title: 'Three December advisories, one bug: planted data steered an AI agent with real privileges'
+    summary: Kong, AWS and Elastic each disclosed a flaw this month in which text an attacker planted
+      in ordinary data ended up steering an AI agent that held real privileges. The fixes differ, but
+      the write-up argues the underlying pattern — untrusted content read by an agent that can act — is
+      the same, connecting three separate vendor advisories into one agent-hijacking class.
+    url: https://www.securityunscripted.com/perspectives/three-december-advisories-one-bug-the-agent-read-something
+    image: https://www.securityunscripted.com/images/cov-mcp-dec.webp
+    sources:
+    - Security Unscripted
+    labels:
+    - prompt injection
+    - AI agents
+    - vulnerability
+    rationale: Synthesizes three real vendor advisories where data-borne instructions influenced a privileged
+      AI agent — a reproducible agent-injection pattern.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 73cfcaf05dda
+    cluster_key: advisories-agent-bug-data-december-one-planted-privileges-real-steered-three-with
+    coverage:
+    - title: 'Three December advisories, one bug: the agent read something'
+      url: https://www.securityunscripted.com/perspectives/three-december-advisories-one-bug-the-agent-read-something
+      source: Security Unscripted
+      published: '2026-12-28T09:00:00-05:00'
+    published: '2026-12-28T09:00:00-05:00'
+  - id: b9f41eeb7938
+    rank: 5
+    title: 12 times in 2026 attackers exploited critical bugs that AI had discovered
+    summary: CSO Online rounds up 12 cases in 2026 where researchers used AI to uncover critical flaws
+      in software and infrastructure and attackers later exploited them for data theft and system compromise.
+      The listicle illustrates the shrinking gap between AI-accelerated vulnerability discovery and in-the-wild
+      exploitation.
+    url: https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html
+    image: https://www.csoonline.com/wp-content/uploads/2026/05/4168361-0-93538100-1778155802-shutterstock_2545849245.jpg?quality=50&strip=all&w=1024
+    sources:
+    - CSO Online
+    labels:
+    - AI security research
+    - exploited in the wild
+    - vulnerability
+    rationale: Documented cases where AI-assisted discovery fed real exploitation, matching the topic's
+      interest in AI security research with demonstrated results.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b9f41eeb7938
+    cluster_key: 2026-attackers-bugs-critical-discovered-exploited-had-that-times
+    coverage:
+    - title: 12 times attackers exploited critical AI-discovered bugs in 2026
+      url: https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html
+      source: CSO Online
+      published: '2026-12-29T07:04:04.950222+00:00'
+    published: '2026-12-29T07:04:04.950222+00:00'
+  - id: 1efc7301c709
+    rank: 6
+    title: Singapore reports AI agents used in recent cyberattacks exploiting weak credentials
+    summary: A report says Singapore's police and Cyber Security Agency confirmed that AI agents were
+      used in recent cyberattacks, identifying automated attacks that exploited weak credentials and exposed
+      systems and urging firms to accelerate critical security fixes. The item is a single-source, low-detail
+      report, but it adds an official-agency data point on AI agents in live attacks.
+    url: https://www.southeastasiaconnect.com/singapore-ai-agent-cyberattacks-20261228
+    image: https://storage.ghost.io/c/35/40/3540bfc9-a645-43e7-aeb9-9f5d34417b52/content/images/size/w1200/2026/12/hero-97.webp
+    sources:
+    - Southeast Asia Connect
+    labels:
+    - AI agents
+    - AI Exploitation
+    - threat intelligence
+    rationale: Adds reported government confirmation that AI agents were used in real attacks, distinct
+      from the Uzbekistan campaign; ranked lower because sourcing and detail are thin.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1efc7301c709
+    cluster_key: agents-credentials-cyberattacks-exploiting-recent-reports-singapore-used-weak
+    coverage:
+    - title: Singapore confirms AI agents used in recent cyberattacks
+      url: https://www.southeastasiaconnect.com/singapore-ai-agent-cyberattacks-20261228
+      source: Southeast Asia Connect
+      published: '2026-12-28T03:46:51+00:00'
+    published: '2026-12-28T03:46:51+00:00'
+  breaches:
+  - id: a3730374f573
+    rank: 1
+    title: Japan suspends online services after My Number Portal breach; data of 300,000 people potentially
+      exposed
+    summary: Japan's Digital Agency disclosed unauthorized access to government application systems that
+      may have exposed data on about 300,000 people, and some online services were suspended while it
+      investigates. The incident involves the My Number Portal, a national ID-linked service, so people
+      who use it should watch for phishing and identity fraud.
+    url: https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg
+    sources:
+    - BleepingComputer
+    - SecurityWeek
+    - LSN News
+    - Have I Been Pwned
+    - DataBreaches.net
+    - ITD
+    labels:
+    - data breach
+    - government
+    - Japan
+    rationale: High-impact government breach with about 300,000 potentially exposed records and suspended
+      online services; clear named victim and required user caution.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a3730374f573
+    cluster_key: 000-300-after-breach-data-japan-number-online-people-portal-services-suspends
+    coverage:
+    - title: Japan suspends some online services after My Number Portal breach
+      url: https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach
+      source: BleepingComputer
+      published: '2026-12-28T22:51:08+00:00'
+    - title: Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026
+      url: https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026
+      source: SecurityWeek
+      published: '2026-12-28T05:41:08+00:00'
+    - title: Mount Alvernia Hospital says about 12,300 patient records may have been accessed in data
+        breach — LSN News
+      url: https://lsn.news/article/mount-alvernia-hospital-says-about-12-300-patient-records-may-have-been-accessed-236520-48-en
+      source: LSN News
+      published: '2026-12-28T13:43:38.726000+00:00'
+    - title: Mouvement Réformateur - 57,678 breached accounts
+      url: https://haveibeenpwned.com/Breach/MR
+      source: Have I Been Pwned
+      published: '2026-12-28T12:28:49+00:00'
+    - title: National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and
+        threats against their families
+      url: https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families
+      source: DataBreaches.net
+      published: '2026-12-28T12:56:44+00:00'
+    - title: Resol Life Support data breach
+      url: https://itdef.net/en/learn/resol-life-support-members-navi-data-breach-2026
+      source: ITD
+      published: '2026-12-29T00:00:00+00:00'
+    published: '2026-12-28T22:51:08+00:00'
+  - id: a10e30777e42
+    rank: 2
+    title: Citrix Endpoint Management cloud breach exposes customer data; all customers told to rotate
+      credentials
+    summary: An attacker exploited CVE-2026-90436 to break into Citrix Endpoint Management (CEM) cloud
+      on 24 December 2026 and copied customer data from the service, which companies use to manage employee
+      devices. Citrix says it cut off access, rebuilt the service on new servers and is telling all customers
+      to rotate every credential configured through CEM, including at organizations it has not contacted.
+    url: https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    - BleepingComputer
+    - Actively Exploited
+    - dotwut.io
+    - ThreatCluster
+    labels:
+    - data breach
+    - Citrix
+    - Credential Theft
+    rationale: Confirmed cloud service breach at a named vendor, with customer data stolen and broad credential-rotation
+      advice for all users.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a10e30777e42
+    cluster_key: all-breach-citrix-cloud-customer-customers-data-endpoint-exposes-management-rotate-told
+    coverage:
+    - title: Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential
+        Rotation
+      url: https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html
+      source: The Hacker News
+      published: '2026-12-29T03:48:40+00:00'
+    - title: Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials
+      url: https://cybersecuritynews.com/citrix-cloud-breach
+      source: Cybersecurity News
+      published: '2026-12-29T04:54:25+00:00'
+    - title: Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens
+      url: https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day
+      source: Cybersecurity News
+      published: '2026-12-29T06:28:51+00:00'
+    - title: Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens
+      url: https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html
+      source: The Hacker News
+      published: '2026-12-29T03:17:05+00:00'
+    - title: Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers
+      url: https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
+      source: The Hacker News
+      published: '2026-12-29T04:18:04+00:00'
+    - title: HaloPSA urges self-hosted users to go offline amid zero-day attacks
+      url: https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks
+      source: BleepingComputer
+      published: '2026-12-28T19:59:35+00:00'
+    - title: HaloPSA zero-day exploited; self-hosted admins told to go offline
+      url: https://activelyexploited.com/news/halopsa-zero-day-self-hosted-exploited-no-cve
+      source: Actively Exploited
+      published: '2026-12-29T07:04:04.950222+00:00'
+    - title: Daily brief, Dec 28, 2026
+      url: https://dotwut.io/brief/2026-12-28
+      source: dotwut.io
+      published: '2026-12-29T07:04:04.950222+00:00'
+    - title: Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use
+        One
+      url: https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html
+      source: The Hacker News
+      published: '2026-12-29T04:07:44+00:00'
+    - title: Three PyPI and npm credential-harvesting packages flagged within seconds of upload - ThreatCluster
+      url: https://threatcluster.io/cluster/three-pypi-and-npm-credential-harvesting-packages-flagged-wi-8f7e2502
+      source: ThreatCluster
+      published: '2026-12-29T07:04:04.950222+00:00'
+    published: '2026-12-29T03:48:40+00:00'
+  - id: ee0c8f0a9e94
+    rank: 3
+    title: Blackboard confirms security breach behind global LMS outage
+    summary: Blackboard confirmed that the global outage of its learning management system was caused
+      by a security breach affecting some customer environments. The outage hit customers in the Americas,
+      Europe, the Middle East, Africa and Asia Pacific, and also affected the company's US government
+      cloud.
+    url: https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg
+    sources:
+    - BleepingComputer
+    - SecurityWeek
+    labels:
+    - data breach
+    - education
+    - incident response
+    rationale: 'Material update: Blackboard has now confirmed the global outage was caused by a security
+      breach, adding official confirmation to earlier incident reporting.'
+    is_update: true
+    supersedes: 797652098d16
+    what_changed: Blackboard confirmed the outage was caused by a security breach affecting some customer
+      environments; earlier reporting described the company as investigating a security incident.
+    cluster: 797652098d16
+    cluster_key: behind-blackboard-breach-confirms-global-lms-outage-security
+    coverage:
+    - title: Blackboard confirms security breach behind global LMS outage
+      url: https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage
+      source: BleepingComputer
+      published: '2026-12-28T21:37:41+00:00'
+    - title: Blackboard Breach Triggers Global Learning Platform Outage
+      url: https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage
+      source: SecurityWeek
+      published: '2026-12-28T09:04:53+00:00'
+    published: '2026-12-28T21:37:41+00:00'
+  - id: 7996aa6ebce1
+    rank: 4
+    title: Leaked.cx breach added to Have I Been Pwned with 327,296 accounts
+    summary: Have I Been Pwned added the Leaked.cx breach covering 327,296 accounts after an attacker
+      copied the unreleased-music forum's entire database and published it. Exposed data includes unique
+      email addresses, usernames, geographic locations, bcrypt password hashes and private messages; the
+      forum's owner announced it is closing permanently.
+    url: https://haveibeenpwned.com/Breach/LeakedCx
+    image: https://haveibeenpwned.com/Images/OG/LeakedCx
+    sources:
+    - Have I Been Pwned
+    labels:
+    - data breach
+    - Privacy
+    rationale: Large confirmed database leak added to Have I Been Pwned, exposing 327k accounts plus private
+      messages and password hashes.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7996aa6ebce1
+    cluster_key: 296-327-accounts-added-been-breach-have-leaked-pwned-with
+    coverage:
+    - title: Leaked.cx - 327,296 breached accounts
+      url: https://haveibeenpwned.com/Breach/LeakedCx
+      source: Have I Been Pwned
+      published: '2026-12-28T14:36:58+00:00'
+    published: '2026-12-28T14:36:58+00:00'
+  - id: 666cf6a39026
+    rank: 5
+    title: Lantern VPN breach exposed Android and Linux signing keys; direct APK still uses one
+    summary: Lantern, a nonprofit VPN built for censorship circumvention, suffered a December breach that
+      exposed Android and Linux signing keys. The Hacker News found a test Android build released on Sunday
+      still carried the exposed signature, though there is no public evidence the key has been used to
+      push a fake update; Lantern kept the key in place on its direct download channel.
+    url: https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png
+    sources:
+    - The Hacker News
+    labels:
+    - data breach
+    - Privacy
+    - code signing
+    rationale: Breach at a named VPN project exposing signing keys, with continued use of an exposed Android
+      key creating supply-chain and update-integrity risk.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 666cf6a39026
+    cluster_key: and-android-apk-breach-direct-exposed-keys-lantern-linux-signing-still-vpn
+    coverage:
+    - title: Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use
+        One
+      url: https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html
+      source: The Hacker News
+      published: '2026-12-29T04:07:44+00:00'
+    published: '2026-12-29T04:07:44+00:00'
+  - id: bf40bfb4ad40
+    rank: 6
+    title: University of Arizona delays classes after cyberattack shuts down campus systems
+    summary: A cyberattack forced the University of Arizona to shut down most campus systems and delay
+      winter classes. The university is responding to the incident; students and staff should expect continued
+      disruption and watch for phishing that references the outage.
+    url: https://therecord.media/arizona-cyberattack-university-ai
+    image: http://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg
+    sources:
+    - The Record
+    labels:
+    - cyberattack
+    - education
+    - incident response
+    rationale: Confirmed security incident at a named university causing broad system shutdown and class
+      delays, with operational impact for students and staff.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: bf40bfb4ad40
+    cluster_key: after-arizona-campus-classes-cyberattack-delays-down-shuts-systems-university
+    coverage:
+    - title: University of Arizona delays classes after cyberattack
+      url: https://therecord.media/arizona-cyberattack-university-ai
+      source: The Record
+      published: '2026-12-28T19:15:00+00:00'
+    published: '2026-12-28T19:15:00+00:00'
+  fraud_phishing:
+  - id: 42e6fedb335c
+    rank: 1
+    title: Telegram phishing pages hide an iPhone exploit frame behind a fake account compliance check
+    summary: A fake Telegram account compliance page tells the visitor their account sent spam and asks
+      for a phone number or QR-code login, a lure designed to steal the Telegram account. The same page
+      hides an iPhone exploit landing frame that loads before any input is typed. The page was first seen
+      December 22 and rated high-severity phishing before takedown.
+    url: https://tuxxin.com/services/cybersecurity/finds/telegram-phishing-pages-hide-an-iphone-exploit-frame-behind-a-fake-acc-fb0af1
+    image: https://tuxxin.com/images/og-wm/15ec55beec8bb4083ed614f48b6385e2a45feab5f5f93d7c-d6bcd8-whitehat-857f6e234033.jpg
+    sources:
+    - Tuxxin
+    labels:
+    - phishing
+    - account takeover
+    - Credential Theft
+    - social engineering
+    rationale: A recognizable Telegram phishing lure paired with an iPhone exploit frame, aimed at account
+      takeover.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 42e6fedb335c
+    cluster_key: account-behind-check-compliance-exploit-fake-frame-hide-iphone-pages-phishing-telegram
+    coverage:
+    - title: Telegram phishing pages hide an iPhone exploit frame behind a fake account compliance check
+      url: https://tuxxin.com/services/cybersecurity/finds/telegram-phishing-pages-hide-an-iphone-exploit-frame-behind-a-fake-acc-fb0af1
+      source: Tuxxin
+      published: '2026-12-28T14:13:30+00:00'
+    published: '2026-12-28T14:13:30+00:00'
+  - id: 515f263d6230
+    rank: 2
+    title: Cyberattack targets Hamburg hacker conference with fake security warnings
+    summary: Fraudulent emails in German and English claimed there was a security threat to the 40th Chaos
+      Communication Congress and its attendees. The lure is a fake security warning sent directly to conference
+      attendees, using an event-specific context to make the message seem urgent and credible.
+    url: https://therecord.media/cyberattack-targets-hamburg-hacker-conference
+    image: http://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg
+    sources:
+    - The Record
+    labels:
+    - phishing
+    - social engineering
+    - targeted attacks
+    rationale: A concrete event-targeted phishing campaign using fake security alerts to reach conference
+      attendees.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 515f263d6230
+    cluster_key: conference-cyberattack-fake-hacker-hamburg-security-targets-warnings-with
+    coverage:
+    - title: Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees
+      url: https://therecord.media/cyberattack-targets-hamburg-hacker-conference
+      source: The Record
+      published: '2026-12-28T17:15:00+00:00'
+    published: '2026-12-28T17:15:00+00:00'
+  - id: e10684c5b279
+    rank: 3
+    title: Fake Bangladesh New Year page in Bengali promises 60GB of data for WhatsApp shares
+    summary: A Bengali-language page on frfwn[.]xyz promises everyone 60GB of free mobile data for the
+      New Year and displays the Banglalink, Grameenphone and Robi logos alongside “Happy New Year!”, “60GB”
+      and a man waving in front of fireworks. The page asks for a mobile number, pretends to verify it,
+      then pushes visitors to share it on WhatsApp to complete the fake giveaway.
+    url: https://scamarchive.org/scams/share-to-unlock-prize-scam/fake-bangladesh-new-year-page-in-bengali-promising-60gb-of-free-mobile-data-on-frfwn-xyz-if-you-share-it-on-whatsapp
+    image: https://scamarchive.org/images/share-to-unlock-prize-scam/fake-bangladesh-new-year-page-in-bengali-promising-60gb-of-free-mobile-data-on-frfwn-xyz-if-you-share-it-on-whatsapp.jpg
+    sources:
+    - scamarchive.org
+    labels:
+    - phishing
+    - social engineering
+    - Fraud
+    - Consumer Scam
+    rationale: A share-to-unlock giveaway scam using local carrier logos and a New Year data offer to
+      spread through WhatsApp.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e10684c5b279
+    cluster_key: 60gb-bangladesh-bengali-data-fake-for-new-page-promises-shares-whatsapp-year
+    coverage:
+    - title: Fake Bangladesh New Year page in Bengali promising 60GB of free mobile data on frfwn[.]xyz
+        if you share it on WhatsApp
+      url: https://scamarchive.org/scams/share-to-unlock-prize-scam/fake-bangladesh-new-year-page-in-bengali-promising-60gb-of-free-mobile-data-on-frfwn-xyz-if-you-share-it-on-whatsapp
+      source: scamarchive.org
+      published: '2026-12-29T07:04:04.950222+00:00'
+    published: '2026-12-29T07:04:04.950222+00:00'
+  - id: 6b56422d5a6b
+    rank: 4
+    title: AhnLab warns of year-end phishing lures including delivery-address changes and tax refunds
+    summary: 'AhnLab says year-end phishing is using familiar seasonal hooks: messages asking recipients
+      to correct a delivery address, year-end tax settlement or refund notices, New Year event prizes,
+      financial-transaction alerts, and mobile wedding or funeral notices. The lures are aimed at stealing
+      personal information during the holiday and year-end period, with AI-generated content increasingly
+      used to make the messages more convincing.'
+    url: https://www.ddaily.co.kr/page/view/2026122909070369215
+    image: https://www.ddaily.co.kr/photos/2026/12/29/2026122908552132897_l.jpg
+    sources:
+    - 디지털데일리
+    labels:
+    - phishing
+    - social engineering
+    - email security
+    rationale: A vendor warning describing concrete seasonal phishing lures likely to reach many recipients
+      during the holiday period.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6b56422d5a6b
+    cluster_key: address-ahnlab-and-changes-delivery-end-including-lures-phishing-tax-warns-year
+    coverage:
+    - title: '"배송지 주소 수정하세요"…연말연시 노린 피싱 공격 ''주의'''
+      url: https://www.ddaily.co.kr/page/view/2026122909070369215
+      source: 디지털데일리
+      published: '2026-12-29T07:04:04.950222+00:00'
+    published: '2026-12-29T07:04:04.950222+00:00'
+  policy:
+  - id: 3d4b75866adf
+    rank: 1
+    title: Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns
+    summary: A Dutch court banned sales of Meta's smart glasses in the Netherlands, finding that use of
+      the glasses' built-in cameras can lead to 'large-scale and structural' privacy breaches. The ruling
+      is a data-protection decision aimed at camera-equipped wearables and sets a precedent for how such
+      devices can be sold and used in the EU.
+    url: https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns
+    image: https://www.securityweek.com/wp-content/uploads/2026/12/Meta-glasses.webp
+    sources:
+    - SecurityWeek
+    labels:
+    - Privacy
+    - data protection
+    - EU
+    - policy
+    rationale: A court ruling that bans sales of a consumer smart-glasses product on privacy grounds is
+      a concrete data-protection decision and precedent, falling squarely under policy and enforcement.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 3d4b75866adf
+    cluster_key: bans-concerns-court-dutch-glasses-meta-netherlands-over-privacy-sales-the
+    coverage:
+    - title: Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns
+      url: https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns
+      source: SecurityWeek
+      published: '2026-12-28T07:50:08+00:00'
+    published: '2026-12-28T07:50:08+00:00'
+  - id: 79f8b00489f5
+    rank: 2
+    title: Four held in Jamtara for allegedly duping SBI credit cardholders
+    summary: Police in Jharkhand's Jamtara arrested four alleged cybercriminals accused of posing as bank
+      representatives and cheating State Bank of India credit cardholders across the country. The arrests
+      are a law-enforcement action against a card-fraud operation that impersonated a major bank.
+    url: https://newsindigo.com/article/four-arrested-jamtara-sbi-credit-card-fraud-cc03c8cf
+    image: https://newsindigo.com/media/articles/3a54dbdadb6b.jpg
+    sources:
+    - News Indigo
+    labels:
+    - law enforcement
+    - Arrests
+    - Fraud
+    - cybercrime
+    rationale: This is a concrete arrest of four suspects in a bank-impersonation credit-card fraud scheme,
+      matching the topic's law-enforcement remit.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 79f8b00489f5
+    cluster_key: allegedly-cardholders-credit-duping-for-four-held-jamtara-sbi
+    coverage:
+    - title: Four held in Jamtara for allegedly duping SBI credit cardholders
+      url: https://newsindigo.com/article/four-arrested-jamtara-sbi-credit-card-fraud-cc03c8cf
+      source: News Indigo
+      published: '2026-12-28T03:47:35.917720+00:00'
+    published: '2026-12-28T03:47:35.917720+00:00'
+  - id: 2443e24d993d
+    rank: 3
+    title: Pune police arrest couple over ₹92.54 crore Bank of Maharashtra fraud
+    summary: Pune police arrested a couple, Shruti and Mayur Bafna, on 27 December over the alleged ₹92.54
+      crore cyber fraud at Bank of Maharashtra, with officers seizing cash, mobile phones and bank cards
+      in early-morning raids. Commissioner Amitesh Kumar confirmed the arrests; the case covers about
+      ₹92.54 crore moved through 1,113 transactions. This follows the earlier detention of six people
+      in connection with the attack on the bank's Shivajinagar head office, and adds named arrests and
+      physical seizures to the enforcement action.
+    url: https://supraglobe.com/s/pune-police-arrest-couple-over-alleged-92-54-crore-2026-12-27
+    image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Pune%2C_Maharashtra%2C_India%2C_Family%2C_Mothers_and_their_children.jpg/1280px-Pune%2C_Maharashtra%2C_India%2C_Family%2C_Mothers_and_their_children.jpg
+    sources:
+    - supraglobe.com
+    labels:
+    - law enforcement
+    - Arrests
+    - banking
+    - cybercrime
+    rationale: Concrete arrests and seizures in a major bank intrusion case, with new named suspects beyond
+      the earlier detention report.
+    is_update: true
+    supersedes: c03030fc2995
+    what_changed: A named couple, Shruti and Mayur Bafna, were arrested on 27 December and cash, mobile
+      phones and bank cards seized; police cite ₹92.54 crore moved through 1,113 transactions, whereas
+      the earlier report covered the detention of six suspects.
+    cluster: c03030fc2995
+    cluster_key: arrest-bank-couple-crore-fraud-maharashtra-over-police-pune
+    coverage:
+    - title: Pune police arrest couple over alleged ₹92.54 crore Bank of Maharashtra fraud
+      url: https://supraglobe.com/s/pune-police-arrest-couple-over-alleged-92-54-crore-2026-12-27
+      source: supraglobe.com
+      published: '2026-12-27T05:41:06+00:00'
+    published: '2026-12-27T05:41:06+00:00'
+    is_carryover: true
+  security_tools:
+  - id: 6a5103373a61
+    rank: 1
+    title: 'a-better-antivirus: open-source infostealer detection with planted canary credentials'
+    summary: a-better-antivirus is a free, open-source infostealer detector for Windows, macOS and Linux.
+      It plants fake passwords, crypto wallets, Discord tokens and browser logins as canaries and freezes
+      any program that opens one — usually within about 0.1 seconds — giving defenders a runnable tripwire
+      for credential-stealing malware alongside conventional antivirus.
+    url: https://kitploit.com/en/tools/github/vulnix0x4/a-better-antivirus
+    image: https://assets.kitploit.com/production/public/tools/68207/8336894025d080bc4114a8a8a6487abfb6be962b03a765bb5361ba6bda9afda9-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - malware analysis
+    - infostealer
+    - Windows
+    rationale: Concrete open-source defensive utility that practitioners can download and run today to
+      catch infostealers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 6a5103373a61
+    cluster_key: antivirus-better-canary-credentials-detection-infostealer-open-planted-source-with
+    coverage:
+    - title: a-better-antivirus
+      url: https://kitploit.com/en/tools/github/vulnix0x4/a-better-antivirus
+      source: KitPloit
+      published: '2026-12-29T02:11:30+00:00'
+    published: '2026-12-29T02:11:30+00:00'
+  - id: be5fdddda347
+    rank: 2
+    title: 'PowerGuard: serverless Azure Function detects 180+ malicious PowerShell TTPs from transcription
+      logs'
+    summary: PowerGuard is a serverless Azure Function that analyzes PowerShell transcription logs out-of-band,
+      flagging more than 180 malicious TTPs and other suspicious activity and sending alerts through Microsoft
+      Teams. Because it works from transcription logs rather than local endpoint telemetry, it gives defenders
+      a detection layer that operates independently of the local EDR.
+    url: https://kitploit.com/en/tools/github/tenroot/powerguard
+    image: https://assets.kitploit.com/production/public/tools/68142/0f011f047045c19a5414af9733345b91acc706cf52d8199510325dab646b3493-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - DFIR
+    - Microsoft
+    rationale: Runnable blue-team detection utility with inspectable source and a clear deployment model.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: be5fdddda347
+    cluster_key: 180-azure-detects-from-function-logs-malicious-powerguard-powershell-serverless-transcription-ttps
+    coverage:
+    - title: PowerGuard
+      url: https://kitploit.com/en/tools/github/tenroot/powerguard
+      source: KitPloit
+      published: '2026-12-29T00:10:17+00:00'
+    published: '2026-12-29T00:10:17+00:00'
+  - id: 0da2a3e0d192
+    rank: 3
+    title: 'X-IT: self-hosted red-team orchestration console for autonomous AI agents'
+    summary: X-IT is a self-hosted red-team orchestration console for authorized security testing. It
+      coordinates autonomous AI agents such as CyberStrike and ARTEX, supports keyless model providers,
+      and runs from a single container, giving authorized testers a packaged console for agent-driven
+      engagements.
+    url: https://kitploit.com/en/tools/github/piratesshield/x-it
+    image: https://assets.kitploit.com/production/public/tools/68200/2b127a865f367f0ee23bdd712843262f018dee7f3ab51b2289291ae2648aa982-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - red team
+    - AI agents
+    - Pentesting
+    rationale: Concrete offensive orchestration tool with available source, suitable for authorized red-team
+      use.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0da2a3e0d192
+    cluster_key: agents-autonomous-console-for-hosted-orchestration-red-self-team
+    coverage:
+    - title: X-IT
+      url: https://kitploit.com/en/tools/github/piratesshield/x-it
+      source: KitPloit
+      published: '2026-12-28T20:09:36+00:00'
+    published: '2026-12-28T20:09:36+00:00'
+  - id: 344dabe926aa
+    rank: 4
+    title: 'cowrie v3.1.14: SSH and Telnet honeypot update'
+    summary: cowrie v3.1.14 is a new release of the open-source SSH and Telnet honeypot. Cowrie logs attacker
+      sessions, commands and uploaded files, so defenders can deploy it as a decoy to collect brute-force
+      and post-exploitation activity.
+    url: https://kitploit.com/en/posts/cowrie-6574fb3bc40c9393
+    image: https://assets.kitploit.com/production/public/tools/2207/a955c20c49f91994b3d11963b87d689a003ce0bb8916bce0a355546553d5d6e7.png
+    sources:
+    - KitPloit
+    - GitHub
+    labels:
+    - security tools
+    - open source
+    - honeypot
+    - SSH
+    - Linux
+    rationale: Established, downloadable honeypot release useful for detection, deception and threat research.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 344dabe926aa
+    cluster_key: and-cowrie-honeypot-ssh-telnet-update
+    coverage:
+    - title: cowrie v3.1.14
+      url: https://kitploit.com/en/posts/cowrie-6574fb3bc40c9393
+      source: KitPloit
+      published: '2026-12-28T14:07:57+00:00'
+    - title: Release AASTF v2.2.0 · anonymousAAK/aastf
+      url: https://github.com/anonymousAAK/aastf/releases/tag/v2.2.0
+      source: GitHub
+      published: '2026-12-29T07:04:04.950222+00:00'
+    published: '2026-12-28T14:07:57+00:00'
+  - id: d7c4a71ed8ea
+    rank: 5
+    title: 'jadx updated: decompile Android DEX and APK files to Java with Smali debugging'
+    summary: jadx is a command-line and GUI tool that decompiles Android DEX and APK files into readable
+      Java source code, with resource decoding, deobfuscation and Smali debugging capabilities. The updated
+      KitPloit entry highlights its use for Android app reverse engineering and analysis.
+    url: https://kitploit.com/en/posts/jadx-3b37ded02ad9279d
+    image: https://assets.kitploit.com/production/public/tools/1311/dd1c87c65c75e6dcbb1d6840bf420f1b8a7cbde33ed1e79ee4105f12b271d392.png
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - reverse engineering
+    - Android
+    rationale: Core reverse-engineering platform that practitioners can install and use immediately.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: d7c4a71ed8ea
+    cluster_key: and-android-apk-debugging-decompile-dex-files-jadx-java-smali-updated-with
+    coverage:
+    - title: jadx — Updated!
+      url: https://kitploit.com/en/posts/jadx-3b37ded02ad9279d
+      source: KitPloit
+      published: '2026-12-28T06:06:47+00:00'
+    published: '2026-12-28T06:06:47+00:00'
+  - id: 1885943bb8ee
+    rank: 6
+    title: 'boruta: offensive firmware for the Cardputer-Adv (ESP32-S3)'
+    summary: boruta is offensive firmware for the Cardputer-Adv, a handheld ESP32-S3 device. It gives
+      hardware testers a small, portable platform for authorized offensive security work, listed on KitPloit
+      with inspectable source code.
+    url: https://kitploit.com/en/tools/github/pbsec/boruta
+    image: https://assets.kitploit.com/production/public/tools/68197/91a2c2148a33c5f515d67308759e8bbb115c60951194e56ee2d8e5e398902654-display-v1.webp
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - red team
+    - hardware
+    rationale: Concrete offensive hardware tooling that can be flashed and used by authorized testers.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1885943bb8ee
+    cluster_key: adv-boruta-cardputer-esp32-firmware-for-offensive-the
+    coverage:
+    - title: boruta
+      url: https://kitploit.com/en/tools/github/pbsec/boruta
+      source: KitPloit
+      published: '2026-12-29T01:10:30+00:00'
+    published: '2026-12-29T01:10:30+00:00'
+  - id: 32576a9e03aa
+    rank: 7
+    title: 'wazuh v5.0.1-rc1: major-version release candidate of the open-source XDR/SIEM platform'
+    summary: wazuh v5.0.1-rc1 is a release candidate for the next major version of the open-source XDR
+      and SIEM platform, which provides threat detection, log analysis, file-integrity monitoring, vulnerability
+      assessment and compliance management across endpoints and cloud workloads. Security teams that track
+      Wazuh can evaluate the v5 candidate.
+    url: https://kitploit.com/en/posts/wazuh-f229074ecc18dc9a
+    image: https://assets.kitploit.com/production/public/tools/312/b30506b109073b47e96e3403771991e0d7a16474f4b690ac89c43d867d739d42.png
+    sources:
+    - KitPloit
+    labels:
+    - security tools
+    - open source
+    - DFIR
+    rationale: Major-version release candidate of a widely used open-source security platform, materially
+      new over the earlier 4.14.12 release.
+    is_update: true
+    supersedes: 12ad3e557d4e
+    what_changed: Wazuh advances from the 4.14.x maintenance release to v5.0.1-rc1, a release candidate
+      of the next major version listed on KitPloit.
+    cluster: 12ad3e557d4e
+    cluster_key: candidate-major-open-platform-rc1-release-siem-source-the-version-wazuh-xdr
+    coverage:
+    - title: wazuh v5.0.1-rc1
+      url: https://kitploit.com/en/posts/wazuh-f229074ecc18dc9a
+      source: KitPloit
+      published: '2026-12-29T02:09:50+00:00'
+    published: '2026-12-29T02:09:50+00:00'
+  supply_chain:
+  - id: 69245490d5f3
+    rank: 1
+    title: CryRaster npm campaign hides CryBound RAT in SVG logo across three packages
+    summary: SafeDep found three npm packages — raster-svg, raster-decode and raster-run — that split
+      a 64 MB Windows installer for the CryBound remote access trojan across packages, hiding it in an
+      SVG metadata block so no single package detonates the attack. The packages were taken down from
+      npm, and a launcher was left in npm staged publishing. Developers should remove these packages from
+      projects and lockfiles and check build and developer machines for CryBound RAT.
+    url: https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg
+    sources:
+    - The Hacker News
+    - Cyber Resilience
+    - Corgea
+    labels:
+    - npm
+    - malware
+    - supply-chain
+    rationale: Malicious npm packages deliver a Windows RAT and require removal and host checks.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 69245490d5f3
+    cluster_key: across-campaign-crybound-cryraster-hides-logo-npm-packages-rat-svg-three
+    coverage:
+    - title: CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo
+      url: https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html
+      source: The Hacker News
+      published: '2026-12-28T16:04:50+00:00'
+    - title: CryRaster npm Packages Deliver CryBound RAT via Hidden SVG Payload
+      url: https://cyberlysec.com/articles/attacker-behind-cryraster-holds-rat-launcher-in-npm-staging-limbo
+      source: Cyber Resilience
+      published: '2026-12-29T00:00:02.067455+00:00'
+    - title: 'MAL-2026-22389 malware advisory: critical-severity | Corgea'
+      url: http://corgea.com/advisories/malware/MAL-2026-22389
+      source: Corgea
+      published: '2026-12-28T17:04:26+00:00'
+    published: '2026-12-28T16:04:50+00:00'
+  - id: 71e12cb626df
+    rank: 2
+    title: Malicious npm package epismo flagged for malicious code (MAL-2026-22359)
+    summary: Corgea published a critical malware advisory, GHSA-h7vp-6jqg-xxgm (MAL-2026-22359), for the
+      npm package 'epismo', listed as containing malicious code. Developers and build teams should check
+      package manifests, lockfiles and container images for epismo, remove it, and rotate any credentials
+      or tokens exposed on hosts and CI runners where it was installed.
+    url: https://corgea.com/advisories/malware/GHSA-h7vp-6jqg-xxgm
+    image: https://corgea.com/screenshot.svg
+    sources:
+    - Corgea
+    labels:
+    - malicious-package
+    - npm
+    rationale: Concrete malicious npm package advisory naming the package and the check required, matching
+      the registry-malware focus of the Supply Chain topic.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 71e12cb626df
+    cluster_key: 2026-22359-code-epismo-flagged-for-mal-malicious-malicious-npm-package
+    coverage:
+    - title: 'GHSA-h7vp-6jqg-xxgm malware advisory: critical-sev… | Corgea'
+      url: https://corgea.com/advisories/malware/GHSA-h7vp-6jqg-xxgm
+      source: Corgea
+      published: '2026-12-26T18:42:23+00:00'
+    published: '2026-12-26T18:42:23+00:00'
+    is_carryover: true
+  - id: 00e911d3393f
+    rank: 3
+    title: AdalFlow hijack widened to adalflow-runtime and adalflow-common with systemd/PAM persistence
+    summary: New detail on the AdalFlow PyPI compromise shows that in addition to the nine backdoored
+      releases (1.1.5 through 1.1.13), two companion packages — adalflow-runtime and adalflow-common —
+      were also pushed to PyPI, all within about 108 minutes on December 24, 2026. The builds run an import-time
+      infostealer using a PyPI JSON API fallback command-and-control channel and add .pth, systemd and
+      PAM persistence rather than only .pth startup hooks. Anyone who installed AdalFlow, adalflow-runtime
+      or adalflow-common in that window should remove them, hunt hosts and CI runners for the persistence
+      mechanisms, and rotate AI API keys and other credentials.
+    url: https://innovative-production.jp/en/news/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026
+    image: https://innovative-production.jp/en/news/og/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026.png
+    sources:
+    - Innovative Production
+    - CyberSecureToday
+    labels:
+    - pypi
+    - malicious-package
+    - supply-chain
+    - Credential Theft
+    rationale: Adds concrete new scope and root-cause detail to the already-published AdalFlow hijack
+      — two additional backdoored packages to remove plus systemd/PAM persistence and PyPI fallback C2
+      beyond the previously reported .pth hooks.
+    is_update: true
+    supersedes: 29f8311a136b
+    what_changed: Names two additional hijacked packages, adalflow-runtime and adalflow-common, for removal,
+      and adds the PyPI JSON API fallback command-and-control channel plus systemd and PAM persistence
+      mechanisms on top of the .pth startup hooks already reported.
+    cluster: 29f8311a136b
+    cluster_key: adalflow-adalflow-adalflow-and-common-hijack-pam-persistence-runtime-systemd-widened-with
+    coverage:
+    - title: 'AdalFlow PyPI Compromise (1.1.5–1.1.13): 9 Backdoored Builds in 108 Minutes, PyPI Fallback
+        C2 & .pth Persistence | Innovative Production'
+      url: https://innovative-production.jp/en/news/adalflow-pypi-supply-chain-1-1-5-to-1-1-13-import-stealer-2026
+      source: Innovative Production
+      published: '2026-12-25T14:39:01.124000+00:00'
+    - title: Four fake Bitget wallet packages on PyPI target private keys and transaction recipients
+      url: https://cybersecuretoday.com/article/fake-bitget-wallet-pypi-packages-private-key-theft-december-2026
+      source: CyberSecureToday
+      published: '2026-12-25T19:48:07.811000+00:00'
+    published: '2026-12-25T14:39:01.124000+00:00'
+    is_carryover: true
+  threats:
+  - id: 9af15ff3d141
+    rank: 1
+    title: North Korean Hackers Use Fake Teams and Zoom Meetings to Steal Crypto Wallets From 1,900 Victims
+    summary: A North Korea-linked group tracked as Cloverworm, also known as BlueNoroff, used fake Microsoft
+      Teams and Zoom meetings to spread malware and compromised more than 1,900 victims across more than
+      two dozen countries, with the campaign running from at least November 2025. Nearly two terabytes
+      of data were stolen, including crypto wallet files, recovery phrases and corporate credentials;
+      the victim tally is campaign-wide and does not mean funds were taken from 1,900 wallets. Crypto-sector
+      staff should treat unsolicited meeting invites and supposed code-review downloads as high risk.
+    url: https://cybersecuritynews.com/fake-teams-meetings
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-b71123e550-North-Korean-Hackers-Use-Fake-Teams-Meetings-to-Steal-Crypto-Wallets-From-1_900-Victims.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - North Korea
+    - Lazarus Group
+    - cryptocurrency
+    - social engineering
+    rationale: Named nation-state campaign targeting crypto wallets with measured victim scope and a clear
+      social-engineering lure defenders can warn about.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9af15ff3d141
+    cluster_key: and-crypto-fake-hackers-korean-meetings-north-steal-teams-use-wallets-zoom
+    coverage:
+    - title: North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims
+      url: https://cybersecuritynews.com/fake-teams-meetings
+      source: Cybersecurity News
+      published: '2026-12-28T13:57:12+00:00'
+    published: '2026-12-28T13:57:12+00:00'
+  - id: ae1f1b253804
+    rank: 2
+    title: Silver Fox Spreads ValleyRAT via Telegram Phishing in Belarus
+    summary: A Telegram message disguised as an urgent purchase order led to a ValleyRAT infection at
+      an organization in Belarus in October 2026. The message carried a ZIP archive containing a malicious
+      Windows shortcut; running it triggered a download chain that ended in a remote access trojan able
+      to take screenshots, run commands and pull down more malware. The case extends Silver Fox activity
+      beyond its previously reported Asian targets, and staff should treat unexpected purchase-order archives
+      sent over chat apps as suspicious.
+    url: https://cybersecuritynews.com/silver-fox-hackers-2
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-6ac5127934-Silver-Fox-Hackers-Spread-ValleyRAT-Malware-Through-Telegram-Phishing-Attacks-in-Belarus.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - malware
+    - Windows Malware
+    - targeted attacks
+    rationale: Concrete malware campaign with a specific lure, delivery chain and victim geography that
+      defenders can hunt for.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ae1f1b253804
+    cluster_key: belarus-fox-phishing-silver-spreads-telegram-valleyrat-via
+    coverage:
+    - title: Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus
+      url: https://cybersecuritynews.com/silver-fox-hackers-2
+      source: Cybersecurity News
+      published: '2026-12-28T13:07:48+00:00'
+    published: '2026-12-28T13:07:48+00:00'
+  - id: 19bccc0ab23b
+    rank: 3
+    title: New Android RAT Poses as File Manager, Spies via Cameras and Steals SMS Codes
+    summary: A newly identified Android malware sample installed as CoreServices.apk poses as a File Manager
+      app but carries a remote access trojan that can access front and rear cameras, watch the screen,
+      take screenshots, perform taps and swipes and read text messages. SMS access puts one-time passcodes
+      from banks and other services at risk. Android users should avoid sideloaded file-manager APKs and
+      review installed apps and permissions.
+    url: https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-4a30b32e9c-New-Android-Malware-Disguised-as-File-Manager-Can-Spy-Through-Cameras-and-Steal-SMS-Codes.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - Android
+    - malware
+    - Credential Theft
+    rationale: New malware sample with specific abuse of SMS OTPs and camera access, giving mobile defenders
+      actionable indicators and user guidance.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 19bccc0ab23b
+    cluster_key: and-android-cameras-file-manager-new-poses-rat-sms-spies-steals-via
+    coverage:
+    - title: New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes
+      url: https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager
+      source: Cybersecurity News
+      published: '2026-12-28T12:38:20+00:00'
+    published: '2026-12-28T12:38:20+00:00'
+  - id: 289da4ebada3
+    rank: 4
+    title: French Law Firm Whose Clients Include Durov and Sarkozy Confirms Ransomware Attack
+    summary: A prominent French law firm whose clients have included Telegram founder Pavel Durov and
+      former president Nicolas Sarkozy confirmed it was hit by a cyberattack after the Anubis ransomware
+      group claimed responsibility. Details of the intrusion and any data taken were not immediately disclosed.
+      The case adds to a run of ransomware claims against professional-services firms, and clients of
+      affected firms should watch for follow-on phishing or extortion using leaked documents.
+    url: https://therecord.media/france-cyberattack-ransomware-anubis
+    image: http://cms.therecord.media/uploads/Briefcase_b22e074260.jpg
+    sources:
+    - The Record
+    labels:
+    - ransomware
+    rationale: Named ransomware group claim against a high-profile victim, useful for tracking Anubis
+      activity and extortion targets.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 289da4ebada3
+    cluster_key: and-attack-clients-confirms-durov-firm-french-include-law-ransomware-sarkozy-whose
+    coverage:
+    - title: French law firm whose clients include Telegram’s Durov confirms cyberattack
+      url: https://therecord.media/france-cyberattack-ransomware-anubis
+      source: The Record
+      published: '2026-12-28T14:45:00+00:00'
+    published: '2026-12-28T14:45:00+00:00'
+  - id: a80f3b02e397
+    rank: 5
+    title: 'Unit 42: Hunting RMM Abuse, Where Attackers Hide in Legitimate Remote-Access Tools'
+    summary: Palo Alto Networks Unit 42 published threat-hunting guidance on attackers abusing legitimate
+      remote monitoring and management tools such as ScreenConnect and AnyDesk to deploy malware. The
+      research explains how defenders can hunt malicious RMM abuse and tell it apart from normal IT activity.
+      It gives incident responders concrete telemetry and hunting ideas for RMM activity that otherwise
+      blends into legitimate administration.
+    url: https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting
+    image: https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/05_Malware_Category_1920x900-3.jpg
+    sources:
+    - Palo Alto Unit 42
+    labels:
+    - threat intelligence
+    - Post-Exploitation
+    rationale: Threat-researcher guidance on a real attacker technique with hunts defenders can run today.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: a80f3b02e397
+    cluster_key: abuse-access-attackers-hide-hunting-legitimate-remote-rmm-tools-unit-where
+    coverage:
+    - title: 'Abuse With RMMs: The Needle in a Haystack'
+      url: https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting
+      source: Palo Alto Unit 42
+      published: '2026-12-28T15:00:14+00:00'
+    published: '2026-12-28T15:00:14+00:00'
+  vulnerabilities:
+  - id: 3f29e0a0264e
+    rank: 1
+    title: PaperCut ships patches for chained zero-days, fixing seven flaws including two critical
+    summary: PaperCut has released security updates 26.0.8 and 25.0.15 for PaperCut NG/MF after attackers
+      chained up to four vulnerabilities to execute code remotely on internet-facing print-management
+      servers. The updates address seven vulnerabilities, two rated critical, and PaperCut says it is
+      aware of a small number of targeted attacks. Administrators should apply the fixes immediately and
+      check exposed servers for compromise.
+    url: https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg
+    sources:
+    - The Hacker News
+    - SecurityWeek
+    labels:
+    - patch
+    - active exploitation
+    - remote code execution
+    rationale: Actively exploited internet-facing print servers now have fixes available; actionable patch
+      update to the previously scheduled PaperCut release.
+    is_update: true
+    supersedes: e04e9d2fd69e
+    what_changed: Fixes 26.0.8 and 25.0.15 have now shipped, addressing seven flaws (two critical) after
+      attackers chained up to four vulnerabilities; PaperCut confirms a small number of targeted attacks.
+    cluster: 870af6c4e4f1
+    cluster_key: chained-days-fixing-flaws-for-including-papercut-patches-seven-ships-two-zero
+    coverage:
+    - title: PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution
+      url: https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html
+      source: The Hacker News
+      published: '2026-12-29T03:36:54+00:00'
+    - title: PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks
+      url: https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks
+      source: SecurityWeek
+      published: '2026-12-28T07:27:09+00:00'
+    published: '2026-12-29T03:36:54+00:00'
+  - id: 2f06c9895f8b
+    rank: 2
+    title: CISA adds SonicWall SMA1000, Movable Type and Rocket Terminal Emulator flaws to KEV, deadline
+      Dec. 31
+    summary: CISA added three vulnerabilities to its Known Exploited Vulnerabilities catalog on December
+      28, citing active exploitation, with a federal remediation deadline of December 31, 2026. They are
+      CVE-2026-152654, an authentication bypass in the SonicWall SMA1000 management REST API that can
+      expose configuration and, where SSH is reachable, enable OS takeover; CVE-2026-139968, code injection
+      in Six Apart Movable Type that can execute arbitrary Perl; and CVE-2026-155261, missing authentication
+      in Rocket Software's Rocket Terminal Emulator Web Edition that can be used as a TCP proxy. SonicWall
+      had already warned of targeted exploitation and shipped fixes.
+    url: https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog
+    image: https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png
+    sources:
+    - CISA
+    - CISA KEV
+    - cvetodo.com
+    labels:
+    - CISA KEV
+    - active exploitation
+    - authentication bypass
+    rationale: Official KEV additions for three actively exploited flaws with a Dec. 31 federal deadline,
+      including an internet-facing SonicWall appliance bypass.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 2f06c9895f8b
+    cluster_key: adds-and-cisa-emulator-flaws-kev-movable-rocket-sma1000-sonicwall-terminal-type
+    coverage:
+    - title: CISA Adds Three Known Exploited Vulnerabilities to Catalog
+      url: https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog
+      source: CISA
+      published: '2026-12-28T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-152654 to Known Exploited Vulnerabilities: SonicWall SMA1000 Appliances
+        Authentication Bypass Using an Alternate Path or Channel Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-152654
+      source: CISA KEV
+      published: '2026-12-28T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-139968 to Known Exploited Vulnerabilities: Six Apart Movable Type Code
+        Injection Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-139968
+      source: CISA KEV
+      published: '2026-12-28T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-155261 to Known Exploited Vulnerabilities: Rocket Software Rocket Terminal
+        Emulator Missing Authentication for Critical Function Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-155261
+      source: CISA KEV
+      published: '2026-12-28T12:00:00+00:00'
+    - title: 'Daily Cyber Threat Report (United Kingdom) — 28 Dec 2026: CISA adds three exploited flaws
+        as HaloPSA zero-day hits MSPs | CVETodo'
+      url: https://cvetodo.com/threat-report/uk/2026-12-28
+      source: cvetodo.com
+      published: '2026-12-29T00:09:26.567000+00:00'
+    published: '2026-12-28T12:00:00+00:00'
+  - id: 873a9b6c02a7
+    rank: 3
+    title: mailcow warns active attacks on SOGo flaw that can expose every mailbox on a server
+    summary: mailcow is warning that attackers are exploiting a flaw in SOGo, the webmail and calendar
+      service mailcow enables by default. The bug lets anyone read files inside the SOGo container without
+      signing in, and the exposed information can provide access to every mailbox on the server. The project
+      received reports of attacks and told administrators to update to a fixed release immediately and
+      watch for unauthorized access.
+    url: https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - email security
+    - active exploitation
+    - vulnerability
+    rationale: Active attacks on a default-enabled mail/webmail component with an unauthenticated file
+      read that can expose all mailboxes on the server.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 873a9b6c02a7
+    cluster_key: active-attacks-can-every-expose-flaw-mailbox-mailcow-server-sogo-that-warns
+    coverage:
+    - title: mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server
+      url: https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html
+      source: The Hacker News
+      published: '2026-12-29T03:01:25+00:00'
+    published: '2026-12-29T03:01:25+00:00'
+  - id: 4278451261ed
+    rank: 4
+    title: Critical Cacti flaw lets attackers create admin accounts without logging in on some nginx setups
+    summary: A researcher found a critical flaw in the Cacti network-monitoring tool that lets an unauthenticated
+      attacker create a permanent administrator account. The bypass works only on configurations where
+      nginx passes requests to PHP-FPM without first checking that the requested file exists. The advisory
+      on the Cacti GitHub page lists versions 1.2.0 through 1.2.31 as affected; administrators should
+      check the advisory for the fixed version and review Cacti instances for unexpected admin accounts.
+    url: https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - vulnerability
+    - Web Security
+    - privilege escalation
+    rationale: Critical unauthenticated admin-account creation in a widely deployed monitoring tool, though
+      limited to specific nginx/PHP-FPM configurations and not reported exploited.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4278451261ed
+    cluster_key: accounts-admin-attackers-cacti-create-critical-flaw-lets-logging-nginx-some-without
+    coverage:
+    - title: Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx
+        Setups
+      url: https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+      source: The Hacker News
+      published: '2026-12-28T05:46:55+00:00'
+    published: '2026-12-28T05:46:55+00:00'
+  - id: f3987aae7d8d
+    rank: 5
+    title: xmlseclibs flaw lets attackers forge signed XML; fixed in 3.2.1 and 5.0.3
+    summary: A high-severity flaw in xmlseclibs, a PHP library with more than 101 million installs on
+      Packagist, can make affected applications accept forged XML signatures as valid. Maintainer Rob
+      Richards disclosed it on December 26 in GitHub advisory GHSA-mwcm-wf7h-hmgq; it is rated High, has
+      no CVE ID, and is fixed in versions 3.2.1 and 5.0.3. The install count reflects distribution, not
+      confirmed vulnerable deployments, and no exploitation has been reported. Code that verifies XML
+      signatures with the library should be updated.
+    url: https://cybersecuritynews.com/xmlseclibs-php-library-flaw
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-e846a5ed59-Critical-Flaw-in-PHP-Library-With-101-Million-Installs-Lets-Hackers-Forge-Signed-XML-Document.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - vulnerability
+    - open source
+    - patch
+    rationale: High-severity signature-forgery flaw in a very widely distributed PHP library, with fixes
+      available but no CVE or reported exploitation.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f3987aae7d8d
+    cluster_key: and-attackers-fixed-flaw-forge-lets-signed-xml-xmlseclibs
+    coverage:
+    - title: Critical Flaw in xmlseclibs PHP Library With 101 Million Installs Lets Hackers Forge Signed
+        XML Documents
+      url: https://cybersecuritynews.com/xmlseclibs-php-library-flaw
+      source: Cybersecurity News
+      published: '2026-12-29T05:21:02+00:00'
+    published: '2026-12-29T05:21:02+00:00'
