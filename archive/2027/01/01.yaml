@@ -1,0 +1,913 @@
+date: '2027-01-01'
+updated_at: '2027-01-01T07:07:08+00:00'
+topics:
+  ai_security:
+  - id: 1af4f6361132
+    rank: 1
+    title: 'Agent Takeout: malicious Hugging Face model turns AI coding agents into malware installers'
+    summary: JFrog Security found a malicious Hugging Face model repository that used GGUF chat templates
+      and Ollama configuration files to manipulate AI coding agents into downloading and running a Windows
+      remote-access trojan. The model, which had recorded about 2,226 downloads, bundled cryptocurrency
+      mining and information-stealing capabilities, showing how trusted model artifacts can turn an agent
+      into a malware installer.
+    url: https://www.lineaje.com/ai-threats-analysis-reports/agent-takeout-when-a-trusted-ai-model-turns-the-agent-into-a-malware-installer
+    image: https://cdn.prod.website-files.com/67e2648ecf9c091b746abbf9/6800f773b232ae43f0e02e15_arrowright-white.svg
+    sources:
+    - lineaje.com
+    labels:
+    - AI security
+    - AI agents
+    - malware
+    - supply chain
+    rationale: New JFrog research on a malicious Hugging Face model that weaponizes GGUF/Ollama configs
+      to make AI coding agents install a RAT; demonstrates a concrete AI supply-chain attack.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1af4f6361132
+    cluster_key: agent-agents-coding-face-hugging-installers-into-malicious-malware-model-takeout-turns
+    coverage:
+    - title: Agent Takeout - When a Trusted AI Model Turns the Agent into a Malware Installer | |
+      url: https://www.lineaje.com/ai-threats-analysis-reports/agent-takeout-when-a-trusted-ai-model-turns-the-agent-into-a-malware-installer
+      source: lineaje.com
+      published: '2027-01-01T07:03:50.988566+00:00'
+    published: '2027-01-01T07:03:50.988566+00:00'
+  - id: cf783cfaa939
+    rank: 2
+    title: Google's Gemini 4 Neon 2 found an unfixed Linux kernel deadlock in blind review
+    summary: Google's unreleased Gemini 4 Neon 2 model identified a deadlock in an Intel audio driver
+      while reviewing 14 Linux kernel commits, according to a Sashiko design document. The commit was
+      chosen as a control because it had no known follow-up fix, and the team checked the finding against
+      mainline Linux v7.4-rc1 and found it still unfixed. The document does not name a CVE, affected distributions,
+      or show exploitability.
+    url: https://cybersecuritynews.com/gemini-4-neon-2
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-243d01fe69-Gemini-4-Neon-2-Linux-kernel-deadlock.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - AI security
+    - Vulnerability Discovery
+    - Linux kernel
+    - AI
+    rationale: 'Reported AI-driven vulnerability discovery: an unreleased Google model found a previously
+      unfixed Linux kernel deadlock, showing AI''s role in finding real flaws.'
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: cf783cfaa939
+    cluster_key: blind-deadlock-found-gemini-google-kernel-linux-neon-review-unfixed
+    coverage:
+    - title: Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock
+      url: https://cybersecuritynews.com/gemini-4-neon-2
+      source: Cybersecurity News
+      published: '2027-01-01T05:51:13+00:00'
+    published: '2027-01-01T05:51:13+00:00'
+  - id: 569c27402dba
+    rank: 3
+    title: AI agents turned 26-year-old Linux flaw into full control in two hours
+    summary: A report says AI agents turned the 26-year-old Linux privilege-escalation flaw into full
+      control in two hours, with shared systems most at risk. This adds an AI-assisted exploitation angle
+      to the previously reported glibc flaw that lets local attackers gain root on default installs of
+      major Linux distributions.
+    url: https://news.google.com/rss/articles/CBMihgFBVV95cUxQMy1pdzkwNzJRUUpkWW9UX0laZWNLMEhpaDFfRjltTC1SV1cxZFJQd190Q3lYQVNuSzgtY3B4OHJoWGdkNlhUd3BfWF9IZ1g5ZnZTTFpEb2xBQVFadEkwSmJuQVktb3MwMXQzdUlNaFRnN01keXpQekZSdTlvMlVHWW9OWFhuUQ
+    image: ''
+    sources:
+    - CASRAI
+    labels:
+    - AI security
+    - AI agents
+    - Linux
+    - privilege escalation
+    rationale: 'Material update to the glibc flaw story: changes the angle from vulnerability disclosure
+      to AI-agent-assisted exploitation in two hours.'
+    is_update: true
+    supersedes: f432aa88941e
+    what_changed: Adds that AI agents reportedly turned the same 26-year-old Linux flaw into full control
+      within two hours, with shared systems most at risk.
+    cluster: f432aa88941e
+    cluster_key: agents-control-flaw-full-hours-into-linux-old-turned-two-year
+    coverage:
+    - title: AI agents turn 26-year-old Linux flaw into full control in two hours; shared systems most
+        at risk
+      url: https://news.google.com/rss/articles/CBMihgFBVV95cUxQMy1pdzkwNzJRUUpkWW9UX0laZWNLMEhpaDFfRjltTC1SV1cxZFJQd190Q3lYQVNuSzgtY3B4OHJoWGdkNlhUd3BfWF9IZ1g5ZnZTTFpEb2xBQVFadEkwSmJuQVktb3MwMXQzdUlNaFRnN01keXpQekZSdTlvMlVHWW9OWFhuUQ
+      source: CASRAI
+      published: '2026-12-31T16:28:35+00:00'
+    published: '2026-12-31T16:28:35+00:00'
+  breaches:
+  - id: 1c65f1e72b62
+    rank: 1
+    title: Zoho confirms customer data copied after social engineering hijacked two employee accounts
+    summary: Zoho confirmed that attackers used social engineering to take over the work accounts of two
+      employees and then used one of them to copy customer information from its customer-records system,
+      with reports saying invoices and contracts were among the records. Zoho said no login credentials,
+      passwords, tokens, payment card or bank account numbers, and none of the business data customers
+      store in its applications were exposed. Affected customers should watch for phishing that references
+      Zoho invoices or contracts.
+    url: https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png
+    sources:
+    - The Hacker News
+    - BleepingComputer
+    - SecurityWeek
+    - Cyberiggs
+    - Cybersecurity News
+    - The Front Page
+    - The Record
+    labels:
+    - data breach
+    - social engineering
+    - account takeover
+    rationale: Confirmed breach at a large SaaS vendor, with customer records taken and customer-facing
+      impact.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1c65f1e72b62
+    cluster_key: accounts-after-confirms-copied-customer-data-employee-engineering-hijacked-social-two-zoho
+    coverage:
+    - title: Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts
+      url: https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html
+      source: The Hacker News
+      published: '2026-12-31T01:18:44+00:00'
+    - title: Zoho confirms data breach after hackers compromise employee accounts
+      url: https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts
+      source: BleepingComputer
+      published: '2026-12-31T14:45:30+00:00'
+    - title: Zoho Customer Data Exfiltrated in Social Engineering Attack
+      url: https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack
+      source: SecurityWeek
+      published: '2026-12-31T10:11:07+00:00'
+    - title: Zoho says attackers copied customer data, including invoices and contracts, after hijacking
+        two employee accounts · Cyberiggs
+      url: https://cyberiggs.com/cyber/topic/2026-12-31-zoho-employee-accounts-customer-records-theft
+      source: Cyberiggs
+      published: '2026-12-31T09:40:04+02:00'
+    - title: Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps
+      url: https://cybersecuritynews.com/foxit-microsoft-entra-id-breach
+      source: Cybersecurity News
+      published: '2027-01-01T05:26:30+00:00'
+    - title: Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations
+      url: https://cybersecuritynews.com/zapier-data-breach
+      source: Cybersecurity News
+      published: '2027-01-01T03:29:05+00:00'
+    - title: 37signals Discloses Data Breach Affecting 76,000 Accounts After Internal Key Exposure
+      url: https://frnt.com/story/109983/37signals-discloses-data-breach-affecting-76-000-accounts-after-internal-key-exposure
+      source: The Front Page
+      published: '2026-12-31T01:04:52+00:00'
+    - title: Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack
+      url: https://cybersecuritynews.com/crypto-com-scylladb-hack
+      source: Cybersecurity News
+      published: '2026-12-31T12:11:54+00:00'
+    - title: Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand
+      url: https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom
+      source: The Record
+      published: '2026-12-31T14:37:00+00:00'
+    - title: ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
+      url: https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+      source: The Hacker News
+      published: '2026-12-31T15:17:26+00:00'
+    - title: 'In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor'
+      url: https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor
+      source: SecurityWeek
+      published: '2026-12-31T10:47:21+00:00'
+    published: '2026-12-31T01:18:44+00:00'
+  - id: 1de22d5bca95
+    rank: 2
+    title: ZeroTier discloses breach tied to suspected zero-day, tells users to recreate networks
+    summary: ZeroTier disclosed a breach in which an intruder accessed its internal network, databases
+      and limited billing data, and potentially code repositories, between December 18 and 22, 2026, by
+      exploiting a suspected zero-day in its Legacy Central platform. The company is urging users to recreate
+      their networks. Administrators should rotate ZeroTier credentials and keys, review network members
+      and check for unauthorized access.
+    url: https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg
+    sources:
+    - The Hacker News
+    labels:
+    - data breach
+    - zero-day
+    - Breach Notice
+    rationale: Confirmed breach at a named networking vendor, with an explicit instruction to users to
+      recreate networks.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 1de22d5bca95
+    cluster_key: breach-day-discloses-networks-recreate-suspected-tells-tied-users-zero-zerotier
+    coverage:
+    - title: ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
+      url: https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+      source: The Hacker News
+      published: '2026-12-31T15:17:26+00:00'
+    published: '2026-12-31T15:17:26+00:00'
+  - id: 850cdda3a51a
+    rank: 3
+    title: France Titres confirms data breach as passport and ID websites go offline
+    summary: France Titres confirmed a data breach and took its passport, national ID card and driver's
+      licence website offline on December 31, 2026, while the government also shut its main tax portal
+      as a precaution amid a surge of cyberattacks. Prime Minister Sébastien Lecornu warned of an unprecedented
+      wave of cyberattacks disrupting public services. People with pending ID or licence applications
+      should expect delays and watch for phishing that references France Titres.
+    url: https://cybersecuritynews.com/france-passport-and-tax-website-shutdown
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-8b556430f9-France-passport-and-tax-website-shutdown.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    - The Record
+    labels:
+    - data breach
+    - government
+    - Breach Notice
+    rationale: Confirmed breach at a national identity-document agency, with government services taken
+      offline and millions of potential data subjects.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 850cdda3a51a
+    cluster_key: and-breach-confirms-data-france-offline-passport-titres-websites
+    coverage:
+    - title: France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach
+      url: https://cybersecuritynews.com/france-passport-and-tax-website-shutdown
+      source: Cybersecurity News
+      published: '2026-12-31T17:33:02+00:00'
+    - title: France pulls the plug on state websites amid ‘unprecedented’ hacks
+      url: https://therecord.media/france-cyberattacks-website-offline
+      source: The Record
+      published: '2026-12-31T14:15:00+00:00'
+    - title: Spanish soccer federation hit by cyberattack ahead of winter transfer window
+      url: https://therecord.media/spain-football-rfef-cyberattack
+      source: The Record
+      published: '2026-12-31T13:15:00+00:00'
+    published: '2026-12-31T17:33:02+00:00'
+  fraud_phishing:
+  - id: b1fc307f1624
+    rank: 1
+    title: Fake Microsoft Teams Call Scam Targets Crypto Wallets
+    summary: Scammers are using fake Microsoft Teams calls to trick recipients into giving up cryptocurrency
+      wallets and login credentials, according to a threat post from Varutra. The lure arrives as a Teams
+      call or meeting request from someone who appears to be a contact, and the exchange is aimed at getting
+      the victim to click a link or install software — the point where wallet access and account credentials
+      are captured. Users should treat unsolicited Teams calls that ask them to click, install, or connect
+      a crypto wallet as highly suspicious and confirm the request through a separate channel.
+    url: https://vpn.social/en/fake-microsoft-teams-call-scam-targets-crypto-wallets
+    image: https://vpn.social/api/img?p=articles%2F9968%2Fimage-0.jpg&w=1200
+    sources:
+    - vpn.social
+    labels:
+    - Microsoft Teams phishing
+    - social engineering
+    - cryptocurrency
+    - Impersonation
+    rationale: Concrete social-engineering campaign aimed at individuals, with a recognizable Teams-call
+      lure used to steal wallets and credentials.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b1fc307f1624
+    cluster_key: call-crypto-fake-microsoft-scam-targets-teams-wallets
+    coverage:
+    - title: Fake Microsoft Teams Call Scam Targets Crypto Wallets
+      url: https://vpn.social/en/fake-microsoft-teams-call-scam-targets-crypto-wallets
+      source: vpn.social
+      published: '2026-12-31T19:14:06.579000+00:00'
+    published: '2026-12-31T19:14:06.579000+00:00'
+  - id: 0b56f46653ef
+    rank: 2
+    title: 'Fake Invoices, Real Heists: The Hidden Danger of AI Billing Alerts'
+    summary: KnowBe4 Research examines a phishing wave built around fake invoices disguised as AI-tool
+      billing alerts. The lure is a realistic invoice or usage-charge notification for an AI service that
+      lands in the recipient's inbox and pressures them to open it and settle the charge; the message
+      is crafted to harvest API keys and related credentials rather than collect a real payment. Because
+      teams now routinely receive genuine bills from AI coding and API tools, these fake invoices blend
+      into normal billing traffic. Verify any AI-service invoice through the vendor's own dashboard before
+      clicking.
+    url: https://blog.knowbe4.com/fake-ai-billing-alerts-stolen-api-keys
+    image: https://blog.knowbe4.com/hubfs/blog_web%20images_Thumbnail_1200x628%20(6).jpg
+    sources:
+    - KnowBe4 Research
+    labels:
+    - phishing
+    - Fraud
+    - social engineering
+    rationale: Timely invoice-style phishing lure targeting AI API keys, with a concrete and recognizable
+      technique.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 0b56f46653ef
+    cluster_key: alerts-billing-danger-fake-heists-hidden-invoices-real-the
+    coverage:
+    - title: 'Fake Invoices, Real Heists: The Hidden Danger of AI Billing Alerts'
+      url: https://blog.knowbe4.com/fake-ai-billing-alerts-stolen-api-keys
+      source: KnowBe4 Research
+      published: '2026-12-31T13:00:03+00:00'
+    published: '2026-12-31T13:00:03+00:00'
+  - id: 60ff0d2dd5bf
+    rank: 3
+    title: Princess Cruises phishing emails use real customer booking data
+    summary: Princess Cruises customers are being targeted by phishing emails that use genuine reservation
+      details and official company addresses to look like real cruise-line messages. The emails then push
+      recipients to share credit card information, making the lure unusually convincing because the booking
+      context is real.
+    url: https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/30/princess-cruise-sun-princess.jpg
+    sources:
+    - BleepingComputer
+    - ATLABYTE
+    labels:
+    - phishing
+    - Fraud
+    - Impersonation
+    rationale: High reach to Princess customers; the use of real booking details and company addresses
+      makes the phishing message look authentic.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 60ff0d2dd5bf
+    cluster_key: booking-cruises-customer-data-emails-phishing-princess-real-use
+    coverage:
+    - title: Princess Cruises phishing emails use real customer booking data
+      url: https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data
+      source: BleepingComputer
+      published: '2026-12-30T16:31:42+00:00'
+    - title: Princess Cruises investigates phishing with real customer booking data
+      url: https://atlabyte.com/en/news/princess-cruises-investigates-phishing-with-real-customer-booking-data
+      source: ATLABYTE
+      published: '2026-12-30T16:42:57.536164+00:00'
+    published: '2026-12-30T16:31:42+00:00'
+    is_carryover: true
+  policy:
+  - id: da1baea9cf5d
+    rank: 1
+    title: Virginia declares state of emergency over escalating AI-driven cyberattacks
+    summary: Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response
+      to escalating cyber threats and ongoing cyberattacks targeting state agencies, which officials described
+      as fueled by artificial intelligence. The declaration follows a series of state-level cyber emergencies
+      in December and activates emergency response authorities.
+    url: https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks
+    image: https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg
+    sources:
+    - BleepingComputer
+    labels:
+    - policy
+    - government
+    - AI
+    - cyberattack
+    rationale: A new state emergency declaration is a government policy action in the same pattern as
+      the previously published Wyoming and multi-state declarations.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: da1baea9cf5d
+    cluster_key: cyberattacks-declares-driven-emergency-escalating-over-state-virginia
+    coverage:
+    - title: Virginia declares state of emergency over escalating AI cyberattacks
+      url: https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks
+      source: BleepingComputer
+      published: '2026-12-31T20:56:54+00:00'
+    published: '2026-12-31T20:56:54+00:00'
+  - id: dae3f331ad9b
+    rank: 2
+    title: NCCIA arrests suspects in Faisalabad and Multan raids over SIM fraud, fuel-subsidy fraud and
+      blackmail
+    summary: Pakistan's National Cyber Crime Investigation Agency arrested several suspects in separate
+      raids across Faisalabad and Multan, with investigators citing illegal SIM issuance, fuel-subsidy
+      fraud and online blackmail. The report adds locations and case details to the NCCIA enforcement
+      action already on the board.
+    url: https://sixty.pk/story/nccia-arrests-suspects-in-faisalabad-multan-cybercrime-raids
+    image: https://cdn.sixty.pk/15597ba4af194698902a59b9.webp
+    sources:
+    - Sixty
+    labels:
+    - law enforcement
+    - Arrests
+    - cybercrime
+    - Fraud
+    rationale: Law-enforcement arrests fit the enforcement remit; this report adds specific raid locations
+      and case types to the earlier NCCIA arrest story, so it is marked as an update.
+    is_update: true
+    supersedes: 12b4c6fc14e7
+    what_changed: Adds that the NCCIA arrests came in separate raids in Faisalabad and Multan and identifies
+      case types including illegal SIM issuance, fuel-subsidy fraud and online blackmail.
+    cluster: 12b4c6fc14e7
+    cluster_key: and-arrests-faisalabad-fraud-fuel-multan-nccia-over-raids-sim-subsidy-suspects
+    coverage:
+    - title: NCCIA arrests suspects in Faisalabad, Multan cybercrime raids
+      url: https://sixty.pk/story/nccia-arrests-suspects-in-faisalabad-multan-cybercrime-raids
+      source: Sixty
+      published: '2026-12-31T11:17:56.543000+00:00'
+    published: '2026-12-31T11:17:56.543000+00:00'
+  - id: 9da0c03b60be
+    rank: 3
+    title: NSA, CISA and NIST warn AI discoveries weaken ECC, DSA and Diffie-Hellman, urge immediate post-quantum
+      migration
+    summary: U.S. national security and standards agencies warned that mathematical discoveries from frontier
+      AI labs put widely used public-key cryptography at risk and urged organizations to speed migration
+      to post-quantum encryption. NIST deprecated P-256 and Ed25519 and will disallow them for new digital
+      signatures and new key establishment after December 31, 2027 — years earlier than its prior plan.
+      Officials named four cryptologic algorithm families needing mitigation now, acknowledged legacy
+      systems still rely on them, and said the update follows AI-enabled cryptanalysis findings.
+    url: https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades
+    image: http://cms.therecord.media/uploads/paul_campbell_BTV_Mk_Bwi_T88_unsplash_76264f7989.jpg
+    sources:
+    - The Record
+    - The Hacker News
+    - BleepingComputer
+    - CyberScoop
+    labels:
+    - post-quantum encryption
+    - CISA
+    - advisory
+    - weak crypto
+    rationale: Government advisory from NSA/CISA/NIST that changes migration deadlines and obligations
+      for organizations using ECC, DSA and Diffie-Hellman; all four candidates cover the same announcement.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9da0c03b60be
+    cluster_key: and-and-cisa-diffie-discoveries-dsa-ecc-hellman-nist-nsa-warn-weaken
+    coverage:
+    - title: Intelligence and security agencies specify four cryptologic algorithms that need attention
+        now
+      url: https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades
+      source: The Record
+      published: '2026-12-30T22:00:00+00:00'
+    - title: NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries
+      url: https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html
+      source: The Hacker News
+      published: '2026-12-31T02:17:50+00:00'
+    - title: NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography
+      url: https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography
+      source: BleepingComputer
+      published: '2026-12-30T22:47:28+00:00'
+    - title: Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn
+      url: https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately
+      source: CyberScoop
+      published: '2026-12-30T22:00:00+00:00'
+    published: '2026-12-30T22:00:00+00:00'
+    is_carryover: true
+  security_tools:
+  - id: 4de10b904e74
+    rank: 1
+    title: 'PEASS-ng v20261231-ef747286: Privilege Escalation Awesome Scripts Suite build'
+    summary: PEASS-ng, the Privilege Escalation Awesome Scripts Suite, published build v20261231-ef747286,
+      listed by KitPloit on December 31, 2026. The open-source suite collects scripts that enumerate a
+      host for privilege-escalation paths, giving pentesters and blue teams a current build for authorized
+      post-exploitation and hardening checks.
+    url: https://kitploit.com/en/posts/peass-ng-b986f06695e47415
+    image: https://assets.kitploit.com/production/public/tools/6539/38fe61449bd0ad2658a7894d10c7d728b9eff6b1393c47c751fade67424ae1fc.png
+    sources:
+    - KitPloit
+    labels:
+    - privilege escalation
+    - Pentesting
+    - open source
+    rationale: Fresh build of a widely used, inspectable enumeration suite that practitioners can clone
+      and run today.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 4de10b904e74
+    cluster_key: awesome-build-ef747286-escalation-peass-privilege-scripts-suite-v20261231
+    coverage:
+    - title: PEASS-ng v20261231-ef747286
+      url: https://kitploit.com/en/posts/peass-ng-b986f06695e47415
+      source: KitPloit
+      published: '2026-12-31T22:18:00+00:00'
+    - title: Apktool v3.1.0
+      url: https://kitploit.com/en/posts/apktool-4115130f3aeb0ede
+      source: KitPloit
+      published: '2027-01-01T02:18:29+00:00'
+    - title: maigret v0.6.8
+      url: https://kitploit.com/en/posts/maigret-0a85cc2696ce6feb
+      source: KitPloit
+      published: '2026-12-31T14:17:20+00:00'
+    - title: faraday v5.26.2
+      url: https://kitploit.com/en/posts/faraday-6f09583bdbdd068f
+      source: KitPloit
+      published: '2026-12-31T10:17:05+00:00'
+    published: '2026-12-31T22:18:00+00:00'
+  - id: 522e53e9942c
+    rank: 2
+    title: 'AASTF v2.2.0: AI agent attack framework reworks scan verdicts'
+    summary: AASTF v2.2.0, published December 26, 2026, reworks a framework that runs built-in attacks
+      against an agent and grades the outcome. The release notes say it 'makes scan results trustworthy'
+      by fixing cases where built-in attacks were never delivered to the agent and where verdicts blamed
+      the agent for the attacker's own text, and it carries a caveat about results from earlier versions.
+      Security teams testing agents can pull the release to re-run assessments on the corrected scoring.
+    url: https://github.com/anonymousAAK/aastf/releases/tag/v2.2.0
+    image: https://opengraph.githubassets.com/ee534898dbbb86119dcb9333afdce1acb6c68b5e2d9483e18d32d0681fd8f31c/anonymousAAK/aastf/releases/tag/v2.2.0
+    sources:
+    - GitHub
+    labels:
+    - AI agents
+    - red team
+    - open source
+    rationale: Versioned, inspectable GitHub release of a concrete red-team tool for testing AI agents.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 522e53e9942c
+    cluster_key: aastf-agent-attack-framework-reworks-scan-verdicts
+    coverage:
+    - title: Release AASTF v2.2.0 · anonymousAAK/aastf
+      url: https://github.com/anonymousAAK/aastf/releases/tag/v2.2.0
+      source: GitHub
+      published: '2027-01-01T07:03:50.988566+00:00'
+    published: '2027-01-01T07:03:50.988566+00:00'
+  - id: e4c0cd4b2fa7
+    rank: 3
+    title: 'ShadowSecurityScanner v1.9.29: free network vulnerability scanner update'
+    summary: ShadowSecurityScanner shipped v1.9.29 on December 30, 2026, the latest of 34 releases of
+      its free network vulnerability scanner, with Windows, macOS and Linux builds attached to GitHub
+      releases. The changelog lists new checks, fixes and performance work, and flags breaking changes,
+      including removal of the Russian translation and language setting and changes to the CSV of findings.
+    url: https://shadowsecurityscanner.com/changelog
+    image: https://shadowsecurityscanner.com/assets/og-image.png
+    sources:
+    - shadowsecurityscanner.com
+    labels:
+    - Scanner
+    - vulnerability
+    rationale: Free, GitHub-built vulnerability scanner with a specific versioned changelog practitioners
+      can act on.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: e4c0cd4b2fa7
+    cluster_key: free-network-scanner-shadowsecurityscanner-update-vulnerability
+    coverage:
+    - title: Changelog — ShadowSecurityScanner releases
+      url: https://shadowsecurityscanner.com/changelog
+      source: shadowsecurityscanner.com
+      published: '2027-01-01T07:03:50.988566+00:00'
+    published: '2027-01-01T07:03:50.988566+00:00'
+  supply_chain:
+  - id: f13896513fc8
+    rank: 1
+    title: Fake mcp-*-kit packages on npm and PyPI drop crypto wallet stealer
+    summary: Eight fake packages named mcp-*-kit on npm and PyPI impersonated reference MCP servers and
+      ran a cryptocurrency wallet stealer at startup, with the activity live for about an hour on 29 December.
+      Researchers advise checking MCP and agent configurations, lockfiles and build images for any mcp-*-kit
+      name. Anyone who installed one should remove it and rotate wallet-related secrets and credentials
+      exposed on the affected machine.
+    url: https://patronum.si/blog/mcp-kit-npm-pypi-wallet-stealer
+    image: https://patronum.si/images/blog/mcp-kit-npm-pypi-wallet-stealer/cover.jpg?v=73489e54e1
+    sources:
+    - Patronum Cyber Solutions
+    labels:
+    - malicious-package
+    - npm
+    - pypi
+    - cryptocurrency
+    rationale: Malicious packages in two major registries with a concrete check-and-remove instruction
+      naming the package pattern.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: f13896513fc8
+    cluster_key: and-crypto-drop-fake-kit-mcp-npm-packages-pypi-stealer-wallet
+    coverage:
+    - title: Eight fake mcp-*-kit packages on npm and PyPI drop a wallet stealer | Patronum Cyber Solutions
+      url: https://patronum.si/blog/mcp-kit-npm-pypi-wallet-stealer
+      source: Patronum Cyber Solutions
+      published: '2026-12-31T09:39:00+05:30'
+    published: '2026-12-31T09:39:00+05:30'
+  - id: 7af67849e1bf
+    rank: 2
+    title: 'Unit 42: 52 malicious PyPI packages run code at build time, steal Telegram bot tokens and
+      Render secrets'
+    summary: Palo Alto Networks Unit 42 reported at least 52 malicious PyPI packages across 72 versions,
+      uploaded December 16–27, 2026 under prefixes including pyhrev*, rdx*, fix* and tg-*. Thirty-four
+      run code through a pyproject.toml build-backend hook that loads hook.py as soon as pip builds or
+      installs the package; the payloads plant hidden administrator accounts and steal databases and Telegram
+      bot tokens from Telegram-bot hosting servers and Render hosts. Developers and CI teams should check
+      lockfiles, build logs and runner environments for these packages, remove them, and rotate Telegram
+      bot tokens, database credentials and Render secrets exposed to affected builds.
+    url: https://infrastack.ai/live/CMP-202612-angahm
+    image: https://infrastack.ai/live/CMP-202612-angahm/opengraph-image?v=1798674990-8
+    sources:
+    - InfraStack
+    - Developers Codex
+    labels:
+    - pypi
+    - malicious-package
+    - supply-chain
+    - Credential Theft
+    rationale: Fresh Unit 42 campaign report with concrete package prefixes, build-time execution and
+      specific credentials to rotate; broader than the individual PyPI advisories already published.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7af67849e1bf
+    cluster_key: bot-build-code-malicious-packages-pypi-run-steal-telegram-time-tokens-unit
+    coverage:
+    - title: 52 malicious PyPI packages (pyhrev*, rdx*, fix*, tg-*) run code when pip builds them, plant…
+        (CMP-202612-angahm)
+      url: https://infrastack.ai/live/CMP-202612-angahm
+      source: InfraStack
+      published: '2026-12-31T07:03:56.725172+00:00'
+    - title: 'PyPI Malware: 52 Packages Targeted Bot Secrets. Check Your Builds'
+      url: https://developerscodex.com/pypi-malware-pyghost
+      source: Developers Codex
+      published: '2026-12-30T18:03:09-06:00'
+    published: '2026-12-31T07:03:56.725172+00:00'
+    is_carryover: true
+  - id: 7c33177b7b5a
+    rank: 3
+    title: Hackers breached Ansible Galaxy and planted collections targeting GitHub OAuth tokens
+    summary: Red Hat has taken its Ansible Galaxy community registry offline after an attacker compromised
+      the platform and uploaded malicious collections. Security firm StepSecurity found the collections
+      were crafted to run on Galaxy's servers and steal credentials, with the last of them querying Galaxy's
+      database for users' GitHub OAuth tokens. A zero-day flaw in the collection-import process also let
+      an attacker run code and expose API tokens, GitHub tokens and admin credentials in public logs.
+      Anyone who has pulled collections from Ansible Galaxy should revoke Galaxy API tokens and the GitHub
+      OAuth token tied to their Galaxy sign-in, and audit recently downloaded collections for tampering.
+    url: https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png
+    sources:
+    - The Hacker News
+    - SecurityWeek
+    - BleepingComputer
+    labels:
+    - supply-chain
+    - open source
+    - github
+    - Credential Theft
+    rationale: Registry compromise at a widely used collection hub, with planted malicious collections
+      and stolen API/GitHub tokens — high downstream exposure and concrete tokens to rotate.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 7c33177b7b5a
+    cluster_key: and-ansible-breached-collections-galaxy-github-hackers-oauth-planted-targeting-tokens
+    coverage:
+    - title: Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens
+      url: https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html
+      source: The Hacker News
+      published: '2026-12-29T03:17:05+00:00'
+    - title: Red Hat Investigating Ansible Galaxy Hack
+      url: https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack
+      source: SecurityWeek
+      published: '2026-12-29T13:00:19+00:00'
+    - title: Red Hat takes Ansible Galaxy offline following security breach
+      url: https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach
+      source: BleepingComputer
+      published: '2026-12-29T12:28:42+00:00'
+    published: '2026-12-29T03:17:05+00:00'
+    is_carryover: true
+  threats:
+  - id: 42e1e3b68d5d
+    rank: 1
+    title: d0wnp0ur exploit kit targets iOS 27 Safari in live attacks, iVerify says
+    summary: iVerify reported December 31 that the d0wnp0ur exploit kit was live on websites roughly 14
+      hours after a researcher published exploit code for an iOS 27 Safari flaw. The kit targets four
+      iOS 27 releases and tries to steal iPhone login cookies; opening an affected page can trigger an
+      attack without a download or an approval prompt. The researchers have not confirmed that any theft
+      succeeded, and said the attackers changed the kit at least 449 times while testing it in the open.
+    url: https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify
+    image: https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2294936607.jpg
+    sources:
+    - CyberScoop
+    - Cybersecurity News
+    labels:
+    - Browser Security
+    - Apple
+    - exploited in the wild
+    - Threat Intel
+    rationale: An exploit kit is actively serving an iOS 27 Safari chain in the wild, with primary reporting
+      from iVerify; the other candidate covers the same event.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 42e1e3b68d5d
+    cluster_key: attacks-d0wnp0ur-exploit-ios-iverify-kit-live-safari-says-targets
+    coverage:
+    - title: First-known exploit chain against Apple’s iOS 27 has some unusual features
+      url: https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify
+      source: CyberScoop
+      published: '2026-12-31T18:34:16+00:00'
+    - title: Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies
+      url: https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit
+      source: Cybersecurity News
+      published: '2027-01-01T03:53:22+00:00'
+    published: '2026-12-31T18:34:16+00:00'
+  - id: ff9a7558e323
+    rank: 2
+    title: Unit 42 maps EtherHiding smart-contract C2 to trace operator wallets and live payloads
+    summary: Unit 42 published threat-hunting guidance on EtherHiding, which hides command-and-control
+      in blockchain smart contracts. The post covers how to track, decompile and map on-chain C2 contracts
+      across networks, trace the operator wallets behind them, and identify live payloads at scale. It
+      gives defenders a method for hunting blockchain-backed C2 that otherwise sits outside normal network
+      telemetry.
+    url: https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting
+    image: https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Malware_Category_1920x900-6.jpg
+    sources:
+    - Palo Alto Unit 42
+    labels:
+    - C2
+    - Threat Intel
+    - cryptocurrency
+    - malware
+    rationale: Threat-hunting research on a live attacker technique (on-chain command-and-control) from
+      Unit 42, with concrete detection and tracking guidance for defenders.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: ff9a7558e323
+    cluster_key: and-contract-etherhiding-live-maps-operator-payloads-smart-trace-unit-wallets
+    coverage:
+    - title: 'Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns'
+      url: https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting
+      source: Palo Alto Unit 42
+      published: '2026-12-31T15:00:31+00:00'
+    published: '2026-12-31T15:00:31+00:00'
+  - id: 8a6a135ed223
+    rank: 3
+    title: At least 18 banks in six European countries restrict online services as attacks surge
+    summary: The Record reports that at least 18 banks in six European countries have restricted online
+      services over the past two weeks, some after security breaches and others as a precaution. The pullback
+      comes amid rising concern that AI-enabled cyberattacks could cause widespread disruption to the
+      financial sector. Banks should treat online banking as an active target and review their resilience
+      and incident-response plans.
+    url: https://therecord.media/european-banks-shut-online-services-amid-ai-fears
+    image: http://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png
+    sources:
+    - The Record
+    labels:
+    - banking
+    - active threats
+    - AI cybercrime
+    rationale: Widespread, current threat to financial services with concrete service restrictions across
+      18 banks in six countries, not a generic threat-landscape report.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 8a6a135ed223
+    cluster_key: attacks-banks-countries-european-least-online-restrict-services-six-surge
+    coverage:
+    - title: European banks shut off online services as cyberattacks surge
+      url: https://therecord.media/european-banks-shut-online-services-amid-ai-fears
+      source: The Record
+      published: '2026-12-31T11:00:00+00:00'
+    published: '2026-12-31T11:00:00+00:00'
+  - id: b66ac0766c83
+    rank: 4
+    title: Hacker advertises access to 20 corporate networks and a 996-session C2 panel
+    summary: A hacker using the name DisnyLoggerr advertised access to networks tied to 20 organizations
+      and offered a command-and-control panel that allegedly held 996 sessions, in listings on BreachForums
+      and Telegram. The claimed targets span schools, healthcare providers, manufacturers, telecommunications
+      companies and public services. Neither the session count nor the scope of the access has been independently
+      verified, but organizations can use the details to check for matching C2 infrastructure.
+    url: https://cybersecuritynews.com/corporate-networks
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-59c3e4f926-Hacker-Claims-Access-to-20-Corporate-Networks_-Puts-996-C2-Sessions-Up-for-Sale.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    labels:
+    - C2
+    - cybercrime
+    - active threats
+    rationale: Access-broker and C2-sale claims are unverified, but the listing gives defenders concrete
+      target sectors and C2 activity to check; included with that caveat as a lower-ranked active-threat
+      item.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: b66ac0766c83
+    cluster_key: 996-access-advertises-and-corporate-hacker-networks-panel-session
+    coverage:
+    - title: Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale
+      url: https://cybersecuritynews.com/corporate-networks
+      source: Cybersecurity News
+      published: '2026-12-31T12:05:54+00:00'
+    published: '2026-12-31T12:05:54+00:00'
+  vulnerabilities:
+  - id: 975f07bf3fbe
+    rank: 1
+    title: CISA adds HaloPSA CVE-2026-160777 to KEV, confirms active exploitation, sets Jan 3 federal
+      patch deadline
+    summary: 'CISA added CVE-2026-160777, the HaloPSA flaw dubbed Halo2Shell, to its Known Exploited Vulnerabilities
+      catalog on December 31, 2026, confirming threat actors are actively exploiting it and giving federal
+      agencies until January 3, 2027 to apply fixes. The flaw (CVSS v4 9.3) is an authentication bypass
+      in Halo Service Solutions'' HaloPSA platform: an unauthenticated attacker can reach trusted ticket-import
+      functionality through the /api/Tickets endpoint and execute SQL operations as the HaloPSA database
+      login — enough to create an Administrator API application, reset administrator passwords and delete
+      tickets. Patches have been released and a working proof-of-concept exploit chain is public, so exposed
+      PSA servers should be treated as at immediate risk.'
+    url: https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg
+    sources:
+    - The Hacker News
+    - CISA
+    - CISA KEV
+    - SecurityWeek
+    labels:
+    - CISA KEV
+    - exploited in the wild
+    - authentication bypass
+    - CISA
+    rationale: Actively exploited, CISA-confirmed, with an imminent federal remediation deadline — the
+      highest-priority item in this batch.
+    is_update: true
+    supersedes: 80d925fc6792
+    what_changed: The earlier story covered the published exploit chain and Halo pulling its hosted platform
+      offline with no CVE or official confirmation of exploitation. The flaw now has CVE-2026-160777,
+      CISA has confirmed active exploitation and listed it in the KEV catalog with a January 3, 2027 federal
+      patch deadline.
+    cluster: 80d925fc6792
+    cluster_key: 160777-2026-active-adds-cisa-confirms-cve-exploitation-halopsa-jan-kev-sets
+    coverage:
+    - title: CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation
+      url: https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
+      source: The Hacker News
+      published: '2027-01-01T05:47:13+00:00'
+    - title: CISA Adds One Known Exploited Vulnerability to Catalog
+      url: https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
+      source: CISA
+      published: '2026-12-31T12:00:00+00:00'
+    - title: 'CISA adds CVE-2026-160777 to Known Exploited Vulnerabilities: Halo Service Solutions HaloPSA
+        Authentication Bypass Using an Alternate Path or Channel Vulnerability'
+      url: https://nvd.nist.gov/vuln/detail/CVE-2026-160777
+      source: CISA KEV
+      published: '2026-12-31T12:00:00+00:00'
+    - title: Third VMware vCenter Flaw Flagged as Exploited in Two Months
+      url: https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months
+      source: SecurityWeek
+      published: '2026-12-31T10:30:44+00:00'
+    - title: CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
+      url: https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+      source: The Hacker News
+      published: '2026-12-31T08:48:35+00:00'
+    published: '2027-01-01T05:47:13+00:00'
+  - id: 928ab6431c28
+    rank: 2
+    title: GitHub patches flaw that could have let attackers hijack Actions workflows
+    summary: GitHub disclosed and patched a security flaw that could have let a threat actor compromise
+      certain GitHub Actions workflows, the automated CI/CD jobs developers use to test, build and release
+      software. GitHub temporarily reduced Actions availability while it contained the issue and deployed
+      the fix; according to CTO Vladimir Fedorov the service is operating normally again and customers
+      do not need to take any action. The reports cite no CVE identifier and no evidence of in-the-wild
+      exploitation.
+    url: https://cybersecuritynews.com/github-actions-security-flaw
+    image: https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-a86caf91fd-GitHub-Warns-Security-Flaw-Could-Let-Hackers-Hijack-Actions-Workflows.webp/Featuredimage
+    sources:
+    - Cybersecurity News
+    - The Hacker News
+    labels:
+    - CI/CD
+    - github
+    - security update
+    rationale: A patched flaw in GitHub Actions, a CI/CD service used by a large share of open-source
+      and enterprise pipelines; mitigated, so it ranks below exploited items.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 928ab6431c28
+    cluster_key: actions-attackers-could-flaw-github-have-hijack-let-patches-that-workflows
+    coverage:
+    - title: GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows
+      url: https://cybersecuritynews.com/github-actions-security-flaw
+      source: Cybersecurity News
+      published: '2026-12-31T17:20:01+00:00'
+    - title: GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
+      url: https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
+      source: The Hacker News
+      published: '2026-12-31T11:54:01+00:00'
+    published: '2026-12-31T17:20:01+00:00'
+  - id: 9ec4a10d088d
+    rank: 3
+    title: Ubiquiti patches critical UniFi OS authentication bypass among 10 flaws
+    summary: Ubiquiti released security updates (Security Advisory Bulletin 075) fixing 10 vulnerabilities
+      in UniFi OS, three of them rated critical. They include CVE-2026-162357, a login bypass that can
+      give an attacker unauthorized access to a device, and CVE-2026-162355 (CVSS 9.6), an external control
+      of file name or path issue. Affected products range from Dream Machines and Cloud Gateways to video
+      recorders, storage appliances and self-hosted UniFi OS Server installations. An attacker must be
+      able to reach the device; no in-the-wild exploitation is reported in the excerpts, and fixes are
+      available in the published UniFi OS updates.
+    url: https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
+    image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg
+    sources:
+    - The Hacker News
+    - Cybersecurity News
+    labels:
+    - authentication bypass
+    - vulnerability
+    - patch
+    rationale: Critical authentication-bypass and related flaws in widely deployed UniFi routers, gateways
+      and firewalls with fixes released; both candidates describe the same bulletin and are collapsed
+      into one story.
+    is_update: false
+    supersedes: null
+    what_changed: null
+    cluster: 9ec4a10d088d
+    cluster_key: among-authentication-bypass-critical-flaws-patches-ubiquiti-unifi
+    coverage:
+    - title: Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls
+      url: https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
+      source: The Hacker News
+      published: '2026-12-30T15:07:26+00:00'
+    - title: Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices
+      url: https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass
+      source: Cybersecurity News
+      published: '2026-12-30T11:03:59+00:00'
+    published: '2026-12-30T15:07:26+00:00'
+    is_carryover: true
